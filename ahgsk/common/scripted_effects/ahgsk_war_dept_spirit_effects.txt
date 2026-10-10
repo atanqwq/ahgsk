@@ -1,0 +1,1671 @@
+# 森罗对外战争部门：把对某国攻防累加进同一条精神
+AHGSK_wd_add_dvl_2 = {
+	add_to_variable = { AHGSK_wd_dvl_atk_perm = 2 }
+	add_to_variable = { AHGSK_wd_dvl_def_perm = 2 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_dvl_3 = {
+	add_to_variable = { AHGSK_wd_dvl_atk_perm = 3 }
+	add_to_variable = { AHGSK_wd_dvl_def_perm = 3 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_dvl_5 = {
+	add_to_variable = { AHGSK_wd_dvl_atk_perm = 5 }
+	add_to_variable = { AHGSK_wd_dvl_def_perm = 5 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_dvl_def_5 = {
+	add_to_variable = { AHGSK_wd_dvl_def_perm = 5 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_ita_2 = {
+	add_to_variable = { AHGSK_wd_ita_perm = 2 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_ita_3 = {
+	add_to_variable = { AHGSK_wd_ita_perm = 3 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_ita_5 = {
+	add_to_variable = { AHGSK_wd_ita_perm = 5 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_ita_10 = {
+	add_to_variable = { AHGSK_wd_ita_perm = 10 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_ger_2 = {
+	add_to_variable = { AHGSK_wd_ger_perm = 2 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+AHGSK_wd_add_ger_3 = {
+	add_to_variable = { AHGSK_wd_ger_perm = 3 }
+	AHGSK_refresh_war_dept_spirit = yes
+}
+
+AHGSK_wd_clear_dvl = {
+	if = { limit = { has_idea = AHGSK_wd_dvl_a0_d5 } remove_ideas = AHGSK_wd_dvl_a0_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d0 } remove_ideas = AHGSK_wd_dvl_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d1 } remove_ideas = AHGSK_wd_dvl_a10_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d10 } remove_ideas = AHGSK_wd_dvl_a10_d10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d11 } remove_ideas = AHGSK_wd_dvl_a10_d11 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d15 } remove_ideas = AHGSK_wd_dvl_a10_d15 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d2 } remove_ideas = AHGSK_wd_dvl_a10_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d3 } remove_ideas = AHGSK_wd_dvl_a10_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d4 } remove_ideas = AHGSK_wd_dvl_a10_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d5 } remove_ideas = AHGSK_wd_dvl_a10_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d6 } remove_ideas = AHGSK_wd_dvl_a10_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d7 } remove_ideas = AHGSK_wd_dvl_a10_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_d9 } remove_ideas = AHGSK_wd_dvl_a10_d9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_dn1 } remove_ideas = AHGSK_wd_dvl_a10_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_dn10 } remove_ideas = AHGSK_wd_dvl_a10_dn10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_dn2 } remove_ideas = AHGSK_wd_dvl_a10_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_dn4 } remove_ideas = AHGSK_wd_dvl_a10_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_dn5 } remove_ideas = AHGSK_wd_dvl_a10_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a10_dn6 } remove_ideas = AHGSK_wd_dvl_a10_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d0 } remove_ideas = AHGSK_wd_dvl_a11_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d1 } remove_ideas = AHGSK_wd_dvl_a11_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d10 } remove_ideas = AHGSK_wd_dvl_a11_d10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d2 } remove_ideas = AHGSK_wd_dvl_a11_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d3 } remove_ideas = AHGSK_wd_dvl_a11_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d4 } remove_ideas = AHGSK_wd_dvl_a11_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d5 } remove_ideas = AHGSK_wd_dvl_a11_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d6 } remove_ideas = AHGSK_wd_dvl_a11_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_d8 } remove_ideas = AHGSK_wd_dvl_a11_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn1 } remove_ideas = AHGSK_wd_dvl_a11_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn11 } remove_ideas = AHGSK_wd_dvl_a11_dn11 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn2 } remove_ideas = AHGSK_wd_dvl_a11_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn3 } remove_ideas = AHGSK_wd_dvl_a11_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn5 } remove_ideas = AHGSK_wd_dvl_a11_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn6 } remove_ideas = AHGSK_wd_dvl_a11_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a11_dn7 } remove_ideas = AHGSK_wd_dvl_a11_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d0 } remove_ideas = AHGSK_wd_dvl_a12_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d1 } remove_ideas = AHGSK_wd_dvl_a12_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d13 } remove_ideas = AHGSK_wd_dvl_a12_d13 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d2 } remove_ideas = AHGSK_wd_dvl_a12_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d3 } remove_ideas = AHGSK_wd_dvl_a12_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d4 } remove_ideas = AHGSK_wd_dvl_a12_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d5 } remove_ideas = AHGSK_wd_dvl_a12_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d7 } remove_ideas = AHGSK_wd_dvl_a12_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d8 } remove_ideas = AHGSK_wd_dvl_a12_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_d9 } remove_ideas = AHGSK_wd_dvl_a12_d9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn1 } remove_ideas = AHGSK_wd_dvl_a12_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn12 } remove_ideas = AHGSK_wd_dvl_a12_dn12 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn2 } remove_ideas = AHGSK_wd_dvl_a12_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn3 } remove_ideas = AHGSK_wd_dvl_a12_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn4 } remove_ideas = AHGSK_wd_dvl_a12_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn6 } remove_ideas = AHGSK_wd_dvl_a12_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn7 } remove_ideas = AHGSK_wd_dvl_a12_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a12_dn8 } remove_ideas = AHGSK_wd_dvl_a12_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d0 } remove_ideas = AHGSK_wd_dvl_a13_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d1 } remove_ideas = AHGSK_wd_dvl_a13_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d12 } remove_ideas = AHGSK_wd_dvl_a13_d12 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d2 } remove_ideas = AHGSK_wd_dvl_a13_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d3 } remove_ideas = AHGSK_wd_dvl_a13_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d4 } remove_ideas = AHGSK_wd_dvl_a13_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d6 } remove_ideas = AHGSK_wd_dvl_a13_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d7 } remove_ideas = AHGSK_wd_dvl_a13_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_d8 } remove_ideas = AHGSK_wd_dvl_a13_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn1 } remove_ideas = AHGSK_wd_dvl_a13_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn13 } remove_ideas = AHGSK_wd_dvl_a13_dn13 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn2 } remove_ideas = AHGSK_wd_dvl_a13_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn3 } remove_ideas = AHGSK_wd_dvl_a13_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn4 } remove_ideas = AHGSK_wd_dvl_a13_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn5 } remove_ideas = AHGSK_wd_dvl_a13_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn7 } remove_ideas = AHGSK_wd_dvl_a13_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn8 } remove_ideas = AHGSK_wd_dvl_a13_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a13_dn9 } remove_ideas = AHGSK_wd_dvl_a13_dn9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d0 } remove_ideas = AHGSK_wd_dvl_a14_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d1 } remove_ideas = AHGSK_wd_dvl_a14_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d11 } remove_ideas = AHGSK_wd_dvl_a14_d11 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d2 } remove_ideas = AHGSK_wd_dvl_a14_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d3 } remove_ideas = AHGSK_wd_dvl_a14_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d5 } remove_ideas = AHGSK_wd_dvl_a14_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d6 } remove_ideas = AHGSK_wd_dvl_a14_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_d7 } remove_ideas = AHGSK_wd_dvl_a14_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn1 } remove_ideas = AHGSK_wd_dvl_a14_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn10 } remove_ideas = AHGSK_wd_dvl_a14_dn10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn2 } remove_ideas = AHGSK_wd_dvl_a14_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn3 } remove_ideas = AHGSK_wd_dvl_a14_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn4 } remove_ideas = AHGSK_wd_dvl_a14_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn5 } remove_ideas = AHGSK_wd_dvl_a14_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn6 } remove_ideas = AHGSK_wd_dvl_a14_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a14_dn8 } remove_ideas = AHGSK_wd_dvl_a14_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d0 } remove_ideas = AHGSK_wd_dvl_a15_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d1 } remove_ideas = AHGSK_wd_dvl_a15_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d10 } remove_ideas = AHGSK_wd_dvl_a15_d10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d2 } remove_ideas = AHGSK_wd_dvl_a15_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d4 } remove_ideas = AHGSK_wd_dvl_a15_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d5 } remove_ideas = AHGSK_wd_dvl_a15_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_d6 } remove_ideas = AHGSK_wd_dvl_a15_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn1 } remove_ideas = AHGSK_wd_dvl_a15_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn10 } remove_ideas = AHGSK_wd_dvl_a15_dn10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn11 } remove_ideas = AHGSK_wd_dvl_a15_dn11 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn15 } remove_ideas = AHGSK_wd_dvl_a15_dn15 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn2 } remove_ideas = AHGSK_wd_dvl_a15_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn3 } remove_ideas = AHGSK_wd_dvl_a15_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn4 } remove_ideas = AHGSK_wd_dvl_a15_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn5 } remove_ideas = AHGSK_wd_dvl_a15_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn6 } remove_ideas = AHGSK_wd_dvl_a15_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn7 } remove_ideas = AHGSK_wd_dvl_a15_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a15_dn9 } remove_ideas = AHGSK_wd_dvl_a15_dn9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_d0 } remove_ideas = AHGSK_wd_dvl_a16_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_d1 } remove_ideas = AHGSK_wd_dvl_a16_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_d3 } remove_ideas = AHGSK_wd_dvl_a16_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_d4 } remove_ideas = AHGSK_wd_dvl_a16_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_d5 } remove_ideas = AHGSK_wd_dvl_a16_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_d9 } remove_ideas = AHGSK_wd_dvl_a16_d9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn1 } remove_ideas = AHGSK_wd_dvl_a16_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn10 } remove_ideas = AHGSK_wd_dvl_a16_dn10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn2 } remove_ideas = AHGSK_wd_dvl_a16_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn3 } remove_ideas = AHGSK_wd_dvl_a16_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn4 } remove_ideas = AHGSK_wd_dvl_a16_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn5 } remove_ideas = AHGSK_wd_dvl_a16_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn6 } remove_ideas = AHGSK_wd_dvl_a16_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a16_dn8 } remove_ideas = AHGSK_wd_dvl_a16_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_d0 } remove_ideas = AHGSK_wd_dvl_a17_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_d2 } remove_ideas = AHGSK_wd_dvl_a17_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_d3 } remove_ideas = AHGSK_wd_dvl_a17_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_d4 } remove_ideas = AHGSK_wd_dvl_a17_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_d8 } remove_ideas = AHGSK_wd_dvl_a17_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn1 } remove_ideas = AHGSK_wd_dvl_a17_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn13 } remove_ideas = AHGSK_wd_dvl_a17_dn13 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn2 } remove_ideas = AHGSK_wd_dvl_a17_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn3 } remove_ideas = AHGSK_wd_dvl_a17_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn4 } remove_ideas = AHGSK_wd_dvl_a17_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn5 } remove_ideas = AHGSK_wd_dvl_a17_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn7 } remove_ideas = AHGSK_wd_dvl_a17_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn8 } remove_ideas = AHGSK_wd_dvl_a17_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a17_dn9 } remove_ideas = AHGSK_wd_dvl_a17_dn9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_d1 } remove_ideas = AHGSK_wd_dvl_a18_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_d2 } remove_ideas = AHGSK_wd_dvl_a18_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_d3 } remove_ideas = AHGSK_wd_dvl_a18_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_d7 } remove_ideas = AHGSK_wd_dvl_a18_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn1 } remove_ideas = AHGSK_wd_dvl_a18_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn12 } remove_ideas = AHGSK_wd_dvl_a18_dn12 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn2 } remove_ideas = AHGSK_wd_dvl_a18_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn3 } remove_ideas = AHGSK_wd_dvl_a18_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn4 } remove_ideas = AHGSK_wd_dvl_a18_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn6 } remove_ideas = AHGSK_wd_dvl_a18_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn7 } remove_ideas = AHGSK_wd_dvl_a18_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a18_dn8 } remove_ideas = AHGSK_wd_dvl_a18_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_d0 } remove_ideas = AHGSK_wd_dvl_a19_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_d1 } remove_ideas = AHGSK_wd_dvl_a19_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_d2 } remove_ideas = AHGSK_wd_dvl_a19_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_d6 } remove_ideas = AHGSK_wd_dvl_a19_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_dn11 } remove_ideas = AHGSK_wd_dvl_a19_dn11 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_dn2 } remove_ideas = AHGSK_wd_dvl_a19_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_dn3 } remove_ideas = AHGSK_wd_dvl_a19_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_dn5 } remove_ideas = AHGSK_wd_dvl_a19_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_dn6 } remove_ideas = AHGSK_wd_dvl_a19_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a19_dn7 } remove_ideas = AHGSK_wd_dvl_a19_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_d0 } remove_ideas = AHGSK_wd_dvl_a20_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_d1 } remove_ideas = AHGSK_wd_dvl_a20_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_d5 } remove_ideas = AHGSK_wd_dvl_a20_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_dn1 } remove_ideas = AHGSK_wd_dvl_a20_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_dn10 } remove_ideas = AHGSK_wd_dvl_a20_dn10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_dn4 } remove_ideas = AHGSK_wd_dvl_a20_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_dn5 } remove_ideas = AHGSK_wd_dvl_a20_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a20_dn6 } remove_ideas = AHGSK_wd_dvl_a20_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a21_d0 } remove_ideas = AHGSK_wd_dvl_a21_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a21_d4 } remove_ideas = AHGSK_wd_dvl_a21_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a21_dn1 } remove_ideas = AHGSK_wd_dvl_a21_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a21_dn4 } remove_ideas = AHGSK_wd_dvl_a21_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a21_dn5 } remove_ideas = AHGSK_wd_dvl_a21_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a21_dn9 } remove_ideas = AHGSK_wd_dvl_a21_dn9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a22_d3 } remove_ideas = AHGSK_wd_dvl_a22_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a22_dn2 } remove_ideas = AHGSK_wd_dvl_a22_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a22_dn3 } remove_ideas = AHGSK_wd_dvl_a22_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a22_dn8 } remove_ideas = AHGSK_wd_dvl_a22_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a23_d2 } remove_ideas = AHGSK_wd_dvl_a23_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a23_dn2 } remove_ideas = AHGSK_wd_dvl_a23_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a23_dn3 } remove_ideas = AHGSK_wd_dvl_a23_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a23_dn7 } remove_ideas = AHGSK_wd_dvl_a23_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a25_d0 } remove_ideas = AHGSK_wd_dvl_a25_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a25_dn5 } remove_ideas = AHGSK_wd_dvl_a25_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a2_d2 } remove_ideas = AHGSK_wd_dvl_a2_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a2_d3 } remove_ideas = AHGSK_wd_dvl_a2_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a2_d7 } remove_ideas = AHGSK_wd_dvl_a2_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a2_dn2 } remove_ideas = AHGSK_wd_dvl_a2_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a3_d2 } remove_ideas = AHGSK_wd_dvl_a3_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a3_d3 } remove_ideas = AHGSK_wd_dvl_a3_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a3_d8 } remove_ideas = AHGSK_wd_dvl_a3_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a3_dn3 } remove_ideas = AHGSK_wd_dvl_a3_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a4_d0 } remove_ideas = AHGSK_wd_dvl_a4_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a4_d1 } remove_ideas = AHGSK_wd_dvl_a4_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a4_d4 } remove_ideas = AHGSK_wd_dvl_a4_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a4_d5 } remove_ideas = AHGSK_wd_dvl_a4_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a4_d9 } remove_ideas = AHGSK_wd_dvl_a4_d9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a4_dn4 } remove_ideas = AHGSK_wd_dvl_a4_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_d0 } remove_ideas = AHGSK_wd_dvl_a5_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_d1 } remove_ideas = AHGSK_wd_dvl_a5_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_d10 } remove_ideas = AHGSK_wd_dvl_a5_d10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_d4 } remove_ideas = AHGSK_wd_dvl_a5_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_d5 } remove_ideas = AHGSK_wd_dvl_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_d6 } remove_ideas = AHGSK_wd_dvl_a5_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_dn1 } remove_ideas = AHGSK_wd_dvl_a5_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a5_dn5 } remove_ideas = AHGSK_wd_dvl_a5_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d0 } remove_ideas = AHGSK_wd_dvl_a6_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d11 } remove_ideas = AHGSK_wd_dvl_a6_d11 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d2 } remove_ideas = AHGSK_wd_dvl_a6_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d3 } remove_ideas = AHGSK_wd_dvl_a6_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d5 } remove_ideas = AHGSK_wd_dvl_a6_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d6 } remove_ideas = AHGSK_wd_dvl_a6_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_d7 } remove_ideas = AHGSK_wd_dvl_a6_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_dn1 } remove_ideas = AHGSK_wd_dvl_a6_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_dn2 } remove_ideas = AHGSK_wd_dvl_a6_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a6_dn6 } remove_ideas = AHGSK_wd_dvl_a6_dn6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d1 } remove_ideas = AHGSK_wd_dvl_a7_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d12 } remove_ideas = AHGSK_wd_dvl_a7_d12 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d2 } remove_ideas = AHGSK_wd_dvl_a7_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d3 } remove_ideas = AHGSK_wd_dvl_a7_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d4 } remove_ideas = AHGSK_wd_dvl_a7_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d6 } remove_ideas = AHGSK_wd_dvl_a7_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d7 } remove_ideas = AHGSK_wd_dvl_a7_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_d8 } remove_ideas = AHGSK_wd_dvl_a7_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_dn1 } remove_ideas = AHGSK_wd_dvl_a7_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_dn2 } remove_ideas = AHGSK_wd_dvl_a7_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_dn3 } remove_ideas = AHGSK_wd_dvl_a7_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a7_dn7 } remove_ideas = AHGSK_wd_dvl_a7_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d0 } remove_ideas = AHGSK_wd_dvl_a8_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d1 } remove_ideas = AHGSK_wd_dvl_a8_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d13 } remove_ideas = AHGSK_wd_dvl_a8_d13 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d2 } remove_ideas = AHGSK_wd_dvl_a8_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d3 } remove_ideas = AHGSK_wd_dvl_a8_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d4 } remove_ideas = AHGSK_wd_dvl_a8_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d5 } remove_ideas = AHGSK_wd_dvl_a8_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d7 } remove_ideas = AHGSK_wd_dvl_a8_d7 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d8 } remove_ideas = AHGSK_wd_dvl_a8_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_d9 } remove_ideas = AHGSK_wd_dvl_a8_d9 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_dn2 } remove_ideas = AHGSK_wd_dvl_a8_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_dn3 } remove_ideas = AHGSK_wd_dvl_a8_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_dn4 } remove_ideas = AHGSK_wd_dvl_a8_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a8_dn8 } remove_ideas = AHGSK_wd_dvl_a8_dn8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d0 } remove_ideas = AHGSK_wd_dvl_a9_d0 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d1 } remove_ideas = AHGSK_wd_dvl_a9_d1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d10 } remove_ideas = AHGSK_wd_dvl_a9_d10 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d2 } remove_ideas = AHGSK_wd_dvl_a9_d2 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d3 } remove_ideas = AHGSK_wd_dvl_a9_d3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d4 } remove_ideas = AHGSK_wd_dvl_a9_d4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d5 } remove_ideas = AHGSK_wd_dvl_a9_d5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d6 } remove_ideas = AHGSK_wd_dvl_a9_d6 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_d8 } remove_ideas = AHGSK_wd_dvl_a9_d8 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_dn1 } remove_ideas = AHGSK_wd_dvl_a9_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_dn3 } remove_ideas = AHGSK_wd_dvl_a9_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_dn4 } remove_ideas = AHGSK_wd_dvl_a9_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_dn5 } remove_ideas = AHGSK_wd_dvl_a9_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_dvl_a9_dn9 } remove_ideas = AHGSK_wd_dvl_a9_dn9 }
+}
+AHGSK_wd_pick_dvl = {
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 0 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a0_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a10_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 10 } } add_ideas = AHGSK_wd_dvl_a10_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 11 } } add_ideas = AHGSK_wd_dvl_a10_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 15 } } add_ideas = AHGSK_wd_dvl_a10_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a10_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a10_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a10_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a10_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a10_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a10_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = 9 } } add_ideas = AHGSK_wd_dvl_a10_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a10_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = -10 } } add_ideas = AHGSK_wd_dvl_a10_dn10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a10_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a10_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a10_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 10 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a10_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a11_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a11_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 10 } } add_ideas = AHGSK_wd_dvl_a11_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a11_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a11_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a11_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a11_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a11_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a11_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a11_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -11 } } add_ideas = AHGSK_wd_dvl_a11_dn11 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a11_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a11_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a11_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a11_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 11 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a11_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a12_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a12_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 13 } } add_ideas = AHGSK_wd_dvl_a12_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a12_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a12_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a12_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a12_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a12_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a12_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = 9 } } add_ideas = AHGSK_wd_dvl_a12_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a12_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -12 } } add_ideas = AHGSK_wd_dvl_a12_dn12 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a12_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a12_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a12_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a12_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a12_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 12 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a12_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a13_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a13_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 12 } } add_ideas = AHGSK_wd_dvl_a13_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a13_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a13_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a13_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a13_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a13_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a13_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a13_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -13 } } add_ideas = AHGSK_wd_dvl_a13_dn13 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a13_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a13_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a13_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a13_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a13_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a13_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 13 } check_variable = { AHGSK_wd_dvl_def = -9 } } add_ideas = AHGSK_wd_dvl_a13_dn9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a14_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a14_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 11 } } add_ideas = AHGSK_wd_dvl_a14_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a14_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a14_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a14_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a14_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a14_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a14_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -10 } } add_ideas = AHGSK_wd_dvl_a14_dn10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a14_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a14_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a14_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a14_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a14_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 14 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a14_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a15_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a15_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 10 } } add_ideas = AHGSK_wd_dvl_a15_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a15_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a15_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a15_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a15_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a15_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -10 } } add_ideas = AHGSK_wd_dvl_a15_dn10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -11 } } add_ideas = AHGSK_wd_dvl_a15_dn11 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -15 } } add_ideas = AHGSK_wd_dvl_a15_dn15 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a15_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a15_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a15_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a15_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a15_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a15_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 15 } check_variable = { AHGSK_wd_dvl_def = -9 } } add_ideas = AHGSK_wd_dvl_a15_dn9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a16_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a16_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a16_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a16_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a16_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = 9 } } add_ideas = AHGSK_wd_dvl_a16_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a16_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -10 } } add_ideas = AHGSK_wd_dvl_a16_dn10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a16_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a16_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a16_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a16_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a16_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 16 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a16_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a17_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a17_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a17_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a17_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a17_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a17_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -13 } } add_ideas = AHGSK_wd_dvl_a17_dn13 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a17_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a17_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a17_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a17_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a17_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a17_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 17 } check_variable = { AHGSK_wd_dvl_def = -9 } } add_ideas = AHGSK_wd_dvl_a17_dn9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a18_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a18_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a18_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a18_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a18_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -12 } } add_ideas = AHGSK_wd_dvl_a18_dn12 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a18_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a18_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a18_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a18_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a18_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 18 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a18_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a19_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a19_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a19_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a19_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = -11 } } add_ideas = AHGSK_wd_dvl_a19_dn11 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a19_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a19_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a19_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a19_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 19 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a19_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a20_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a20_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a20_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a20_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = -10 } } add_ideas = AHGSK_wd_dvl_a20_dn10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a20_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a20_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 20 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a20_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 21 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a21_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 21 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a21_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 21 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a21_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 21 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a21_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 21 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a21_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 21 } check_variable = { AHGSK_wd_dvl_def = -9 } } add_ideas = AHGSK_wd_dvl_a21_dn9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 22 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a22_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 22 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a22_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 22 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a22_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 22 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a22_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 23 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a23_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 23 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a23_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 23 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a23_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 23 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a23_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 25 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a25_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 25 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a25_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 2 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a2_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 2 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a2_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 2 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a2_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 2 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a2_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 3 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a3_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 3 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a3_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 3 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a3_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 3 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a3_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 4 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a4_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 4 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a4_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 4 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a4_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 4 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a4_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 4 } check_variable = { AHGSK_wd_dvl_def = 9 } } add_ideas = AHGSK_wd_dvl_a4_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 4 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a4_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a5_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a5_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = 10 } } add_ideas = AHGSK_wd_dvl_a5_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a5_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a5_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a5_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 5 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a5_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a6_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 11 } } add_ideas = AHGSK_wd_dvl_a6_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a6_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a6_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a6_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a6_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a6_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a6_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a6_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 6 } check_variable = { AHGSK_wd_dvl_def = -6 } } add_ideas = AHGSK_wd_dvl_a6_dn6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a7_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 12 } } add_ideas = AHGSK_wd_dvl_a7_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a7_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a7_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a7_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a7_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a7_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a7_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a7_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a7_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a7_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 7 } check_variable = { AHGSK_wd_dvl_def = -7 } } add_ideas = AHGSK_wd_dvl_a7_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a8_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a8_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 13 } } add_ideas = AHGSK_wd_dvl_a8_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a8_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a8_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a8_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a8_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 7 } } add_ideas = AHGSK_wd_dvl_a8_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a8_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = 9 } } add_ideas = AHGSK_wd_dvl_a8_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = -2 } } add_ideas = AHGSK_wd_dvl_a8_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a8_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a8_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 8 } check_variable = { AHGSK_wd_dvl_def = -8 } } add_ideas = AHGSK_wd_dvl_a8_dn8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 0 } } add_ideas = AHGSK_wd_dvl_a9_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 1 } } add_ideas = AHGSK_wd_dvl_a9_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 10 } } add_ideas = AHGSK_wd_dvl_a9_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 2 } } add_ideas = AHGSK_wd_dvl_a9_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 3 } } add_ideas = AHGSK_wd_dvl_a9_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 4 } } add_ideas = AHGSK_wd_dvl_a9_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 5 } } add_ideas = AHGSK_wd_dvl_a9_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 6 } } add_ideas = AHGSK_wd_dvl_a9_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = 8 } } add_ideas = AHGSK_wd_dvl_a9_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = -1 } } add_ideas = AHGSK_wd_dvl_a9_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = -3 } } add_ideas = AHGSK_wd_dvl_a9_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = -4 } } add_ideas = AHGSK_wd_dvl_a9_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = -5 } } add_ideas = AHGSK_wd_dvl_a9_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_dvl_atk = 9 } check_variable = { AHGSK_wd_dvl_def = -9 } } add_ideas = AHGSK_wd_dvl_a9_dn9 }
+}
+AHGSK_wd_clear_ita = {
+	if = { limit = { has_idea = AHGSK_wd_ita_a10_d0 } remove_ideas = AHGSK_wd_ita_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a10_d10 } remove_ideas = AHGSK_wd_ita_a10_d10 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a10_d6 } remove_ideas = AHGSK_wd_ita_a10_d6 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a10_dn4 } remove_ideas = AHGSK_wd_ita_a10_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a11_d1 } remove_ideas = AHGSK_wd_ita_a11_d1 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a11_d11 } remove_ideas = AHGSK_wd_ita_a11_d11 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a11_d7 } remove_ideas = AHGSK_wd_ita_a11_d7 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a11_dn3 } remove_ideas = AHGSK_wd_ita_a11_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a12_d12 } remove_ideas = AHGSK_wd_ita_a12_d12 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a12_d2 } remove_ideas = AHGSK_wd_ita_a12_d2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a12_d8 } remove_ideas = AHGSK_wd_ita_a12_d8 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a12_dn2 } remove_ideas = AHGSK_wd_ita_a12_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a13_d13 } remove_ideas = AHGSK_wd_ita_a13_d13 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a13_d3 } remove_ideas = AHGSK_wd_ita_a13_d3 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a13_d9 } remove_ideas = AHGSK_wd_ita_a13_d9 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a13_dn1 } remove_ideas = AHGSK_wd_ita_a13_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a14_d0 } remove_ideas = AHGSK_wd_ita_a14_d0 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a14_d10 } remove_ideas = AHGSK_wd_ita_a14_d10 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a14_d14 } remove_ideas = AHGSK_wd_ita_a14_d14 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a14_d4 } remove_ideas = AHGSK_wd_ita_a14_d4 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a15_d1 } remove_ideas = AHGSK_wd_ita_a15_d1 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a15_d11 } remove_ideas = AHGSK_wd_ita_a15_d11 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a15_d15 } remove_ideas = AHGSK_wd_ita_a15_d15 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a15_d5 } remove_ideas = AHGSK_wd_ita_a15_d5 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a16_d12 } remove_ideas = AHGSK_wd_ita_a16_d12 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a16_d16 } remove_ideas = AHGSK_wd_ita_a16_d16 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a16_d2 } remove_ideas = AHGSK_wd_ita_a16_d2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a16_d6 } remove_ideas = AHGSK_wd_ita_a16_d6 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a17_d13 } remove_ideas = AHGSK_wd_ita_a17_d13 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a17_d17 } remove_ideas = AHGSK_wd_ita_a17_d17 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a17_d3 } remove_ideas = AHGSK_wd_ita_a17_d3 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a17_d7 } remove_ideas = AHGSK_wd_ita_a17_d7 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a18_d14 } remove_ideas = AHGSK_wd_ita_a18_d14 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a18_d18 } remove_ideas = AHGSK_wd_ita_a18_d18 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a18_d4 } remove_ideas = AHGSK_wd_ita_a18_d4 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a18_d8 } remove_ideas = AHGSK_wd_ita_a18_d8 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a19_d15 } remove_ideas = AHGSK_wd_ita_a19_d15 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a19_d19 } remove_ideas = AHGSK_wd_ita_a19_d19 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a19_d5 } remove_ideas = AHGSK_wd_ita_a19_d5 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a19_d9 } remove_ideas = AHGSK_wd_ita_a19_d9 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a20_d10 } remove_ideas = AHGSK_wd_ita_a20_d10 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a20_d16 } remove_ideas = AHGSK_wd_ita_a20_d16 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a20_d20 } remove_ideas = AHGSK_wd_ita_a20_d20 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a20_d6 } remove_ideas = AHGSK_wd_ita_a20_d6 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a21_d11 } remove_ideas = AHGSK_wd_ita_a21_d11 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a21_d17 } remove_ideas = AHGSK_wd_ita_a21_d17 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a21_d21 } remove_ideas = AHGSK_wd_ita_a21_d21 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a21_d7 } remove_ideas = AHGSK_wd_ita_a21_d7 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a22_d12 } remove_ideas = AHGSK_wd_ita_a22_d12 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a22_d18 } remove_ideas = AHGSK_wd_ita_a22_d18 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a22_d22 } remove_ideas = AHGSK_wd_ita_a22_d22 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a22_d8 } remove_ideas = AHGSK_wd_ita_a22_d8 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a23_d13 } remove_ideas = AHGSK_wd_ita_a23_d13 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a23_d19 } remove_ideas = AHGSK_wd_ita_a23_d19 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a23_d23 } remove_ideas = AHGSK_wd_ita_a23_d23 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a23_d9 } remove_ideas = AHGSK_wd_ita_a23_d9 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a24_d10 } remove_ideas = AHGSK_wd_ita_a24_d10 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a24_d14 } remove_ideas = AHGSK_wd_ita_a24_d14 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a24_d20 } remove_ideas = AHGSK_wd_ita_a24_d20 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a24_d24 } remove_ideas = AHGSK_wd_ita_a24_d24 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a25_d11 } remove_ideas = AHGSK_wd_ita_a25_d11 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a25_d15 } remove_ideas = AHGSK_wd_ita_a25_d15 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a25_d21 } remove_ideas = AHGSK_wd_ita_a25_d21 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a25_d25 } remove_ideas = AHGSK_wd_ita_a25_d25 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a26_d12 } remove_ideas = AHGSK_wd_ita_a26_d12 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a26_d16 } remove_ideas = AHGSK_wd_ita_a26_d16 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a26_d22 } remove_ideas = AHGSK_wd_ita_a26_d22 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a26_d26 } remove_ideas = AHGSK_wd_ita_a26_d26 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a27_d13 } remove_ideas = AHGSK_wd_ita_a27_d13 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a27_d17 } remove_ideas = AHGSK_wd_ita_a27_d17 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a27_d23 } remove_ideas = AHGSK_wd_ita_a27_d23 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a28_d14 } remove_ideas = AHGSK_wd_ita_a28_d14 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a28_d18 } remove_ideas = AHGSK_wd_ita_a28_d18 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a28_d24 } remove_ideas = AHGSK_wd_ita_a28_d24 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a28_d28 } remove_ideas = AHGSK_wd_ita_a28_d28 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a29_d15 } remove_ideas = AHGSK_wd_ita_a29_d15 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a29_d19 } remove_ideas = AHGSK_wd_ita_a29_d19 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a2_d2 } remove_ideas = AHGSK_wd_ita_a2_d2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a2_dn2 } remove_ideas = AHGSK_wd_ita_a2_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a30_d16 } remove_ideas = AHGSK_wd_ita_a30_d16 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a30_d20 } remove_ideas = AHGSK_wd_ita_a30_d20 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a30_d26 } remove_ideas = AHGSK_wd_ita_a30_d26 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a31_d17 } remove_ideas = AHGSK_wd_ita_a31_d17 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a31_d21 } remove_ideas = AHGSK_wd_ita_a31_d21 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a32_d18 } remove_ideas = AHGSK_wd_ita_a32_d18 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a33_d19 } remove_ideas = AHGSK_wd_ita_a33_d19 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a33_d23 } remove_ideas = AHGSK_wd_ita_a33_d23 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a35_d21 } remove_ideas = AHGSK_wd_ita_a35_d21 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a3_d3 } remove_ideas = AHGSK_wd_ita_a3_d3 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a4_d0 } remove_ideas = AHGSK_wd_ita_a4_d0 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a4_d4 } remove_ideas = AHGSK_wd_ita_a4_d4 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a5_d1 } remove_ideas = AHGSK_wd_ita_a5_d1 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a5_d5 } remove_ideas = AHGSK_wd_ita_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a5_dn5 } remove_ideas = AHGSK_wd_ita_a5_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a6_d2 } remove_ideas = AHGSK_wd_ita_a6_d2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a6_d6 } remove_ideas = AHGSK_wd_ita_a6_d6 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a7_d3 } remove_ideas = AHGSK_wd_ita_a7_d3 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a7_d7 } remove_ideas = AHGSK_wd_ita_a7_d7 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a7_dn3 } remove_ideas = AHGSK_wd_ita_a7_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a7_dn7 } remove_ideas = AHGSK_wd_ita_a7_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a8_d4 } remove_ideas = AHGSK_wd_ita_a8_d4 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a8_d8 } remove_ideas = AHGSK_wd_ita_a8_d8 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a8_dn2 } remove_ideas = AHGSK_wd_ita_a8_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a9_d5 } remove_ideas = AHGSK_wd_ita_a9_d5 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a9_d9 } remove_ideas = AHGSK_wd_ita_a9_d9 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a9_dn1 } remove_ideas = AHGSK_wd_ita_a9_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_ita_a9_dn5 } remove_ideas = AHGSK_wd_ita_a9_dn5 }
+}
+AHGSK_wd_pick_ita = {
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_ita_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_ita_a10_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_ita_a10_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = -4 } } add_ideas = AHGSK_wd_ita_a10_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_ita_a11_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_ita_a11_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_ita_a11_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = -3 } } add_ideas = AHGSK_wd_ita_a11_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_ita_a12_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_ita_a12_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_ita_a12_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_ita_a12_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_ita_a13_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_ita_a13_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_ita_a13_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = -1 } } add_ideas = AHGSK_wd_ita_a13_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_ita_a14_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_ita_a14_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_ita_a14_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_ita_a14_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_ita_a15_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_ita_a15_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_ita_a15_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_ita_a15_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_ita_a16_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_ita_a16_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_ita_a16_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_ita_a16_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_ita_a17_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_ita_a17_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_ita_a17_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_ita_a17_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_ita_a18_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_ita_a18_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_ita_a18_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_ita_a18_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_ita_a19_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_ita_a19_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_ita_a19_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_ita_a19_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_ita_a20_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_ita_a20_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_ita_a20_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_ita_a20_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_ita_a21_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_ita_a21_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_ita_a21_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_ita_a21_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_ita_a22_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_ita_a22_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 22 } } add_ideas = AHGSK_wd_ita_a22_d22 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_ita_a22_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_ita_a23_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_ita_a23_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_ita_a23_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_ita_a23_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_ita_a24_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_ita_a24_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_ita_a24_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 24 } } add_ideas = AHGSK_wd_ita_a24_d24 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_ita_a25_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_ita_a25_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_ita_a25_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 25 } } add_ideas = AHGSK_wd_ita_a25_d25 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_ita_a26_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_ita_a26_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 22 } } add_ideas = AHGSK_wd_ita_a26_d22 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 26 } } add_ideas = AHGSK_wd_ita_a26_d26 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_ita_a27_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_ita_a27_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_ita_a27_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_ita_a28_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_ita_a28_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 24 } } add_ideas = AHGSK_wd_ita_a28_d24 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 28 } } add_ideas = AHGSK_wd_ita_a28_d28 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 29 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_ita_a29_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 29 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_ita_a29_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 2 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_ita_a2_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 2 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_ita_a2_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_ita_a30_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_ita_a30_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 26 } } add_ideas = AHGSK_wd_ita_a30_d26 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 31 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_ita_a31_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 31 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_ita_a31_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 32 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_ita_a32_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 33 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_ita_a33_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 33 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_ita_a33_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 35 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_ita_a35_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 3 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_ita_a3_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 4 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_ita_a4_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 4 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_ita_a4_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_ita_a5_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_ita_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = -5 } } add_ideas = AHGSK_wd_ita_a5_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 6 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_ita_a6_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 6 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_ita_a6_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_ita_a7_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_ita_a7_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = -3 } } add_ideas = AHGSK_wd_ita_a7_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = -7 } } add_ideas = AHGSK_wd_ita_a7_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_ita_a8_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_ita_a8_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_ita_a8_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_ita_a9_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_ita_a9_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = -1 } } add_ideas = AHGSK_wd_ita_a9_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = -5 } } add_ideas = AHGSK_wd_ita_a9_dn5 }
+}
+AHGSK_wd_clear_itasolo = {
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a10_d0 } remove_ideas = AHGSK_wd_itasolo_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a10_d0 } remove_ideas = AHGSK_wd_alssolo_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a10_d10 } remove_ideas = AHGSK_wd_itasolo_a10_d10 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a10_d10 } remove_ideas = AHGSK_wd_alssolo_a10_d10 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a10_d6 } remove_ideas = AHGSK_wd_itasolo_a10_d6 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a10_d6 } remove_ideas = AHGSK_wd_alssolo_a10_d6 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a10_dn4 } remove_ideas = AHGSK_wd_itasolo_a10_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a10_dn4 } remove_ideas = AHGSK_wd_alssolo_a10_dn4 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a11_d1 } remove_ideas = AHGSK_wd_itasolo_a11_d1 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a11_d1 } remove_ideas = AHGSK_wd_alssolo_a11_d1 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a11_d11 } remove_ideas = AHGSK_wd_itasolo_a11_d11 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a11_d11 } remove_ideas = AHGSK_wd_alssolo_a11_d11 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a11_d7 } remove_ideas = AHGSK_wd_itasolo_a11_d7 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a11_d7 } remove_ideas = AHGSK_wd_alssolo_a11_d7 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a11_dn3 } remove_ideas = AHGSK_wd_itasolo_a11_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a11_dn3 } remove_ideas = AHGSK_wd_alssolo_a11_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a12_d12 } remove_ideas = AHGSK_wd_itasolo_a12_d12 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a12_d12 } remove_ideas = AHGSK_wd_alssolo_a12_d12 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a12_d2 } remove_ideas = AHGSK_wd_itasolo_a12_d2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a12_d2 } remove_ideas = AHGSK_wd_alssolo_a12_d2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a12_d8 } remove_ideas = AHGSK_wd_itasolo_a12_d8 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a12_d8 } remove_ideas = AHGSK_wd_alssolo_a12_d8 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a12_dn2 } remove_ideas = AHGSK_wd_itasolo_a12_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a12_dn2 } remove_ideas = AHGSK_wd_alssolo_a12_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a13_d13 } remove_ideas = AHGSK_wd_itasolo_a13_d13 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a13_d13 } remove_ideas = AHGSK_wd_alssolo_a13_d13 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a13_d3 } remove_ideas = AHGSK_wd_itasolo_a13_d3 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a13_d3 } remove_ideas = AHGSK_wd_alssolo_a13_d3 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a13_d9 } remove_ideas = AHGSK_wd_itasolo_a13_d9 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a13_d9 } remove_ideas = AHGSK_wd_alssolo_a13_d9 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a13_dn1 } remove_ideas = AHGSK_wd_itasolo_a13_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a13_dn1 } remove_ideas = AHGSK_wd_alssolo_a13_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a14_d0 } remove_ideas = AHGSK_wd_itasolo_a14_d0 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a14_d0 } remove_ideas = AHGSK_wd_alssolo_a14_d0 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a14_d10 } remove_ideas = AHGSK_wd_itasolo_a14_d10 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a14_d10 } remove_ideas = AHGSK_wd_alssolo_a14_d10 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a14_d14 } remove_ideas = AHGSK_wd_itasolo_a14_d14 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a14_d14 } remove_ideas = AHGSK_wd_alssolo_a14_d14 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a14_d4 } remove_ideas = AHGSK_wd_itasolo_a14_d4 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a14_d4 } remove_ideas = AHGSK_wd_alssolo_a14_d4 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a15_d1 } remove_ideas = AHGSK_wd_itasolo_a15_d1 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a15_d1 } remove_ideas = AHGSK_wd_alssolo_a15_d1 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a15_d11 } remove_ideas = AHGSK_wd_itasolo_a15_d11 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a15_d11 } remove_ideas = AHGSK_wd_alssolo_a15_d11 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a15_d15 } remove_ideas = AHGSK_wd_itasolo_a15_d15 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a15_d15 } remove_ideas = AHGSK_wd_alssolo_a15_d15 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a15_d5 } remove_ideas = AHGSK_wd_itasolo_a15_d5 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a15_d5 } remove_ideas = AHGSK_wd_alssolo_a15_d5 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a16_d12 } remove_ideas = AHGSK_wd_itasolo_a16_d12 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a16_d12 } remove_ideas = AHGSK_wd_alssolo_a16_d12 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a16_d16 } remove_ideas = AHGSK_wd_itasolo_a16_d16 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a16_d16 } remove_ideas = AHGSK_wd_alssolo_a16_d16 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a16_d2 } remove_ideas = AHGSK_wd_itasolo_a16_d2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a16_d2 } remove_ideas = AHGSK_wd_alssolo_a16_d2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a16_d6 } remove_ideas = AHGSK_wd_itasolo_a16_d6 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a16_d6 } remove_ideas = AHGSK_wd_alssolo_a16_d6 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a17_d13 } remove_ideas = AHGSK_wd_itasolo_a17_d13 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a17_d13 } remove_ideas = AHGSK_wd_alssolo_a17_d13 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a17_d17 } remove_ideas = AHGSK_wd_itasolo_a17_d17 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a17_d17 } remove_ideas = AHGSK_wd_alssolo_a17_d17 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a17_d3 } remove_ideas = AHGSK_wd_itasolo_a17_d3 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a17_d3 } remove_ideas = AHGSK_wd_alssolo_a17_d3 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a17_d7 } remove_ideas = AHGSK_wd_itasolo_a17_d7 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a17_d7 } remove_ideas = AHGSK_wd_alssolo_a17_d7 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a18_d14 } remove_ideas = AHGSK_wd_itasolo_a18_d14 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a18_d14 } remove_ideas = AHGSK_wd_alssolo_a18_d14 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a18_d18 } remove_ideas = AHGSK_wd_itasolo_a18_d18 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a18_d18 } remove_ideas = AHGSK_wd_alssolo_a18_d18 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a18_d4 } remove_ideas = AHGSK_wd_itasolo_a18_d4 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a18_d4 } remove_ideas = AHGSK_wd_alssolo_a18_d4 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a18_d8 } remove_ideas = AHGSK_wd_itasolo_a18_d8 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a18_d8 } remove_ideas = AHGSK_wd_alssolo_a18_d8 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a19_d15 } remove_ideas = AHGSK_wd_itasolo_a19_d15 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a19_d15 } remove_ideas = AHGSK_wd_alssolo_a19_d15 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a19_d19 } remove_ideas = AHGSK_wd_itasolo_a19_d19 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a19_d19 } remove_ideas = AHGSK_wd_alssolo_a19_d19 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a19_d5 } remove_ideas = AHGSK_wd_itasolo_a19_d5 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a19_d5 } remove_ideas = AHGSK_wd_alssolo_a19_d5 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a19_d9 } remove_ideas = AHGSK_wd_itasolo_a19_d9 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a19_d9 } remove_ideas = AHGSK_wd_alssolo_a19_d9 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a20_d10 } remove_ideas = AHGSK_wd_itasolo_a20_d10 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a20_d10 } remove_ideas = AHGSK_wd_alssolo_a20_d10 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a20_d16 } remove_ideas = AHGSK_wd_itasolo_a20_d16 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a20_d16 } remove_ideas = AHGSK_wd_alssolo_a20_d16 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a20_d20 } remove_ideas = AHGSK_wd_itasolo_a20_d20 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a20_d20 } remove_ideas = AHGSK_wd_alssolo_a20_d20 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a20_d6 } remove_ideas = AHGSK_wd_itasolo_a20_d6 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a20_d6 } remove_ideas = AHGSK_wd_alssolo_a20_d6 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a21_d11 } remove_ideas = AHGSK_wd_itasolo_a21_d11 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a21_d11 } remove_ideas = AHGSK_wd_alssolo_a21_d11 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a21_d17 } remove_ideas = AHGSK_wd_itasolo_a21_d17 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a21_d17 } remove_ideas = AHGSK_wd_alssolo_a21_d17 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a21_d21 } remove_ideas = AHGSK_wd_itasolo_a21_d21 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a21_d21 } remove_ideas = AHGSK_wd_alssolo_a21_d21 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a21_d7 } remove_ideas = AHGSK_wd_itasolo_a21_d7 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a21_d7 } remove_ideas = AHGSK_wd_alssolo_a21_d7 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a22_d12 } remove_ideas = AHGSK_wd_itasolo_a22_d12 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a22_d12 } remove_ideas = AHGSK_wd_alssolo_a22_d12 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a22_d18 } remove_ideas = AHGSK_wd_itasolo_a22_d18 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a22_d18 } remove_ideas = AHGSK_wd_alssolo_a22_d18 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a22_d22 } remove_ideas = AHGSK_wd_itasolo_a22_d22 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a22_d22 } remove_ideas = AHGSK_wd_alssolo_a22_d22 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a22_d8 } remove_ideas = AHGSK_wd_itasolo_a22_d8 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a22_d8 } remove_ideas = AHGSK_wd_alssolo_a22_d8 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a23_d13 } remove_ideas = AHGSK_wd_itasolo_a23_d13 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a23_d13 } remove_ideas = AHGSK_wd_alssolo_a23_d13 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a23_d19 } remove_ideas = AHGSK_wd_itasolo_a23_d19 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a23_d19 } remove_ideas = AHGSK_wd_alssolo_a23_d19 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a23_d23 } remove_ideas = AHGSK_wd_itasolo_a23_d23 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a23_d23 } remove_ideas = AHGSK_wd_alssolo_a23_d23 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a23_d9 } remove_ideas = AHGSK_wd_itasolo_a23_d9 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a23_d9 } remove_ideas = AHGSK_wd_alssolo_a23_d9 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a24_d10 } remove_ideas = AHGSK_wd_itasolo_a24_d10 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a24_d10 } remove_ideas = AHGSK_wd_alssolo_a24_d10 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a24_d14 } remove_ideas = AHGSK_wd_itasolo_a24_d14 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a24_d14 } remove_ideas = AHGSK_wd_alssolo_a24_d14 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a24_d20 } remove_ideas = AHGSK_wd_itasolo_a24_d20 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a24_d20 } remove_ideas = AHGSK_wd_alssolo_a24_d20 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a24_d24 } remove_ideas = AHGSK_wd_itasolo_a24_d24 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a24_d24 } remove_ideas = AHGSK_wd_alssolo_a24_d24 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a25_d11 } remove_ideas = AHGSK_wd_itasolo_a25_d11 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a25_d11 } remove_ideas = AHGSK_wd_alssolo_a25_d11 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a25_d15 } remove_ideas = AHGSK_wd_itasolo_a25_d15 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a25_d15 } remove_ideas = AHGSK_wd_alssolo_a25_d15 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a25_d21 } remove_ideas = AHGSK_wd_itasolo_a25_d21 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a25_d21 } remove_ideas = AHGSK_wd_alssolo_a25_d21 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a25_d25 } remove_ideas = AHGSK_wd_itasolo_a25_d25 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a25_d25 } remove_ideas = AHGSK_wd_alssolo_a25_d25 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a26_d12 } remove_ideas = AHGSK_wd_itasolo_a26_d12 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a26_d12 } remove_ideas = AHGSK_wd_alssolo_a26_d12 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a26_d16 } remove_ideas = AHGSK_wd_itasolo_a26_d16 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a26_d16 } remove_ideas = AHGSK_wd_alssolo_a26_d16 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a26_d22 } remove_ideas = AHGSK_wd_itasolo_a26_d22 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a26_d22 } remove_ideas = AHGSK_wd_alssolo_a26_d22 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a26_d26 } remove_ideas = AHGSK_wd_itasolo_a26_d26 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a26_d26 } remove_ideas = AHGSK_wd_alssolo_a26_d26 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a27_d13 } remove_ideas = AHGSK_wd_itasolo_a27_d13 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a27_d13 } remove_ideas = AHGSK_wd_alssolo_a27_d13 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a27_d17 } remove_ideas = AHGSK_wd_itasolo_a27_d17 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a27_d17 } remove_ideas = AHGSK_wd_alssolo_a27_d17 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a27_d23 } remove_ideas = AHGSK_wd_itasolo_a27_d23 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a27_d23 } remove_ideas = AHGSK_wd_alssolo_a27_d23 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a28_d14 } remove_ideas = AHGSK_wd_itasolo_a28_d14 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a28_d14 } remove_ideas = AHGSK_wd_alssolo_a28_d14 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a28_d18 } remove_ideas = AHGSK_wd_itasolo_a28_d18 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a28_d18 } remove_ideas = AHGSK_wd_alssolo_a28_d18 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a28_d24 } remove_ideas = AHGSK_wd_itasolo_a28_d24 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a28_d24 } remove_ideas = AHGSK_wd_alssolo_a28_d24 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a28_d28 } remove_ideas = AHGSK_wd_itasolo_a28_d28 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a28_d28 } remove_ideas = AHGSK_wd_alssolo_a28_d28 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a29_d15 } remove_ideas = AHGSK_wd_itasolo_a29_d15 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a29_d15 } remove_ideas = AHGSK_wd_alssolo_a29_d15 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a29_d19 } remove_ideas = AHGSK_wd_itasolo_a29_d19 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a29_d19 } remove_ideas = AHGSK_wd_alssolo_a29_d19 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a2_d2 } remove_ideas = AHGSK_wd_itasolo_a2_d2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a2_d2 } remove_ideas = AHGSK_wd_alssolo_a2_d2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a2_dn2 } remove_ideas = AHGSK_wd_itasolo_a2_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a2_dn2 } remove_ideas = AHGSK_wd_alssolo_a2_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a30_d16 } remove_ideas = AHGSK_wd_itasolo_a30_d16 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a30_d16 } remove_ideas = AHGSK_wd_alssolo_a30_d16 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a30_d20 } remove_ideas = AHGSK_wd_itasolo_a30_d20 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a30_d20 } remove_ideas = AHGSK_wd_alssolo_a30_d20 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a30_d26 } remove_ideas = AHGSK_wd_itasolo_a30_d26 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a30_d26 } remove_ideas = AHGSK_wd_alssolo_a30_d26 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a31_d17 } remove_ideas = AHGSK_wd_itasolo_a31_d17 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a31_d17 } remove_ideas = AHGSK_wd_alssolo_a31_d17 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a31_d21 } remove_ideas = AHGSK_wd_itasolo_a31_d21 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a31_d21 } remove_ideas = AHGSK_wd_alssolo_a31_d21 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a32_d18 } remove_ideas = AHGSK_wd_itasolo_a32_d18 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a32_d18 } remove_ideas = AHGSK_wd_alssolo_a32_d18 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a33_d19 } remove_ideas = AHGSK_wd_itasolo_a33_d19 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a33_d19 } remove_ideas = AHGSK_wd_alssolo_a33_d19 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a33_d23 } remove_ideas = AHGSK_wd_itasolo_a33_d23 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a33_d23 } remove_ideas = AHGSK_wd_alssolo_a33_d23 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a35_d21 } remove_ideas = AHGSK_wd_itasolo_a35_d21 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a35_d21 } remove_ideas = AHGSK_wd_alssolo_a35_d21 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a3_d3 } remove_ideas = AHGSK_wd_itasolo_a3_d3 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a3_d3 } remove_ideas = AHGSK_wd_alssolo_a3_d3 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a4_d0 } remove_ideas = AHGSK_wd_itasolo_a4_d0 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a4_d0 } remove_ideas = AHGSK_wd_alssolo_a4_d0 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a4_d4 } remove_ideas = AHGSK_wd_itasolo_a4_d4 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a4_d4 } remove_ideas = AHGSK_wd_alssolo_a4_d4 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a5_d1 } remove_ideas = AHGSK_wd_itasolo_a5_d1 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a5_d1 } remove_ideas = AHGSK_wd_alssolo_a5_d1 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a5_d5 } remove_ideas = AHGSK_wd_itasolo_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a5_d5 } remove_ideas = AHGSK_wd_alssolo_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a5_dn5 } remove_ideas = AHGSK_wd_itasolo_a5_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a5_dn5 } remove_ideas = AHGSK_wd_alssolo_a5_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a6_d2 } remove_ideas = AHGSK_wd_itasolo_a6_d2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a6_d2 } remove_ideas = AHGSK_wd_alssolo_a6_d2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a6_d6 } remove_ideas = AHGSK_wd_itasolo_a6_d6 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a6_d6 } remove_ideas = AHGSK_wd_alssolo_a6_d6 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a7_d3 } remove_ideas = AHGSK_wd_itasolo_a7_d3 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a7_d3 } remove_ideas = AHGSK_wd_alssolo_a7_d3 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a7_d7 } remove_ideas = AHGSK_wd_itasolo_a7_d7 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a7_d7 } remove_ideas = AHGSK_wd_alssolo_a7_d7 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a7_dn3 } remove_ideas = AHGSK_wd_itasolo_a7_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a7_dn3 } remove_ideas = AHGSK_wd_alssolo_a7_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a7_dn7 } remove_ideas = AHGSK_wd_itasolo_a7_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a7_dn7 } remove_ideas = AHGSK_wd_alssolo_a7_dn7 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a8_d4 } remove_ideas = AHGSK_wd_itasolo_a8_d4 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a8_d4 } remove_ideas = AHGSK_wd_alssolo_a8_d4 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a8_d8 } remove_ideas = AHGSK_wd_itasolo_a8_d8 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a8_d8 } remove_ideas = AHGSK_wd_alssolo_a8_d8 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a8_dn2 } remove_ideas = AHGSK_wd_itasolo_a8_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a8_dn2 } remove_ideas = AHGSK_wd_alssolo_a8_dn2 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a9_d5 } remove_ideas = AHGSK_wd_itasolo_a9_d5 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a9_d5 } remove_ideas = AHGSK_wd_alssolo_a9_d5 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a9_d9 } remove_ideas = AHGSK_wd_itasolo_a9_d9 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a9_d9 } remove_ideas = AHGSK_wd_alssolo_a9_d9 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a9_dn1 } remove_ideas = AHGSK_wd_itasolo_a9_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a9_dn1 } remove_ideas = AHGSK_wd_alssolo_a9_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_itasolo_a9_dn5 } remove_ideas = AHGSK_wd_itasolo_a9_dn5 }
+	if = { limit = { has_idea = AHGSK_wd_alssolo_a9_dn5 } remove_ideas = AHGSK_wd_alssolo_a9_dn5 }
+}
+AHGSK_wd_pick_itasolo = {
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_itasolo_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_itasolo_a10_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_itasolo_a10_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = -4 } } add_ideas = AHGSK_wd_itasolo_a10_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_itasolo_a11_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_itasolo_a11_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_itasolo_a11_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = -3 } } add_ideas = AHGSK_wd_itasolo_a11_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_itasolo_a12_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_itasolo_a12_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_itasolo_a12_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_itasolo_a12_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_itasolo_a13_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_itasolo_a13_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_itasolo_a13_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = -1 } } add_ideas = AHGSK_wd_itasolo_a13_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_itasolo_a14_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_itasolo_a14_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_itasolo_a14_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_itasolo_a14_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_itasolo_a15_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_itasolo_a15_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_itasolo_a15_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_itasolo_a15_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_itasolo_a16_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_itasolo_a16_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_itasolo_a16_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_itasolo_a16_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_itasolo_a17_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_itasolo_a17_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_itasolo_a17_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_itasolo_a17_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_itasolo_a18_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_itasolo_a18_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_itasolo_a18_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_itasolo_a18_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_itasolo_a19_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_itasolo_a19_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_itasolo_a19_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_itasolo_a19_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_itasolo_a20_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_itasolo_a20_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_itasolo_a20_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_itasolo_a20_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_itasolo_a21_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_itasolo_a21_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_itasolo_a21_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_itasolo_a21_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_itasolo_a22_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_itasolo_a22_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 22 } } add_ideas = AHGSK_wd_itasolo_a22_d22 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_itasolo_a22_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_itasolo_a23_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_itasolo_a23_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_itasolo_a23_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_itasolo_a23_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_itasolo_a24_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_itasolo_a24_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_itasolo_a24_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 24 } } add_ideas = AHGSK_wd_itasolo_a24_d24 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_itasolo_a25_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_itasolo_a25_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_itasolo_a25_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 25 } } add_ideas = AHGSK_wd_itasolo_a25_d25 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_itasolo_a26_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_itasolo_a26_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 22 } } add_ideas = AHGSK_wd_itasolo_a26_d22 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 26 } } add_ideas = AHGSK_wd_itasolo_a26_d26 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_itasolo_a27_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_itasolo_a27_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_itasolo_a27_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_itasolo_a28_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_itasolo_a28_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 24 } } add_ideas = AHGSK_wd_itasolo_a28_d24 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 28 } } add_ideas = AHGSK_wd_itasolo_a28_d28 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 29 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_itasolo_a29_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 29 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_itasolo_a29_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 2 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_itasolo_a2_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 2 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_itasolo_a2_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_itasolo_a30_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_itasolo_a30_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 26 } } add_ideas = AHGSK_wd_itasolo_a30_d26 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 31 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_itasolo_a31_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 31 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_itasolo_a31_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 32 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_itasolo_a32_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 33 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_itasolo_a33_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 33 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_itasolo_a33_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 35 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_itasolo_a35_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 3 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_itasolo_a3_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 4 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_itasolo_a4_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 4 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_itasolo_a4_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_itasolo_a5_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_itasolo_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = -5 } } add_ideas = AHGSK_wd_itasolo_a5_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 6 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_itasolo_a6_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 6 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_itasolo_a6_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_itasolo_a7_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_itasolo_a7_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = -3 } } add_ideas = AHGSK_wd_itasolo_a7_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = -7 } } add_ideas = AHGSK_wd_itasolo_a7_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_itasolo_a8_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_itasolo_a8_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_itasolo_a8_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_itasolo_a9_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_itasolo_a9_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = -1 } } add_ideas = AHGSK_wd_itasolo_a9_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = -5 } } add_ideas = AHGSK_wd_itasolo_a9_dn5 }
+}
+AHGSK_wd_pick_alssolo = {
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_alssolo_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_alssolo_a10_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_alssolo_a10_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 10 } check_variable = { AHGSK_wd_ita_def = -4 } } add_ideas = AHGSK_wd_alssolo_a10_dn4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_alssolo_a11_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_alssolo_a11_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_alssolo_a11_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 11 } check_variable = { AHGSK_wd_ita_def = -3 } } add_ideas = AHGSK_wd_alssolo_a11_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_alssolo_a12_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_alssolo_a12_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_alssolo_a12_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 12 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_alssolo_a12_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_alssolo_a13_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_alssolo_a13_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_alssolo_a13_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 13 } check_variable = { AHGSK_wd_ita_def = -1 } } add_ideas = AHGSK_wd_alssolo_a13_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_alssolo_a14_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_alssolo_a14_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_alssolo_a14_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 14 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_alssolo_a14_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_alssolo_a15_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_alssolo_a15_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_alssolo_a15_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 15 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_alssolo_a15_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_alssolo_a16_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_alssolo_a16_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_alssolo_a16_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 16 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_alssolo_a16_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_alssolo_a17_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_alssolo_a17_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_alssolo_a17_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 17 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_alssolo_a17_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_alssolo_a18_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_alssolo_a18_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_alssolo_a18_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 18 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_alssolo_a18_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_alssolo_a19_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_alssolo_a19_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_alssolo_a19_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 19 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_alssolo_a19_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_alssolo_a20_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_alssolo_a20_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_alssolo_a20_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 20 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_alssolo_a20_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_alssolo_a21_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_alssolo_a21_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_alssolo_a21_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 21 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_alssolo_a21_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_alssolo_a22_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_alssolo_a22_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 22 } } add_ideas = AHGSK_wd_alssolo_a22_d22 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 22 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_alssolo_a22_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_alssolo_a23_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_alssolo_a23_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_alssolo_a23_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 23 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_alssolo_a23_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 10 } } add_ideas = AHGSK_wd_alssolo_a24_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_alssolo_a24_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_alssolo_a24_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 24 } check_variable = { AHGSK_wd_ita_def = 24 } } add_ideas = AHGSK_wd_alssolo_a24_d24 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 11 } } add_ideas = AHGSK_wd_alssolo_a25_d11 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_alssolo_a25_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_alssolo_a25_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 25 } check_variable = { AHGSK_wd_ita_def = 25 } } add_ideas = AHGSK_wd_alssolo_a25_d25 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 12 } } add_ideas = AHGSK_wd_alssolo_a26_d12 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_alssolo_a26_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 22 } } add_ideas = AHGSK_wd_alssolo_a26_d22 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 26 } check_variable = { AHGSK_wd_ita_def = 26 } } add_ideas = AHGSK_wd_alssolo_a26_d26 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 13 } } add_ideas = AHGSK_wd_alssolo_a27_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_alssolo_a27_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 27 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_alssolo_a27_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 14 } } add_ideas = AHGSK_wd_alssolo_a28_d14 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_alssolo_a28_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 24 } } add_ideas = AHGSK_wd_alssolo_a28_d24 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 28 } check_variable = { AHGSK_wd_ita_def = 28 } } add_ideas = AHGSK_wd_alssolo_a28_d28 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 29 } check_variable = { AHGSK_wd_ita_def = 15 } } add_ideas = AHGSK_wd_alssolo_a29_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 29 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_alssolo_a29_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 2 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_alssolo_a2_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 2 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_alssolo_a2_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 16 } } add_ideas = AHGSK_wd_alssolo_a30_d16 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 20 } } add_ideas = AHGSK_wd_alssolo_a30_d20 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 30 } check_variable = { AHGSK_wd_ita_def = 26 } } add_ideas = AHGSK_wd_alssolo_a30_d26 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 31 } check_variable = { AHGSK_wd_ita_def = 17 } } add_ideas = AHGSK_wd_alssolo_a31_d17 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 31 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_alssolo_a31_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 32 } check_variable = { AHGSK_wd_ita_def = 18 } } add_ideas = AHGSK_wd_alssolo_a32_d18 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 33 } check_variable = { AHGSK_wd_ita_def = 19 } } add_ideas = AHGSK_wd_alssolo_a33_d19 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 33 } check_variable = { AHGSK_wd_ita_def = 23 } } add_ideas = AHGSK_wd_alssolo_a33_d23 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 35 } check_variable = { AHGSK_wd_ita_def = 21 } } add_ideas = AHGSK_wd_alssolo_a35_d21 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 3 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_alssolo_a3_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 4 } check_variable = { AHGSK_wd_ita_def = 0 } } add_ideas = AHGSK_wd_alssolo_a4_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 4 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_alssolo_a4_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = 1 } } add_ideas = AHGSK_wd_alssolo_a5_d1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_alssolo_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 5 } check_variable = { AHGSK_wd_ita_def = -5 } } add_ideas = AHGSK_wd_alssolo_a5_dn5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 6 } check_variable = { AHGSK_wd_ita_def = 2 } } add_ideas = AHGSK_wd_alssolo_a6_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 6 } check_variable = { AHGSK_wd_ita_def = 6 } } add_ideas = AHGSK_wd_alssolo_a6_d6 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = 3 } } add_ideas = AHGSK_wd_alssolo_a7_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = 7 } } add_ideas = AHGSK_wd_alssolo_a7_d7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = -3 } } add_ideas = AHGSK_wd_alssolo_a7_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 7 } check_variable = { AHGSK_wd_ita_def = -7 } } add_ideas = AHGSK_wd_alssolo_a7_dn7 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = 4 } } add_ideas = AHGSK_wd_alssolo_a8_d4 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = 8 } } add_ideas = AHGSK_wd_alssolo_a8_d8 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 8 } check_variable = { AHGSK_wd_ita_def = -2 } } add_ideas = AHGSK_wd_alssolo_a8_dn2 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = 5 } } add_ideas = AHGSK_wd_alssolo_a9_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = 9 } } add_ideas = AHGSK_wd_alssolo_a9_d9 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = -1 } } add_ideas = AHGSK_wd_alssolo_a9_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ita_atk = 9 } check_variable = { AHGSK_wd_ita_def = -5 } } add_ideas = AHGSK_wd_alssolo_a9_dn5 }
+}
+AHGSK_wd_clear_ger = {
+	if = { limit = { has_idea = AHGSK_wd_ger_a2_d2 } remove_ideas = AHGSK_wd_ger_a2_d2 }
+	if = { limit = { has_idea = AHGSK_wd_ger_a3_d3 } remove_ideas = AHGSK_wd_ger_a3_d3 }
+	if = { limit = { has_idea = AHGSK_wd_ger_a3_dn3 } remove_ideas = AHGSK_wd_ger_a3_dn3 }
+	if = { limit = { has_idea = AHGSK_wd_ger_a5_d5 } remove_ideas = AHGSK_wd_ger_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_ger_a5_dn1 } remove_ideas = AHGSK_wd_ger_a5_dn1 }
+	if = { limit = { has_idea = AHGSK_wd_ger_a6_d0 } remove_ideas = AHGSK_wd_ger_a6_d0 }
+	if = { limit = { has_idea = AHGSK_wd_ger_a8_d2 } remove_ideas = AHGSK_wd_ger_a8_d2 }
+}
+AHGSK_wd_pick_ger = {
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 2 } check_variable = { AHGSK_wd_ger_def = 2 } } add_ideas = AHGSK_wd_ger_a2_d2 }
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 3 } check_variable = { AHGSK_wd_ger_def = 3 } } add_ideas = AHGSK_wd_ger_a3_d3 }
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 3 } check_variable = { AHGSK_wd_ger_def = -3 } } add_ideas = AHGSK_wd_ger_a3_dn3 }
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 5 } check_variable = { AHGSK_wd_ger_def = 5 } } add_ideas = AHGSK_wd_ger_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 5 } check_variable = { AHGSK_wd_ger_def = -1 } } add_ideas = AHGSK_wd_ger_a5_dn1 }
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 6 } check_variable = { AHGSK_wd_ger_def = 0 } } add_ideas = AHGSK_wd_ger_a6_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_ger_atk = 8 } check_variable = { AHGSK_wd_ger_def = 2 } } add_ideas = AHGSK_wd_ger_a8_d2 }
+}
+AHGSK_wd_clear_eng = {
+	if = { limit = { has_idea = AHGSK_wd_eng_a10_d0 } remove_ideas = AHGSK_wd_eng_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_eng_a5_d5 } remove_ideas = AHGSK_wd_eng_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_eng_an5_d15 } remove_ideas = AHGSK_wd_eng_an5_d15 }
+	if = { limit = { has_idea = AHGSK_wd_eng_a15_d5 } remove_ideas = AHGSK_wd_eng_a15_d5 }
+	if = { limit = { has_idea = AHGSK_wd_eng_a10_d5 } remove_ideas = AHGSK_wd_eng_a10_d5 }
+}
+AHGSK_wd_pick_eng = {
+	if = { limit = { check_variable = { AHGSK_wd_eng_atk = 10 } check_variable = { AHGSK_wd_eng_def = 0 } } add_ideas = AHGSK_wd_eng_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_eng_atk = 5 } check_variable = { AHGSK_wd_eng_def = 5 } } add_ideas = AHGSK_wd_eng_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_eng_atk = -5 } check_variable = { AHGSK_wd_eng_def = 15 } } add_ideas = AHGSK_wd_eng_an5_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_eng_atk = 15 } check_variable = { AHGSK_wd_eng_def = 5 } } add_ideas = AHGSK_wd_eng_a15_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_eng_atk = 10 } check_variable = { AHGSK_wd_eng_def = 5 } } add_ideas = AHGSK_wd_eng_a10_d5 }
+}
+AHGSK_wd_clear_jap = {
+	if = { limit = { has_idea = AHGSK_wd_jap_a10_d0 } remove_ideas = AHGSK_wd_jap_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_jap_a5_d5 } remove_ideas = AHGSK_wd_jap_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_jap_a10_d5 } remove_ideas = AHGSK_wd_jap_a10_d5 }
+	if = { limit = { has_idea = AHGSK_wd_jap_a13_d13 } remove_ideas = AHGSK_wd_jap_a13_d13 }
+	if = { limit = { has_idea = AHGSK_wd_jap_a18_d13 } remove_ideas = AHGSK_wd_jap_a18_d13 }
+}
+AHGSK_wd_pick_jap = {
+	if = { limit = { check_variable = { AHGSK_wd_jap_atk = 10 } check_variable = { AHGSK_wd_jap_def = 0 } } add_ideas = AHGSK_wd_jap_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_jap_atk = 5 } check_variable = { AHGSK_wd_jap_def = 5 } } add_ideas = AHGSK_wd_jap_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_jap_atk = 10 } check_variable = { AHGSK_wd_jap_def = 5 } } add_ideas = AHGSK_wd_jap_a10_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_jap_atk = 13 } check_variable = { AHGSK_wd_jap_def = 13 } } add_ideas = AHGSK_wd_jap_a13_d13 }
+	if = { limit = { check_variable = { AHGSK_wd_jap_atk = 18 } check_variable = { AHGSK_wd_jap_def = 13 } } add_ideas = AHGSK_wd_jap_a18_d13 }
+}
+AHGSK_wd_clear_usa = {
+	if = { limit = { has_idea = AHGSK_wd_usa_a5_d0 } remove_ideas = AHGSK_wd_usa_a5_d0 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a10_d0 } remove_ideas = AHGSK_wd_usa_a10_d0 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a15_d0 } remove_ideas = AHGSK_wd_usa_a15_d0 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a5_d5 } remove_ideas = AHGSK_wd_usa_a5_d5 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a8_d5 } remove_ideas = AHGSK_wd_usa_a8_d5 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a10_d10 } remove_ideas = AHGSK_wd_usa_a10_d10 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a13_d10 } remove_ideas = AHGSK_wd_usa_a13_d10 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a15_d15 } remove_ideas = AHGSK_wd_usa_a15_d15 }
+	if = { limit = { has_idea = AHGSK_wd_usa_a18_d15 } remove_ideas = AHGSK_wd_usa_a18_d15 }
+}
+AHGSK_wd_pick_usa = {
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 5 } check_variable = { AHGSK_wd_usa_def = 0 } } add_ideas = AHGSK_wd_usa_a5_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 10 } check_variable = { AHGSK_wd_usa_def = 0 } } add_ideas = AHGSK_wd_usa_a10_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 15 } check_variable = { AHGSK_wd_usa_def = 0 } } add_ideas = AHGSK_wd_usa_a15_d0 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 5 } check_variable = { AHGSK_wd_usa_def = 5 } } add_ideas = AHGSK_wd_usa_a5_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 8 } check_variable = { AHGSK_wd_usa_def = 5 } } add_ideas = AHGSK_wd_usa_a8_d5 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 10 } check_variable = { AHGSK_wd_usa_def = 10 } } add_ideas = AHGSK_wd_usa_a10_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 13 } check_variable = { AHGSK_wd_usa_def = 10 } } add_ideas = AHGSK_wd_usa_a13_d10 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 15 } check_variable = { AHGSK_wd_usa_def = 15 } } add_ideas = AHGSK_wd_usa_a15_d15 }
+	if = { limit = { check_variable = { AHGSK_wd_usa_atk = 18 } check_variable = { AHGSK_wd_usa_def = 15 } } add_ideas = AHGSK_wd_usa_a18_d15 }
+}
+
+AHGSK_wd_ensure_vars = {
+	if = { limit = { NOT = { has_variable = AHGSK_wd_dvl_atk_perm } } set_variable = { AHGSK_wd_dvl_atk_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_dvl_def_perm } } set_variable = { AHGSK_wd_dvl_def_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_dvl_atk_applied } } set_variable = { AHGSK_wd_dvl_atk_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_dvl_def_applied } } set_variable = { AHGSK_wd_dvl_def_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ita_perm } } set_variable = { AHGSK_wd_ita_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ita_atk_applied } } set_variable = { AHGSK_wd_ita_atk_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ita_def_applied } } set_variable = { AHGSK_wd_ita_def_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ger_perm } } set_variable = { AHGSK_wd_ger_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ger_atk_applied } } set_variable = { AHGSK_wd_ger_atk_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ger_def_applied } } set_variable = { AHGSK_wd_ger_def_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_eng_atk_perm } } set_variable = { AHGSK_wd_eng_atk_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_eng_def_perm } } set_variable = { AHGSK_wd_eng_def_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_eng_atk_applied } } set_variable = { AHGSK_wd_eng_atk_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_eng_def_applied } } set_variable = { AHGSK_wd_eng_def_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_jap_atk_perm } } set_variable = { AHGSK_wd_jap_atk_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_jap_def_perm } } set_variable = { AHGSK_wd_jap_def_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_jap_atk_applied } } set_variable = { AHGSK_wd_jap_atk_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_jap_def_applied } } set_variable = { AHGSK_wd_jap_def_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_usa_atk_perm } } set_variable = { AHGSK_wd_usa_atk_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_usa_def_perm } } set_variable = { AHGSK_wd_usa_def_perm = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_usa_atk_applied } } set_variable = { AHGSK_wd_usa_atk_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_usa_def_applied } } set_variable = { AHGSK_wd_usa_def_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_ita_up_applied } } set_variable = { AHGSK_wd_ita_up_applied = -999 } }
+	if = { limit = { NOT = { has_variable = AHGSK_wd_als_up_applied } } set_variable = { AHGSK_wd_als_up_applied = -999 } }
+}
+
+AHGSK_wd_migrate_legacy = {
+	if = {
+		limit = { NOT = { has_country_flag = AHGSK_wd_spirit_migrated } }
+		if = { limit = { has_idea = AHGSK_perm_dvl_2 } add_to_variable = { AHGSK_wd_dvl_atk_perm = 2 } add_to_variable = { AHGSK_wd_dvl_def_perm = 2 } remove_ideas = AHGSK_perm_dvl_2 }
+		if = { limit = { has_idea = AHGSK_perm_dvl_3 } add_to_variable = { AHGSK_wd_dvl_atk_perm = 3 } add_to_variable = { AHGSK_wd_dvl_def_perm = 3 } remove_ideas = AHGSK_perm_dvl_3 }
+		if = { limit = { has_idea = AHGSK_perm_ita_2 } add_to_variable = { AHGSK_wd_ita_perm = 2 } remove_ideas = AHGSK_perm_ita_2 }
+		if = { limit = { has_idea = AHGSK_perm_ita_3 } add_to_variable = { AHGSK_wd_ita_perm = 3 } remove_ideas = AHGSK_perm_ita_3 }
+		if = { limit = { has_idea = AHGSK_perm_ita_5 } add_to_variable = { AHGSK_wd_ita_perm = 5 } remove_ideas = AHGSK_perm_ita_5 }
+		if = { limit = { has_idea = AHGSK_perm_ita_10 } add_to_variable = { AHGSK_wd_ita_perm = 10 } remove_ideas = AHGSK_perm_ita_10 }
+		if = { limit = { has_idea = AHGSK_perm_ger_2 } add_to_variable = { AHGSK_wd_ger_perm = 2 } remove_ideas = AHGSK_perm_ger_2 }
+		if = { limit = { has_idea = AHGSK_perm_ger_3 } add_to_variable = { AHGSK_wd_ger_perm = 3 } remove_ideas = AHGSK_perm_ger_3 }
+		if = { limit = { has_idea = AHGSK_anti_dvl_posture } add_to_variable = { AHGSK_wd_dvl_def_perm = 5 } remove_ideas = AHGSK_anti_dvl_posture }
+		set_country_flag = AHGSK_wd_spirit_migrated
+	}
+}
+
+AHGSK_refresh_war_dept_spirit = {
+	AHGSK_wd_ensure_vars = yes
+	AHGSK_wd_migrate_legacy = yes
+
+	if = {
+		limit = {
+			OR = {
+				NOT = { country_exists = DVL }
+				has_country_flag = AHGSK_wd_dvl_voided
+				DVL = { is_subject_of = ROOT }
+			}
+		}
+		set_country_flag = AHGSK_wd_dvl_voided
+		set_variable = { AHGSK_wd_dvl_atk_perm = 0 }
+		set_variable = { AHGSK_wd_dvl_def_perm = 0 }
+	}
+	set_variable = { AHGSK_wd_dvl_atk_temp = 0 }
+	set_variable = { AHGSK_wd_dvl_def_temp = 0 }
+	if = {
+		limit = {
+			country_exists = DVL
+			NOT = { has_country_flag = AHGSK_wd_dvl_voided }
+		}
+		if = { limit = { has_active_mission = AHGSK_mission_ky_rhineland } add_to_variable = { AHGSK_wd_dvl_atk_temp = 3 } add_to_variable = { AHGSK_wd_dvl_def_temp = -3 } }
+		if = { limit = { has_active_mission = AHGSK_mission_encircle_rhine } add_to_variable = { AHGSK_wd_dvl_atk_temp = 2 } add_to_variable = { AHGSK_wd_dvl_def_temp = -2 } }
+		if = { limit = { has_active_mission = AHGSK_mission_to_bohemia } add_to_variable = { AHGSK_wd_dvl_atk_temp = 3 } add_to_variable = { AHGSK_wd_dvl_def_temp = -3 } }
+		if = { limit = { has_active_mission = AHGSK_mission_hamburg } add_to_variable = { AHGSK_wd_dvl_atk_temp = 2 } add_to_variable = { AHGSK_wd_dvl_def_temp = -2 } }
+		if = { limit = { has_active_mission = AHGSK_mission_berlin } add_to_variable = { AHGSK_wd_dvl_atk_temp = 5 } add_to_variable = { AHGSK_wd_dvl_def_temp = -5 } }
+	}
+	set_variable = { AHGSK_wd_dvl_atk = AHGSK_wd_dvl_atk_perm }
+	add_to_variable = { AHGSK_wd_dvl_atk = AHGSK_wd_dvl_atk_temp }
+	set_variable = { AHGSK_wd_dvl_def = AHGSK_wd_dvl_def_perm }
+	add_to_variable = { AHGSK_wd_dvl_def = AHGSK_wd_dvl_def_temp }
+	if = {
+		limit = {
+			OR = {
+				NOT = { check_variable = { AHGSK_wd_dvl_atk = AHGSK_wd_dvl_atk_applied } }
+				NOT = { check_variable = { AHGSK_wd_dvl_def = AHGSK_wd_dvl_def_applied } }
+			}
+		}
+		AHGSK_wd_clear_dvl = yes
+		AHGSK_wd_pick_dvl = yes
+		set_variable = { AHGSK_wd_dvl_atk_applied = AHGSK_wd_dvl_atk }
+		set_variable = { AHGSK_wd_dvl_def_applied = AHGSK_wd_dvl_def }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = AHGSK_wd_ita_voided
+				AND = {
+					NOT = { country_exists = ITA }
+					NOT = { country_exists = ALS }
+				}
+				ITA = { is_subject_of = ROOT }
+				ALS = { is_subject_of = ROOT }
+			}
+		}
+		set_country_flag = AHGSK_wd_ita_voided
+		set_variable = { AHGSK_wd_ita_perm = 0 }
+	}
+	set_variable = { AHGSK_wd_ita_up = 0 }
+	set_variable = { AHGSK_wd_als_up = 0 }
+	if = {
+		limit = {
+			country_exists = ITA
+			NOT = { has_country_flag = AHGSK_wd_ita_voided }
+		}
+		set_variable = { AHGSK_wd_ita_up = 1 }
+	}
+	if = {
+		limit = {
+			country_exists = ALS
+			NOT = { has_country_flag = AHGSK_wd_ita_voided }
+		}
+		set_variable = { AHGSK_wd_als_up = 1 }
+	}
+	set_variable = { AHGSK_wd_ita_atk_temp = 0 }
+	set_variable = { AHGSK_wd_ita_def_temp = 0 }
+	if = {
+		limit = { NOT = { has_country_flag = AHGSK_wd_ita_voided } }
+		if = { limit = { has_active_mission = AHGSK_mission_take_sardinia } add_to_variable = { AHGSK_wd_ita_atk_temp = 2 } add_to_variable = { AHGSK_wd_ita_def_temp = -2 } }
+		if = { limit = { has_active_mission = AHGSK_mission_youkai_mountain } add_to_variable = { AHGSK_wd_ita_atk_temp = 3 } add_to_variable = { AHGSK_wd_ita_def_temp = 3 } }
+		if = { limit = { has_active_mission = AHGSK_mission_po_river } add_to_variable = { AHGSK_wd_ita_atk_temp = 3 } add_to_variable = { AHGSK_wd_ita_def_temp = 3 } }
+		if = { limit = { has_active_mission = AHGSK_mission_rome } add_to_variable = { AHGSK_wd_ita_atk_temp = 5 } add_to_variable = { AHGSK_wd_ita_def_temp = -5 } }
+	}
+	set_variable = { AHGSK_wd_ita_atk = AHGSK_wd_ita_perm }
+	add_to_variable = { AHGSK_wd_ita_atk = AHGSK_wd_ita_atk_temp }
+	set_variable = { AHGSK_wd_ita_def = AHGSK_wd_ita_perm }
+	add_to_variable = { AHGSK_wd_ita_def = AHGSK_wd_ita_def_temp }
+	if = {
+		limit = {
+			OR = {
+				NOT = { check_variable = { AHGSK_wd_ita_atk = AHGSK_wd_ita_atk_applied } }
+				NOT = { check_variable = { AHGSK_wd_ita_def = AHGSK_wd_ita_def_applied } }
+				NOT = { check_variable = { AHGSK_wd_ita_up = AHGSK_wd_ita_up_applied } }
+				NOT = { check_variable = { AHGSK_wd_als_up = AHGSK_wd_als_up_applied } }
+			}
+		}
+		AHGSK_wd_clear_ita = yes
+		AHGSK_wd_clear_itasolo = yes
+		if = {
+			limit = { check_variable = { AHGSK_wd_ita_up = 1 } }
+			AHGSK_wd_pick_itasolo = yes
+		}
+		if = {
+			limit = { check_variable = { AHGSK_wd_als_up = 1 } }
+			AHGSK_wd_pick_alssolo = yes
+		}
+		set_variable = { AHGSK_wd_ita_atk_applied = AHGSK_wd_ita_atk }
+		set_variable = { AHGSK_wd_ita_def_applied = AHGSK_wd_ita_def }
+		set_variable = { AHGSK_wd_ita_up_applied = AHGSK_wd_ita_up }
+		set_variable = { AHGSK_wd_als_up_applied = AHGSK_wd_als_up }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				NOT = { country_exists = GER }
+				has_country_flag = AHGSK_wd_ger_voided
+				GER = { is_subject_of = ROOT }
+			}
+		}
+		set_country_flag = AHGSK_wd_ger_voided
+		set_variable = { AHGSK_wd_ger_perm = 0 }
+	}
+	set_variable = { AHGSK_wd_ger_atk_temp = 0 }
+	set_variable = { AHGSK_wd_ger_def_temp = 0 }
+	if = {
+		limit = {
+			country_exists = GER
+			NOT = { has_country_flag = AHGSK_wd_ger_voided }
+			has_active_mission = AHGSK_mission_break_slovenia
+		}
+		add_to_variable = { AHGSK_wd_ger_atk_temp = 3 }
+		add_to_variable = { AHGSK_wd_ger_def_temp = -3 }
+	}
+	set_variable = { AHGSK_wd_ger_atk = AHGSK_wd_ger_perm }
+	add_to_variable = { AHGSK_wd_ger_atk = AHGSK_wd_ger_atk_temp }
+	set_variable = { AHGSK_wd_ger_def = AHGSK_wd_ger_perm }
+	add_to_variable = { AHGSK_wd_ger_def = AHGSK_wd_ger_def_temp }
+	if = {
+		limit = {
+			OR = {
+				NOT = { check_variable = { AHGSK_wd_ger_atk = AHGSK_wd_ger_atk_applied } }
+				NOT = { check_variable = { AHGSK_wd_ger_def = AHGSK_wd_ger_def_applied } }
+			}
+		}
+		AHGSK_wd_clear_ger = yes
+		AHGSK_wd_pick_ger = yes
+		set_variable = { AHGSK_wd_ger_atk_applied = AHGSK_wd_ger_atk }
+		set_variable = { AHGSK_wd_ger_def_applied = AHGSK_wd_ger_def }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				NOT = { country_exists = ENG }
+				has_country_flag = AHGSK_wd_eng_voided
+				ENG = { is_subject_of = ROOT }
+			}
+		}
+		set_country_flag = AHGSK_wd_eng_voided
+		set_variable = { AHGSK_wd_eng_atk_perm = 0 }
+		set_variable = { AHGSK_wd_eng_def_perm = 0 }
+	}
+	set_variable = { AHGSK_wd_eng_atk_temp = 0 }
+	set_variable = { AHGSK_wd_eng_def_temp = 0 }
+	if = {
+		limit = {
+			country_exists = ENG
+			NOT = { has_country_flag = AHGSK_wd_eng_voided }
+		}
+		if = {
+			limit = { has_active_mission = AHGSK_mission_eng_beachhead }
+			add_to_variable = { AHGSK_wd_eng_atk_temp = -10 }
+			add_to_variable = { AHGSK_wd_eng_def_temp = 10 }
+		}
+		else_if = {
+			limit = { has_active_mission = AHGSK_mission_eng_death_knell }
+			add_to_variable = { AHGSK_wd_eng_atk_temp = 10 }
+		}
+		else_if = {
+			limit = { has_active_mission = AHGSK_mission_eng_scotland }
+			add_to_variable = { AHGSK_wd_eng_atk_temp = 5 }
+		}
+		else_if = {
+			limit = { has_active_mission = AHGSK_mission_eng_lotus }
+			add_to_variable = { AHGSK_wd_eng_atk_temp = 10 }
+		}
+	}
+	set_variable = { AHGSK_wd_eng_atk = AHGSK_wd_eng_atk_perm }
+	add_to_variable = { AHGSK_wd_eng_atk = AHGSK_wd_eng_atk_temp }
+	set_variable = { AHGSK_wd_eng_def = AHGSK_wd_eng_def_perm }
+	add_to_variable = { AHGSK_wd_eng_def = AHGSK_wd_eng_def_temp }
+	if = {
+		limit = {
+			OR = {
+				NOT = { check_variable = { AHGSK_wd_eng_atk = AHGSK_wd_eng_atk_applied } }
+				NOT = { check_variable = { AHGSK_wd_eng_def = AHGSK_wd_eng_def_applied } }
+			}
+		}
+		AHGSK_wd_clear_eng = yes
+		AHGSK_wd_pick_eng = yes
+		set_variable = { AHGSK_wd_eng_atk_applied = AHGSK_wd_eng_atk }
+		set_variable = { AHGSK_wd_eng_def_applied = AHGSK_wd_eng_def }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				NOT = { country_exists = JAP }
+				has_country_flag = AHGSK_wd_jap_voided
+				JAP = { is_subject_of = ROOT }
+			}
+		}
+		set_variable = { AHGSK_wd_jap_atk_perm = 0 }
+		set_variable = { AHGSK_wd_jap_def_perm = 0 }
+		set_country_flag = AHGSK_wd_jap_voided
+	}
+	set_variable = { AHGSK_wd_jap_atk_temp = 0 }
+	set_variable = { AHGSK_wd_jap_def_temp = 0 }
+	if = {
+		limit = {
+			country_exists = JAP
+			NOT = { has_country_flag = AHGSK_wd_jap_voided }
+		}
+		if = {
+			limit = { has_active_mission = AHGSK_mission_jap_kyushu }
+			add_to_variable = { AHGSK_wd_jap_atk_temp = 10 }
+		}
+		else_if = {
+			limit = { has_active_mission = AHGSK_mission_jap_kyoto }
+			add_to_variable = { AHGSK_wd_jap_atk_temp = 5 }
+		}
+		else_if = {
+			limit = { has_active_mission = AHGSK_mission_jap_ms }
+			add_to_variable = { AHGSK_wd_jap_atk_temp = 5 }
+		}
+	}
+	set_variable = { AHGSK_wd_jap_atk = AHGSK_wd_jap_atk_perm }
+	add_to_variable = { AHGSK_wd_jap_atk = AHGSK_wd_jap_atk_temp }
+	set_variable = { AHGSK_wd_jap_def = AHGSK_wd_jap_def_perm }
+	add_to_variable = { AHGSK_wd_jap_def = AHGSK_wd_jap_def_temp }
+	if = {
+		limit = {
+			OR = {
+				NOT = { check_variable = { AHGSK_wd_jap_atk = AHGSK_wd_jap_atk_applied } }
+				NOT = { check_variable = { AHGSK_wd_jap_def = AHGSK_wd_jap_def_applied } }
+			}
+		}
+		AHGSK_wd_clear_jap = yes
+		AHGSK_wd_pick_jap = yes
+		set_variable = { AHGSK_wd_jap_atk_applied = AHGSK_wd_jap_atk }
+		set_variable = { AHGSK_wd_jap_def_applied = AHGSK_wd_jap_def }
+	}
+
+	if = {
+		limit = {
+			OR = {
+				NOT = { country_exists = USA }
+				has_country_flag = AHGSK_wd_usa_voided
+				USA = { is_subject_of = ROOT }
+			}
+		}
+		set_variable = { AHGSK_wd_usa_atk_perm = 0 }
+		set_variable = { AHGSK_wd_usa_def_perm = 0 }
+		set_country_flag = AHGSK_wd_usa_voided
+	}
+	set_variable = { AHGSK_wd_usa_atk_temp = 0 }
+	set_variable = { AHGSK_wd_usa_def_temp = 0 }
+	if = {
+		limit = {
+			country_exists = USA
+			NOT = { has_country_flag = AHGSK_wd_usa_voided }
+		}
+		if = {
+			limit = {
+				has_active_mission = AHGSK_mission_usa_florida
+				NOT = { has_country_flag = AHGSK_usa_landing_resolved }
+			}
+			add_to_variable = { AHGSK_wd_usa_atk_temp = 5 }
+		}
+		if = {
+			limit = {
+				has_active_mission = AHGSK_mission_usa_ratatoskr
+				NOT = { has_country_flag = AHGSK_usa_landing_resolved }
+			}
+			add_to_variable = { AHGSK_wd_usa_atk_temp = 10 }
+		}
+		if = {
+			limit = {
+				OR = {
+					has_active_mission = AHGSK_mission_usa_east_coast
+					has_active_mission = AHGSK_mission_usa_mississippi
+					has_active_mission = AHGSK_mission_usa_rocky
+				}
+			}
+			add_to_variable = { AHGSK_wd_usa_atk_temp = 3 }
+		}
+	}
+	set_variable = { AHGSK_wd_usa_atk = AHGSK_wd_usa_atk_perm }
+	add_to_variable = { AHGSK_wd_usa_atk = AHGSK_wd_usa_atk_temp }
+	set_variable = { AHGSK_wd_usa_def = AHGSK_wd_usa_def_perm }
+	add_to_variable = { AHGSK_wd_usa_def = AHGSK_wd_usa_def_temp }
+	if = {
+		limit = {
+			OR = {
+				NOT = { check_variable = { AHGSK_wd_usa_atk = AHGSK_wd_usa_atk_applied } }
+				NOT = { check_variable = { AHGSK_wd_usa_def = AHGSK_wd_usa_def_applied } }
+			}
+		}
+		AHGSK_wd_clear_usa = yes
+		AHGSK_wd_pick_usa = yes
+		set_variable = { AHGSK_wd_usa_atk_applied = AHGSK_wd_usa_atk }
+		set_variable = { AHGSK_wd_usa_def_applied = AHGSK_wd_usa_def }
+	}
+
+	if = { limit = { has_idea = AHGSK_wd_slo_hun } remove_ideas = AHGSK_wd_slo_hun }
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_danube_pearl
+			country_exists = SLO
+			NOT = { has_idea = AHGSK_wd_slo }
+		}
+		add_ideas = AHGSK_wd_slo
+	}
+	if = {
+		limit = {
+			OR = {
+				NOT = { has_active_mission = AHGSK_mission_danube_pearl }
+				NOT = { country_exists = SLO }
+			}
+			has_idea = AHGSK_wd_slo
+		}
+		remove_ideas = AHGSK_wd_slo
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_danube_pearl
+			country_exists = HUN
+			NOT = { has_idea = AHGSK_wd_hun }
+		}
+		add_ideas = AHGSK_wd_hun
+	}
+	if = {
+		limit = {
+			OR = {
+				NOT = { has_active_mission = AHGSK_mission_danube_pearl }
+				NOT = { country_exists = HUN }
+			}
+			has_idea = AHGSK_wd_hun
+		}
+		remove_ideas = AHGSK_wd_hun
+	}
+}

@@ -1,0 +1,130 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_load_ahgsk_1"
+		texturefile = "gfx/loadingscreens/load_ahgsk_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_1_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_1_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_2"
+		texturefile = "gfx/loadingscreens/load_ahgsk_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_2_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_2_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_3"
+		texturefile = "gfx/loadingscreens/load_ahgsk_3.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_3_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_3_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_4"
+		texturefile = "gfx/loadingscreens/load_ahgsk_4.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_4_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_4_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_5"
+		texturefile = "gfx/loadingscreens/load_ahgsk_5.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_5_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_5_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_6"
+		texturefile = "gfx/loadingscreens/load_ahgsk_6.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_6_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_6_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_7"
+		texturefile = "gfx/loadingscreens/load_ahgsk_7.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_7_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_7_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_8"
+		texturefile = "gfx/loadingscreens/load_ahgsk_8.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_8_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_8_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_9"
+		texturefile = "gfx/loadingscreens/load_ahgsk_9.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_9_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_9_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_10"
+		texturefile = "gfx/loadingscreens/load_ahgsk_10.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_10_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_10_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_11"
+		texturefile = "gfx/loadingscreens/load_ahgsk_11.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_11_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_11_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_12"
+		texturefile = "gfx/loadingscreens/load_ahgsk_12.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_12_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_12_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_13"
+		texturefile = "gfx/loadingscreens/load_ahgsk_13.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_13_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_13_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_14"
+		texturefile = "gfx/loadingscreens/load_ahgsk_14.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_14_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_14_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_15"
+		texturefile = "gfx/loadingscreens/load_ahgsk_15.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_15_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_15_small.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_16"
+		texturefile = "gfx/loadingscreens/load_ahgsk_16.dds"
+	}
+	SpriteType = {
+		name = "GFX_load_ahgsk_16_small"
+		texturefile = "gfx/loadingscreens/load_ahgsk_16_small.dds"
+	}
+}

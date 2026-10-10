@@ -1,0 +1,325 @@
+#五锲战役
+
+AHGSK_five_wedges_campaign = {
+
+	##[AHGSK_GetFwMissionTitle]
+	AHGSK_fw_phase_mission = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 7
+		is_good = yes
+		cancel_trigger = {
+			NOT = { has_country_flag = AHGSK_fw_active }
+		}
+		timeout_effect = {
+			hidden_effect = {
+				AHGSK_fw_on_phase_timeout = yes
+			}
+		}
+	}
+
+	##我方获胜次数：[?AHGSK_fw_wins|.0]/5
+	AHGSK_fw_show_wins = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		visible = {
+			has_country_flag = AHGSK_fw_active
+		}
+		cost = 0
+		ai_will_do = { factor = 0 }
+	}
+
+	##当前阶段：战前决策
+	AHGSK_fw_show_phase_decision = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_phase_decision
+		}
+		cost = 0
+		ai_will_do = { factor = 0 }
+	}
+
+	##当前阶段：战斗间期
+	AHGSK_fw_show_phase_intermission = {
+		icon = generic_civil_support
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_phase_intermission
+		}
+		cost = 0
+		ai_will_do = { factor = 0 }
+	}
+
+	##[AHGSK_GetFwLastBattle]
+	AHGSK_fw_show_last_battle = {
+		icon = generic_form_nation
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_has_last_result
+		}
+		cost = 0
+		ai_will_do = { factor = 0 }
+	}
+
+	##[AHGSK_GetFwEnemyReveal]
+	AHGSK_fw_show_enemy_reveal = {
+		icon = generic_intel_bonus
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_phase_decision
+			OR = {
+				has_country_flag = AHGSK_fw_reveal_enemy_units
+				has_country_flag = AHGSK_fw_reveal_enemy_hq
+				has_country_flag = AHGSK_fw_reveal_enemy_u1
+				has_country_flag = AHGSK_fw_reveal_enemy_u2
+			}
+		}
+		cost = 0
+		ai_will_do = { factor = 0 }
+	}
+
+	##己方的势态设置为攻
+	AHGSK_fw_set_attack = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_player_locked }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_player_locked }
+		}
+		cost = 0
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			set_country_flag = AHGSK_fw_player_locked
+			set_country_flag = AHGSK_fw_player_attack
+			custom_effect_tooltip = AHGSK_fw_set_attack_tt
+		}
+	}
+
+	##己方的势态设置为防
+	AHGSK_fw_set_defend = {
+		icon = generic_civil_support
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_player_locked }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_player_locked }
+		}
+		cost = 0
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			set_country_flag = AHGSK_fw_player_locked
+			clr_country_flag = AHGSK_fw_player_attack
+			custom_effect_tooltip = AHGSK_fw_set_defend_tt
+		}
+	}
+
+	#幻想乡政府军
+	##调用本土守备力量
+	AHGSK_fw_gov_home_guard = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			has_political_power > 24.9
+			command_power > 24.9
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_side_gov
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_home_guard }
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_command_power = -25
+			set_country_flag = AHGSK_fw_home_guard
+			custom_effect_tooltip = AHGSK_fw_gov_home_guard_tt
+		}
+	}
+
+	##强化联络
+	AHGSK_fw_gov_reinforce_link = {
+		icon = generic_civil_support
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			has_country_flag = AHGSK_fw_home_guard
+			has_political_power > 24.9
+			command_power > 24.9
+			has_equipment = { support_equipment > 99 }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_side_gov
+			has_country_flag = AHGSK_fw_phase_decision
+			has_country_flag = AHGSK_fw_home_guard
+			NOT = { has_country_flag = AHGSK_fw_home_guard_boost }
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_command_power = -25
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = -100
+				producer = ROOT
+			}
+			set_country_flag = AHGSK_fw_home_guard_boost
+			custom_effect_tooltip = AHGSK_fw_gov_reinforce_link_tt
+		}
+	}
+
+	##包围叛军
+	AHGSK_fw_gov_encircle = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			has_political_power > 24.9
+			command_power > 24.9
+			has_equipment = { support_equipment > 99 }
+			NOT = { has_country_flag = AHGSK_fw_reveal_enemy_units }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_side_gov
+			has_country_flag = AHGSK_fw_phase_decision
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			add_command_power = -25
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = -100
+				producer = ROOT
+			}
+			hidden_effect = {
+				AHGSK_fw_reveal_enemy_action_units = yes
+			}
+			custom_effect_tooltip = AHGSK_fw_gov_encircle_tt
+		}
+	}
+
+	#自由佣兵
+	##集中现有兵力
+	AHGSK_fw_merc_concentrate = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			has_political_power > 24.9
+			command_power > 24.9
+			NOT = { has_country_flag = AHGSK_fw_conc_full }
+			NOT = { has_country_flag = AHGSK_fw_conc_weak }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_side_merc
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_conc_full }
+			NOT = { has_country_flag = AHGSK_fw_conc_weak }
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_command_power = -25
+			set_country_flag = AHGSK_fw_conc_full
+			custom_effect_tooltip = AHGSK_fw_merc_concentrate_tt
+		}
+	}
+
+	##切断敌方联络装置
+	AHGSK_fw_merc_cut_liaison = {
+		icon = generic_industry
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			has_political_power > 24.9
+			command_power > 24.9
+			has_equipment = { infantry_equipment > 999 }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_side_merc
+			has_country_flag = AHGSK_fw_phase_decision
+			NOT = { has_country_flag = AHGSK_fw_cut_used }
+		}
+		cost = 25
+		fire_only_once = yes
+		ai_will_do = { factor = 1 }
+		complete_effect = {
+			add_command_power = -25
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+				producer = ROOT
+			}
+			set_country_flag = AHGSK_fw_cut_used
+			set_country_flag = AHGSK_fw_cut_active
+			custom_effect_tooltip = AHGSK_fw_merc_cut_liaison_tt
+		}
+	}
+
+	##渗透敌方情报网
+	AHGSK_fw_merc_infiltrate = {
+		icon = generic_intel_bonus
+		allowed = { original_tag = FRA }
+		available = {
+			has_country_flag = AHGSK_fw_phase_decision
+			has_political_power > 24.9
+			command_power > 24.9
+			has_equipment = { support_equipment > 99 }
+			NOT = { has_country_flag = AHGSK_fw_reveal_enemy_hq }
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_active
+			has_country_flag = AHGSK_fw_side_merc
+			has_country_flag = AHGSK_fw_phase_decision
+		}
+		cost = 25
+		fire_only_once = no
+		ai_will_do = { factor = 0 }
+		complete_effect = {
+			add_command_power = -25
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = -100
+				producer = ROOT
+			}
+			hidden_effect = {
+				AHGSK_fw_reveal_enemy_hq_action = yes
+			}
+			custom_effect_tooltip = AHGSK_fw_merc_infiltrate_tt
+		}
+	}
+}

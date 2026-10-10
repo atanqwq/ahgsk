@@ -1,0 +1,126 @@
+guiTypes = {
+	containerWindowType = {
+		name = "AHGSK_Pax_Worldmap_Window"
+		position = { x = 600 y = 250 }
+		size = { width = 510 height = 220 }
+
+		background = {
+			name = "background"
+			spriteType = "GFX_AH_tiled_bg"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap"
+			position = { x = 15 y = 13 }
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVN"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVN"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVN_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DOM"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DOM"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DOM_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVR"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVR"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVR_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVE"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVE"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVE_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVD"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVD"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVD_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVG"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVG"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVG_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVM"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVM"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVM_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DMF"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DMF"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DMF_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DIN"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DIN"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DIN_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DEA"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DEA"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DEA_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DSE"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DSE"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DSE_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DBM"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DBM"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DBM_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DNM"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DNM"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DNM_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVI"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVI"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVI_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVC"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVC"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVC_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DSH"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DSH"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DSH_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DMA"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DMA"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DMA_TT"
+		}
+		iconType = {
+			name = "AHGSK_Pax_Worldmap_DVB"
+			quadTextureSprite = "GFX_AHGSK_Pax_Worldmap_DVB"
+			position = { x = 15 y = 13 }
+			pdx_tooltip = "AHGSK_Pax_Worldmap_DVB_TT"
+		}
+	}
+}

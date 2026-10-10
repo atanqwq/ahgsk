@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_ideology_corporate_state"
+		texturefile = "gfx/interface/ideologies/subideologies/genesis.dds"
+	}
+}

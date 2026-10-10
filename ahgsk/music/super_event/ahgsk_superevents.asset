@@ -1,0 +1,23 @@
+music = {
+	name = "super_event_9001"
+	file = "幻想乡崩溃.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "super_event_9002"
+	file = "genesis第二次伟大战争.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "super_event_9003"
+	file = "幻苏战争超事件.ogg"
+	volume = 0.85
+}
+
+music = {
+	name = "super_event_9004"
+	file = "自由佣兵起义.ogg"
+	volume = 0.85
+}

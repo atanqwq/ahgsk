@@ -1,0 +1,3623 @@
+AHGSK_clear_gensokyo_rebel_dmz = {
+	17 = { set_demilitarized_zone = no }
+	980 = { set_demilitarized_zone = no }
+	29 = { set_demilitarized_zone = no }
+	785 = { set_demilitarized_zone = no }
+	20 = { set_demilitarized_zone = no }
+	32 = { set_demilitarized_zone = no }
+}
+
+AHGSK_setup_GRF = {
+	17 = { add_core_of = GRF }
+	980 = { add_core_of = GRF }
+	29 = { add_core_of = GRF }
+	GRF = {
+		transfer_state = 17
+		transfer_state = 980
+		transfer_state = 29
+		inherit_technology = FRA
+		set_capital = { state = 29 }
+		set_cosmetic_tag = AHGSK_GRF_front
+		set_variable = { another_country_leader_group = 1 }
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.8
+		}
+		add_manpower = 150000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 15000
+			producer = FRA
+		}
+		division_template = {
+			name = "工人纠察队"
+			is_locked = yes
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+			}
+		}
+		every_owned_state = {
+			create_unit = {
+				division = "name = \"工人纠察队\" division_template = \"工人纠察队\" start_experience_factor = 0.2 start_equipment_factor = 1"
+				owner = GRF
+				allow_spawning_on_enemy_provs = yes
+			}
+			create_unit = {
+				division = "name = \"工人纠察队\" division_template = \"工人纠察队\" start_experience_factor = 0.2 start_equipment_factor = 1"
+				owner = GRF
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	FRA_Inubashiri = { set_nationality = GRF }
+	FRA_Nitori = { set_nationality = GRF }
+	GRF = {
+		promote_character = FRA_Inubashiri
+	}
+}
+
+AHGSK_setup_ROG = {
+	785 = { add_core_of = ROG }
+	ROG = {
+		transfer_state = 785
+		inherit_technology = FRA
+		set_capital = { state = 785 }
+		set_cosmetic_tag = AHGSK_ROG_republicans
+		set_variable = { another_country_leader_group = 1 }
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.7
+		}
+		add_manpower = 200000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 25000
+			producer = FRA
+		}
+		division_template = {
+			name = "共和国步兵"
+			is_locked = yes
+			regiments = {
+				infantry = { x = 0 y = 0 }
+				infantry = { x = 0 y = 1 }
+				infantry = { x = 0 y = 2 }
+				infantry = { x = 1 y = 0 }
+				infantry = { x = 1 y = 1 }
+				infantry = { x = 1 y = 2 }
+				infantry = { x = 2 y = 0 }
+				infantry = { x = 2 y = 1 }
+				infantry = { x = 2 y = 2 }
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 12
+			compare = less_than_or_equals
+			add = 1
+			785 = {
+				create_unit = {
+					division = "name = \"共和国步兵\" division_template = \"共和国步兵\" start_experience_factor = 0.3 start_equipment_factor = 1"
+					owner = ROG
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	FRA_Marisa = { set_nationality = ROG }
+	FRA_Reimu = { set_nationality = ROG }
+	FRA_Kasen = { set_nationality = ROG }
+	FRA_Kamishirasawa_Keine = { set_nationality = ROG }
+	ROG = {
+		promote_character = FRA_Marisa
+		add_ideas = FRA_Reimu_idea
+		set_variable = { deputy_country_leader_var = token:FRA_Reimu }
+	}
+}
+
+AHGSK_setup_GOG_lunar = {
+	20 = { add_core_of = GOG }
+	32 = { add_core_of = GOG }
+	GOG = {
+		transfer_state = 20
+		transfer_state = 32
+		inherit_technology = FRA
+		set_capital = { state = 32 }
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = YDG
+		set_variable = { another_country_leader_group = 1 }
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.8
+		}
+		add_manpower = 150000
+		add_equipment_to_stockpile = {
+			type = infantry_equipment
+			amount = 5000
+			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+			type = magic_assault_equipment
+			amount = 8000
+			producer = FRA
+		}
+		delete_unit_template_and_units = {
+			division_template = "灵装突击师"
+			disband = yes
+		}
+		division_template = {
+			name = "灵装突击师"
+			is_locked = yes
+			regiments = {
+				magic_assault = { x = 0 y = 0 }
+				magic_assault = { x = 0 y = 1 }
+				magic_assault = { x = 0 y = 2 }
+				magic_assault = { x = 1 y = 0 }
+				magic_assault = { x = 1 y = 1 }
+				magic_assault = { x = 1 y = 2 }
+				magic_assault = { x = 2 y = 0 }
+				magic_assault = { x = 2 y = 1 }
+				magic_assault = { x = 2 y = 2 }
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 7
+			compare = less_than_or_equals
+			add = 1
+			32 = {
+				create_unit = {
+					division = "name = \"灵装突击师\" division_template = \"灵装突击师\" start_experience_factor = 0.4 start_equipment_factor = 1"
+					owner = GOG
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	FRA_Watatsuki_no_Toyohime = { set_nationality = GOG }
+	FRA_Watatsuki_no_Yorihime = { set_nationality = GOG }
+	GOG = {
+		promote_character = FRA_Watatsuki_no_Toyohime
+		add_ideas = FRA_Watatsuki_no_Yorihime_idea
+		set_variable = { deputy_country_leader_var = token:FRA_Watatsuki_no_Yorihime }
+	}
+}
+
+AHGSK_kmk_scarlet_mist_war = {
+	KMK = {
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_09 }
+			}
+			complete_national_focus = KMK_Remilia_09
+		}
+		if = {
+			limit = {
+				NOT = { has_war_with = FRA }
+				country_exists = FRA
+			}
+			declare_war_on = {
+				target = FRA
+				type = annex_everything
+			}
+			add_timed_idea = {
+				idea = KMK_xianfayoushi
+				days = 30
+			}
+			add_ideas = FRA_civili_war_1
+			add_ideas = partial_economic_mobilisation
+			add_ideas = limited_conscription
+		}
+	}
+	FRA = {
+		if = {
+			limit = {
+				NOT = { has_idea = FRA_civili_war_2 }
+			}
+			add_ideas = FRA_civili_war_2
+		}
+	}
+}
+
+AHGSK_gensokyo_civil_war_declarations = {
+	GRF = {
+		if = {
+			limit = { NOT = { has_war_with = FRA } }
+			declare_war_on = {
+				target = FRA
+				type = annex_everything
+			}
+		}
+		if = {
+			limit = {
+				country_exists = KMK
+				NOT = { has_war_with = KMK }
+			}
+			declare_war_on = {
+				target = KMK
+				type = annex_everything
+			}
+		}
+		if = {
+			limit = {
+				country_exists = GOG
+				NOT = { has_war_with = GOG }
+			}
+			declare_war_on = {
+				target = GOG
+				type = annex_everything
+			}
+		}
+	}
+	ROG = {
+		if = {
+			limit = { NOT = { has_war_with = FRA } }
+			declare_war_on = {
+				target = FRA
+				type = annex_everything
+			}
+		}
+		if = {
+			limit = {
+				country_exists = KMK
+				NOT = { has_war_with = KMK }
+			}
+			declare_war_on = {
+				target = KMK
+				type = annex_everything
+			}
+		}
+		if = {
+			limit = {
+				country_exists = GOG
+				NOT = { has_war_with = GOG }
+			}
+			declare_war_on = {
+				target = GOG
+				type = annex_everything
+			}
+		}
+	}
+	GOG = {
+		every_other_country = {
+			limit = {
+				num_of_controlled_states > 0
+				AHGSK_is_gensokyo_civil_war_faction = yes
+				NOT = { has_war_with = GOG }
+			}
+			GOG = {
+				declare_war_on = {
+					target = PREV
+					type = annex_everything
+				}
+			}
+		}
+	}
+}
+
+AHGSK_gensokyo_civil_war = {
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = { has_global_flag = AHGSK_gensokyo_civil_war_fired }
+			}
+			set_global_flag = AHGSK_gensokyo_civil_war_fired
+			AHGSK_clear_gensokyo_rebel_dmz = yes
+			AHGSK_kmk_scarlet_mist_war = yes
+			AHGSK_setup_GRF = yes
+			AHGSK_setup_ROG = yes
+			AHGSK_setup_GOG_lunar = yes
+			AHGSK_gensokyo_civil_war_declarations = yes
+		}
+	}
+}
+
+AHGSK_scarlet_mansion_confirmed = {
+	hidden_effect = {
+		AHGSK_gensokyo_civil_war = yes
+		set_variable = { adorable_heart_super_event_music_button_var = 2 }
+		set_variable = { adorable_heart_super_event_var = 9001 }
+		adorable_heart_fire_super_event = yes
+		scoped_play_song = "super_event_9001"
+		news_event = {
+			id = ahgsk.8
+			days = 2
+		}
+		country_event = {
+			id = ahgsk.10
+			days = 9
+		}
+	}
+}
+
+AHGSK_init_huanxiang_lvren_states = {
+	clear_array = AHGSK_huanxiang_lvren_states
+	add_to_array = { AHGSK_huanxiang_lvren_states = 7 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 52 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 4 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 160 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 2 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 117 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 142 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 46 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 773 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 446 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 219 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 454 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 679 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 1127 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 322 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 566 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 608 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 799 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 743 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 535 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 336 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 284 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 629 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 463 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 797 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 358 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 500 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 501 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 720 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 9 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 165 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 439 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 195 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 37 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 617 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 366 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 1174 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 543 }
+	add_to_array = { AHGSK_huanxiang_lvren_states = 126 }
+}
+
+AHGSK_update_huanxiang_lvren = {
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = AHGSK_huanxiang_lvren_modifier
+			}
+		}
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						AHGSK_huanxiang_lvren_states^num > 0
+					}
+				}
+			}
+			AHGSK_init_huanxiang_lvren_states = yes
+		}
+		set_temp_variable = { AHGSK_hxlr_n = 0 }
+		for_each_loop = {
+			array = AHGSK_huanxiang_lvren_states
+			if = {
+				limit = {
+					var:v = {
+						OR = {
+							is_controlled_by = ROOT
+							controller = {
+								is_subject_of = ROOT
+							}
+						}
+					}
+				}
+				add_to_temp_variable = { AHGSK_hxlr_n = 1 }
+			}
+		}
+		set_variable = { AHGSK_hxlr_bonus = AHGSK_hxlr_n }
+		multiply_variable = { AHGSK_hxlr_bonus = 0.005 }
+		set_variable = { AHGSK_hxlr_cg = AHGSK_hxlr_bonus }
+		multiply_variable = { AHGSK_hxlr_cg = -1 }
+	}
+}
+
+AHGSK_ensure_huanxiang_lvren = {
+	if = {
+		limit = { has_idea = AHGSK_Ruizu }
+		if = {
+			limit = {
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = AHGSK_huanxiang_lvren_modifier
+					}
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AHGSK_huanxiang_lvren_modifier
+			}
+		}
+		AHGSK_update_huanxiang_lvren = yes
+	}
+}
+
+AHGSK_upgrade_shinki_chuangshishen = {
+	if = {
+		limit = {
+			has_idea = AHGSK_Shinki
+		}
+		deactivate_advisor = AHGSK_Shinki
+	}
+	remove_advisor_role = {
+		character = FRA_Shinki
+		slot = political_advisor
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_country_leader = {
+					ruling_only = yes
+					character = FRA_Shinki
+				}
+			}
+		}
+		add_advisor_role = {
+			character = FRA_Shinki
+			activate = yes
+			advisor = {
+				slot = political_advisor
+				idea_token = AHGSK_Shinki
+				can_be_fired = no
+				allowed = {
+					original_tag = FRA
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = FRA_Shinki
+						}
+					}
+				}
+				traits = {
+					AHGSK_chuangshishen_visited
+				}
+				cost = 150
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+	}
+	else = {
+		add_advisor_role = {
+			character = FRA_Shinki
+			activate = no
+			advisor = {
+				slot = political_advisor
+				idea_token = AHGSK_Shinki
+				can_be_fired = no
+				allowed = {
+					original_tag = FRA
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = FRA_Shinki
+						}
+					}
+				}
+				traits = {
+					AHGSK_chuangshishen_visited
+				}
+				cost = 150
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+	}
+}
+
+AHGSK_shinki_become_leader = {
+	if = {
+		limit = { has_character = FRA_Shinki }
+		if = {
+			limit = { has_idea = AHGSK_Shinki }
+			deactivate_advisor = AHGSK_Shinki
+		}
+		remove_advisor_role = {
+			character = FRA_Shinki
+			slot = political_advisor
+		}
+		if = {
+			limit = { has_country_flag = AHGSK_shinki_visited }
+			add_country_leader_role = {
+				character = FRA_Shinki
+				promote_leader = yes
+				country_leader = {
+					ideology = military_politicism
+					expire = "1965.1.1.1"
+					desc = ""
+					traits = { AHGSK_chuangshishen_visited }
+				}
+			}
+		}
+		else = {
+			add_country_leader_role = {
+				character = FRA_Shinki
+				promote_leader = yes
+				country_leader = {
+					ideology = military_politicism
+					expire = "1965.1.1.1"
+					desc = ""
+					traits = { AHGSK_chuangshishen }
+				}
+			}
+		}
+	}
+}
+
+AHGSK_shinki_visit = {
+	if = {
+		limit = {
+			has_character = FRA_Shinki
+		}
+		AHGSK_upgrade_shinki_chuangshishen = yes
+	}
+	set_party_name = {
+		ideology = neutrality
+		long_name = AHGSK_temporary_action_committee
+		name = AHGSK_temporary_action_committee
+	}
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	if = {
+		limit = {
+			has_character = FRA_Alice_Margatroid
+		}
+		promote_character = FRA_Alice_Margatroid
+	}
+	set_country_flag = AHGSK_gpm_tac
+	AHGSK_set_alice_yuka_coalition = yes
+	FRA_Calculate_support_of_Ruling_Coalition_Vate = yes
+	FRA_Degree_of_unity_scripted_effects = yes
+	set_country_flag = AHGSK_shinki_visited
+	load_focus_tree = AHGSK_provisional_government
+	hidden_effect = {
+		country_event = {
+			id = ahgsk.11
+			days = 7
+		}
+	}
+}
+
+AHGSK_set_alice_yuka_coalition = {
+	clear_array = Ruling_coalition_array
+	add_to_array = { Ruling_coalition_array = 8 }
+	add_to_array = { Ruling_coalition_array = 9 }
+}
+
+AHGSK_drop_mnr_from_politics = {
+	add_to_variable = { support_of_GPM = support_of_MNR }
+	set_variable = { support_of_MNR = 0 }
+	every_owned_state = {
+		set_variable = { Local_Influence_of_MNR = 0 }
+	}
+	every_state = {
+		limit = { is_core_of = ROOT }
+		set_variable = { Local_Influence_of_MNR = 0 }
+	}
+	AHGSK_set_alice_yuka_coalition = yes
+	FRA_change_to_hoi_pie_chart = yes
+	FRA_Calculate_support_of_Ruling_Coalition_Vate = yes
+}
+
+AHGSK_apply_genesis_party_labels = {
+	set_country_flag = AHGSK_gpm_genesis
+	set_country_flag = AHGSK_kyr_senluo
+	set_party_name = {
+		ideology = neutrality
+		long_name = corporate_state
+		name = corporate_state
+	}
+	set_country_leader_ideology = corporate_state
+	drop_cosmetic_tag = yes
+	set_cosmetic_tag = AHGSK_FRA_genesis
+}
+
+AHGSK_peace_with_gensokyo_rebels = {
+	if = {
+		limit = { has_war_with = KMK }
+		white_peace = KMK
+	}
+	if = {
+		limit = { has_war_with = GRF }
+		white_peace = GRF
+	}
+	if = {
+		limit = { has_war_with = GOG }
+		white_peace = GOG
+	}
+	if = {
+		limit = { has_war_with = ROG }
+		white_peace = ROG
+	}
+}
+
+AHGSK_sage_declare_opposition = {
+	817 = {
+		damage_building = {
+			type = infrastructure
+			damage = 0.5
+		}
+		damage_building = {
+			type = industrial_complex
+			damage = 0.5
+		}
+	}
+	if = {
+		limit = {
+			LIB = { is_subject_of = ROOT }
+		}
+		end_puppet = LIB
+	}
+	if = {
+		limit = {
+			COG = { is_subject_of = ROOT }
+		}
+		end_puppet = COG
+	}
+	if = {
+		limit = {
+			country_exists = LIB
+		}
+		LIB = {
+			leave_faction = yes
+			AHGSK_peace_with_gensokyo_rebels = yes
+			drop_cosmetic_tag = yes
+			set_cosmetic_tag = gensokyo_nation
+			if = {
+				limit = {
+					FRA = { has_character = FRA_Matara_Okina }
+				}
+				FRA = {
+					FRA_Matara_Okina = { set_nationality = LIB }
+				}
+			}
+			send_embargo = FRA
+		}
+		add_opinion_modifier = {
+			target = LIB
+			modifier = AHGSK_sage_opposition
+		}
+		LIB = {
+			add_opinion_modifier = {
+				target = FRA
+				modifier = AHGSK_sage_opposition
+			}
+		}
+		send_embargo = LIB
+	}
+	if = {
+		limit = {
+			country_exists = COG
+		}
+		COG = {
+			leave_faction = yes
+			AHGSK_peace_with_gensokyo_rebels = yes
+			send_embargo = FRA
+		}
+		add_opinion_modifier = {
+			target = COG
+			modifier = AHGSK_sage_opposition
+		}
+		COG = {
+			add_opinion_modifier = {
+				target = FRA
+				modifier = AHGSK_sage_opposition
+			}
+		}
+		send_embargo = COG
+	}
+	set_country_flag = AHGSK_sage_opposed
+}
+
+AHGSK_mima_returns = {
+	set_country_flag = AHGSK_mima_joined
+	if = {
+		limit = {
+			COG = { has_character = FRA_Mima }
+		}
+		COG = {
+			FRA_Mima = { set_nationality = FRA }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_character = FRA_Mima }
+		}
+		recruit_character = FRA_Mima
+	}
+	if = {
+		limit = { has_character = FRA_Mima }
+		add_advisor_role = {
+			character = FRA_Mima
+			activate = no
+			advisor = {
+				slot = political_advisor
+				idea_token = AHGSK_Mima_political
+				allowed = {
+					original_tag = FRA
+				}
+				available = {
+					has_country_flag = AHGSK_mima_joined
+				}
+				traits = {
+					AHGSK_qian_zhimindi_zongdu
+				}
+				cost = 150
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+		add_advisor_role = {
+			character = FRA_Mima
+			activate = no
+			advisor = {
+				slot = army_chief
+				ledger = army
+				idea_token = AHGSK_Mima_army_chief
+				allowed = {
+					original_tag = FRA
+				}
+				available = {
+					has_country_flag = AHGSK_mima_joined
+				}
+				traits = {
+					AHGSK_lujun_jingong
+				}
+				cost = 150
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+		add_field_marshal_role = {
+			character = FRA_Mima
+			traits = {
+				AHGSK_zong_jiaoguan
+				brilliant_strategist
+				bagua
+				offensive_doctrine
+				trait_reckless
+			}
+			skill = 5
+			attack_skill = 5
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+	if = {
+		limit = {
+			country_exists = LIB
+			country_exists = COG
+		}
+		every_state = {
+			limit = { is_core_of = COG }
+			add_core_of = LIB
+		}
+		LIB = {
+			annex_country = {
+				target = COG
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+AHGSK_remove_political_unrest = {
+	if = {
+		limit = {
+			has_idea = FRA_Political_unrest_01
+		}
+		remove_ideas = FRA_Political_unrest_01
+	}
+	if = {
+		limit = {
+			has_idea = FRA_Political_unrest
+		}
+		remove_ideas = FRA_Political_unrest
+	}
+	if = {
+		limit = {
+			has_idea = AHGSK_Political_unrest_2
+		}
+		remove_ideas = AHGSK_Political_unrest_2
+	}
+	if = {
+		limit = {
+			has_idea = AHGSK_Political_unrest_2_right
+		}
+		remove_ideas = AHGSK_Political_unrest_2_right
+	}
+	if = {
+		limit = {
+			has_idea = AHGSK_Political_unrest_3
+		}
+		remove_ideas = AHGSK_Political_unrest_3
+	}
+	if = {
+		limit = {
+			has_idea = AHGSK_Political_unrest_3_right
+		}
+		remove_ideas = AHGSK_Political_unrest_3_right
+	}
+}
+
+AHGSK_enable_pc98_characters = {
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Rika }
+		}
+		recruit_character = AHGSK_Rika
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Rikako }
+		}
+		recruit_character = AHGSK_Rikako
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Kana }
+		}
+		recruit_character = AHGSK_Kana
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Ellen }
+		}
+		recruit_character = AHGSK_Ellen
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Elly }
+		}
+		recruit_character = AHGSK_Elly
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Ruizu }
+		}
+		recruit_character = AHGSK_Ruizu
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Yumeko }
+		}
+		recruit_character = AHGSK_Yumeko
+	}
+	if = {
+		limit = {
+			NOT = { has_character = AHGSK_Jakettoko }
+		}
+		recruit_character = AHGSK_Jakettoko
+	}
+	activate_advisor = AHGSK_Yumeko
+}
+
+AHGSK_debug_setup_kmk_for_melee = {
+	KMK = {
+		set_country_flag = kmk_knm_start_war_flag
+		if = {
+			limit = {
+				NOT = {
+					has_country_leader = {
+						character = KMK_Remilia
+						ruling_only = yes
+					}
+				}
+			}
+			promote_character = KMK_Remilia
+		}
+		if = {
+			limit = {
+				is_subject = yes
+			}
+			OVERLORD = {
+				set_autonomy = {
+					target = PREV
+					autonomy_state = autonomy_free
+				}
+			}
+		}
+		if = {
+			limit = {
+				is_in_faction = yes
+			}
+			leave_faction = yes
+		}
+		unlock_national_focus = KMK_01
+		unlock_national_focus = KMK_02
+		unlock_national_focus = KMK_03
+		unlock_national_focus = KMK_Remilia_01
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_02 }
+			}
+			complete_national_focus = KMK_Remilia_02
+		}
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_03 }
+			}
+			complete_national_focus = KMK_Remilia_03
+		}
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_04 }
+			}
+			complete_national_focus = KMK_Remilia_04
+		}
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_05 }
+			}
+			complete_national_focus = KMK_Remilia_05
+		}
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_06 }
+			}
+			complete_national_focus = KMK_Remilia_06
+		}
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_07 }
+			}
+			complete_national_focus = KMK_Remilia_07
+		}
+		if = {
+			limit = {
+				NOT = { has_completed_focus = KMK_Remilia_08 }
+			}
+			complete_national_focus = KMK_Remilia_08
+		}
+		if = {
+			limit = {
+				country_exists = KNM
+			}
+			annex_country = {
+				target = KNM
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+AHGSK_debug_fire_gensokyo_melee = {
+	hidden_effect = {
+		AHGSK_debug_setup_kmk_for_melee = yes
+		set_country_flag = AHGSK_debug_skip_triple_events
+		set_country_flag = AHGSK_provisional_government
+		set_country_flag = AHGSK_triple_alliance_focus_loaded
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = GTP
+		if = {
+			limit = {
+				has_character = FRA_Alice_Margatroid
+			}
+			promote_character = FRA_Alice_Margatroid
+		}
+		add_ideas = FRA_Kazami_Yuka_idea
+		set_variable = { deputy_country_leader_var = token:FRA_Kazami_Yuka }
+		load_focus_tree = AHGSK_triple_alliance
+		complete_national_focus = AHGSK_strike_extremists
+		complete_national_focus = AHGSK_stabilize_situation
+		complete_national_focus = AHGSK_internal_compromise
+		complete_national_focus = AHGSK_triple_alliance_future
+		AHGSK_release_rhineland_occupation = yes
+		AHGSK_enable_great_depression = yes
+	}
+}
+
+AHGSK_release_rhineland_occupation = {
+	if = {
+		limit = {
+			country_exists = RHI
+			RHI = { is_subject = yes }
+		}
+		RHI = {
+			set_country_flag = RHI_End_period_of_occupation
+			end_puppet_this = yes
+			leave_faction = yes
+			drop_cosmetic_tag = yes
+			hidden_effect = {
+				remove_ideas = RHI_Youmu_idea
+				add_ideas = RHI_Jean_Gunnhildr_idea
+			}
+			set_party_name = {
+				ideology = neutrality
+				long_name = RHI_subject_party_long
+				name = RHI_subject_party
+			}
+			mark_focus_tree_layout_dirty = yes
+		}
+		if = {
+			limit = {
+				RHI = { has_character = FRA_Youmu }
+			}
+			FRA_Youmu = { set_nationality = ROOT }
+		}
+	}
+	if = {
+		limit = {
+			has_idea = FRA_Occupy_the_Rhineland
+		}
+		remove_ideas = FRA_Occupy_the_Rhineland
+		add_war_support = 0.15
+	}
+}
+
+AHGSK_enable_great_depression = {
+	if = {
+		limit = {
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = FRA_Financial_crisis
+				}
+			}
+		}
+		set_country_flag = FRA_Black_Tuesday_decision_categories
+		if = {
+			limit = {
+				has_idea = FRA_Financial_spree
+			}
+			remove_ideas = FRA_Financial_spree
+		}
+		if = {
+			limit = {
+				has_idea = FRA_developed_industry
+			}
+			remove_ideas = FRA_developed_industry
+		}
+		add_dynamic_modifier = {
+			modifier = FRA_Financial_crisis
+		}
+		add_dynamic_modifier = {
+			modifier = FRA_Financial_crisis_HCP
+		}
+		set_variable = { FRA_financial_crisis_var = 100 }
+		set_variable = { FRA_credit_crunch_var = 100 }
+		set_variable = { FRA_Overcapacity_var = 100 }
+		set_variable = { FRA_degree_of_economic_crisis_var = 100 }
+		FRA_Calculate_Great_Depression_debuff = yes
+	}
+}
+
+AHGSK_disable_okazaki_yumemi = {
+	if = {
+		limit = {
+			has_character = FRA_Okazaki_Yumemi
+		}
+		if = {
+			limit = {
+				has_idea = FRA_Okazaki_Yumemi
+			}
+			deactivate_advisor = FRA_Okazaki_Yumemi
+		}
+		remove_advisor_role = {
+			character = FRA_Okazaki_Yumemi
+			slot = political_advisor
+		}
+	}
+}
+
+AHGSK_add_eientei_unplanned_offensive = {
+	26 = {
+		if = {
+			limit = {
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = AHGSK_unplanned_offensive
+					}
+				}
+			}
+			add_dynamic_modifier = {
+				modifier = AHGSK_unplanned_offensive
+			}
+		}
+	}
+}
+
+AHGSK_pay_hcp_400 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_400_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 399.999 }
+			}
+			subtract_from_variable = { ubs_save = 400 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 400 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_pay_hcp_500 = {
+	custom_effect_tooltip = HCP_subtract_banknote_500_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 499.999 }
+			}
+			subtract_from_variable = { ubs_save = 500 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 500 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_launch_coup_effect = {
+	add_to_variable = { support_of_GPM = support_of_KYR }
+	set_variable = { support_of_KYR = 0 }
+	FRA_change_to_hoi_pie_chart = yes
+	FRA_Calculate_support_of_Ruling_Coalition_Vate = yes
+	if = {
+		limit = {
+			has_idea = FRA_Kazami_Yuka_idea
+		}
+		remove_ideas = FRA_Kazami_Yuka_idea
+	}
+	clear_variable = deputy_country_leader_var
+	AHGSK_shinki_become_leader = yes
+	hidden_effect = {
+		news_event = {
+			id = ahgsk.14
+		}
+	}
+}
+
+AHGSK_establish_consultative_conference_effect = {
+	AHGSK_pay_hcp_500 = yes
+	add_ideas = AHGSK_gensokyo_consultative_conference
+	AHGSK_reduce_depression_10 = yes
+}
+
+AHGSK_establish_military_committee_effect = {
+	if = {
+		limit = {
+			has_idea = FRA_victors_of_Great_War
+		}
+		remove_ideas = FRA_victors_of_Great_War
+	}
+	add_ideas = AHGSK_provisional_military_committee
+	add_ideas = AHGSK_military_committee_intel
+}
+
+AHGSK_establish_engineering_committee_effect = {
+	AHGSK_pay_hcp_400 = yes
+	add_ideas = AHGSK_engineering_research_committee
+}
+
+AHGSK_pay_hcp_300 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_300_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 299.999 }
+			}
+			subtract_from_variable = { ubs_save = 300 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 300 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_pay_hcp_50 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_50_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 49.999 }
+			}
+			subtract_from_variable = { ubs_save = 50 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 50 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_pay_hcp_200 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_200_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 199.999 }
+			}
+			subtract_from_variable = { ubs_save = 200 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 200 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_pay_hcp_250 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_250_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 249.999 }
+			}
+			subtract_from_variable = { ubs_save = 250 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 250 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_pay_hcp_100 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_100_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 99.999 }
+			}
+			subtract_from_variable = { ubs_save = 100 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 100 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_pay_hcp_150 = {
+	custom_effect_tooltip = AHGSK_hcp_subtract_150_tt
+	hidden_effect = {
+		if = {
+			limit = {
+				check_variable = { ubs_save > 149.999 }
+			}
+			subtract_from_variable = { ubs_save = 150 }
+		}
+		else = {
+			set_variable = { UBS_temp_var = 150 }
+			AH_UBS_fiscal_deficit = yes
+		}
+	}
+}
+
+AHGSK_clamp_depression_vars = {
+	clamp_variable = {
+		var = FRA_financial_crisis_var
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = FRA_credit_crunch_var
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = FRA_Overcapacity_var
+		min = 0
+		max = 100
+	}
+	FRA_Calculate_Great_Depression_debuff = yes
+}
+
+AHGSK_clear_great_depression = {
+	hidden_effect = {
+		remove_dynamic_modifier = {
+			modifier = FRA_Financial_crisis
+		}
+		remove_dynamic_modifier = {
+			modifier = FRA_Financial_crisis_HCP
+		}
+		clr_country_flag = FRA_Black_Tuesday_decision_categories
+	}
+	set_variable = {
+		var = FRA_financial_crisis_var
+		value = 0
+	}
+	set_variable = {
+		var = FRA_credit_crunch_var
+		value = 0
+	}
+	set_variable = {
+		var = FRA_Overcapacity_var
+		value = 0
+	}
+	FRA_Calculate_Great_Depression_debuff = yes
+}
+
+AHGSK_reduce_depression_10 = {
+	add_to_variable = {
+		var = FRA_financial_crisis_var
+		value = -10
+		tooltip = FRA_financial_crisis_var_subtract10_tt
+	}
+	add_to_variable = {
+		var = FRA_credit_crunch_var
+		value = -10
+		tooltip = FRA_credit_crunch_var_subtract10_tt
+	}
+	add_to_variable = {
+		var = FRA_Overcapacity_var
+		value = -10
+		tooltip = FRA_Overcapacity_var_subtract10_tt
+	}
+	clamp_variable = {
+		var = FRA_financial_crisis_var
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = FRA_credit_crunch_var
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = FRA_Overcapacity_var
+		min = 0
+		max = 100
+	}
+	FRA_Calculate_Great_Depression_debuff = yes
+}
+
+AHGSK_stabilize_former_enemies_effect = {
+	if = {
+		limit = {
+			has_character = FRA_Okazaki_Yumemi
+		}
+		add_advisor_role = {
+			character = FRA_Okazaki_Yumemi
+			activate = no
+			advisor = {
+				slot = political_advisor
+				idea_token = FRA_Okazaki_Yumemi
+				allowed = {
+					original_tag = FRA
+				}
+				available = {
+					NOT = {
+						has_country_leader = {
+							ruling_only = yes
+							character = FRA_Okazaki_Yumemi
+						}
+					}
+				}
+				traits = {
+					FRA_Professor
+				}
+				ai_will_do = {
+					factor = 1
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			ROG = { has_character = FRA_Reimu }
+		}
+		ROG = {
+			FRA_Reimu = { set_nationality = FRA }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_character = FRA_Reimu }
+		}
+		recruit_character = FRA_Reimu
+	}
+	if = {
+		limit = {
+			ROG = { has_character = FRA_Marisa }
+		}
+		ROG = {
+			FRA_Marisa = { set_nationality = FRA }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_character = FRA_Marisa }
+		}
+		recruit_character = FRA_Marisa
+	}
+	if = {
+		limit = {
+			ROG = { has_character = FRA_Kasen }
+		}
+		ROG = {
+			FRA_Kasen = { set_nationality = FRA }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_character = FRA_Kasen }
+		}
+		recruit_character = FRA_Kasen
+	}
+	if = {
+		limit = {
+			ROG = { has_character = FRA_Kamishirasawa_Keine }
+		}
+		ROG = {
+			FRA_Kamishirasawa_Keine = { set_nationality = FRA }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_character = FRA_Kamishirasawa_Keine }
+		}
+		recruit_character = FRA_Kamishirasawa_Keine
+	}
+	if = {
+		limit = {
+			GRF = { has_character = FRA_Nitori }
+		}
+		GRF = {
+			FRA_Nitori = { set_nationality = FRA }
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_character = FRA_Nitori }
+		}
+		recruit_character = FRA_Nitori
+	}
+	if = {
+		limit = {
+			has_character = FRA_Reimu
+		}
+		if = {
+			limit = {
+				has_idea = FRA_Reimu
+			}
+			deactivate_advisor = FRA_Reimu
+		}
+		if = {
+			limit = {
+				has_idea = FRA_Reimu_idea
+			}
+			remove_ideas = FRA_Reimu_idea
+		}
+		remove_advisor_role = {
+			character = FRA_Reimu
+			slot = political_advisor
+		}
+	}
+}
+
+AHGSK_reunify_gensokyo_effect = {
+	add_manpower = -50
+	add_timed_idea = {
+		idea = AHGSK_recover_from_civil_war
+		days = 140
+	}
+	set_country_flag = AHGSK_gensokyo_reunified
+	every_owned_state = {
+		limit = {
+			OR = {
+				state = 8
+				state = 741
+				state = 948
+				state = 34
+				state = 6
+				state = 925
+				state = 979
+				state = 35
+				state = 978
+				state = 866
+				state = 7
+				state = 36
+			}
+		}
+		add_compliance = 20
+	}
+	if = {
+		limit = { country_exists = KMK }
+		KMK = {
+			every_character = {
+				set_nationality = FRA
+			}
+		}
+	}
+	if = {
+		limit = { country_exists = KNM }
+		KNM = {
+			every_character = {
+				set_nationality = FRA
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = AHGSK_debug_silent_focus }
+		}
+		hidden_effect = {
+			news_event = {
+				id = ahgsk.28
+			}
+		}
+	}
+	mark_focus_tree_layout_dirty = yes
+	if = {
+		limit = {
+			date > 1939.3.1
+			NOT = { has_country_flag = AHGSK_satori_meeting_fired }
+		}
+		country_event = { id = ahgsk.36 }
+	}
+}
+
+AHGSK_apply_senluo_collapsed_2 = {
+	if = {
+		limit = { has_idea = AHGSK_senluo_collapsed }
+		remove_ideas = AHGSK_senluo_collapsed
+	}
+	if = {
+		limit = {
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = AHGSK_senluo_collapsed_2
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_variable = AHGSK_senluo_collapse_atk } }
+			set_variable = { AHGSK_senluo_collapse_atk = 0 }
+			set_variable = { AHGSK_senluo_collapse_def = 0 }
+		}
+		add_dynamic_modifier = {
+			modifier = AHGSK_senluo_collapsed_2
+		}
+	}
+}
+
+AHGSK_transfer_industrial_concerns_15 = {
+	set_country_flag = AHGSK_concerns_upgraded
+	if = {
+		limit = { NOT = { has_idea = AHGSK_kappa_industrial_15 } }
+		add_ideas = AHGSK_kappa_industrial_15
+	}
+	if = {
+		limit = { NOT = { has_idea = AHGSK_famh_15 } }
+		add_ideas = AHGSK_famh_15
+	}
+	if = {
+		limit = { NOT = { has_idea = AHGSK_yumemi_institute_15 } }
+		add_ideas = AHGSK_yumemi_institute_15
+	}
+}
+
+AHGSK_rename_shadow_institutions = {
+	if = {
+		limit = { has_idea = AHGSK_gensokyo_provisional_government }
+		remove_ideas = AHGSK_gensokyo_provisional_government
+	}
+	if = {
+		limit = { has_idea = AHGSK_gensokyo_consultative_conference }
+		remove_ideas = AHGSK_gensokyo_consultative_conference
+	}
+	if = {
+		limit = { has_idea = AHGSK_engineering_research_committee }
+		remove_ideas = AHGSK_engineering_research_committee
+	}
+	if = {
+		limit = { has_idea = AHGSK_engineering_research_committee_genesis }
+		remove_ideas = AHGSK_engineering_research_committee_genesis
+	}
+	if = {
+		limit = { has_idea = AHGSK_genesis_engineering_hq }
+		remove_ideas = AHGSK_genesis_engineering_hq
+	}
+	if = {
+		limit = { has_idea = AHGSK_provisional_military_committee }
+		remove_ideas = AHGSK_provisional_military_committee
+	}
+	if = {
+		limit = { has_idea = AHGSK_military_committee_intel }
+		remove_ideas = AHGSK_military_committee_intel
+	}
+	AHGSK_fold_static_senluo_intel = yes
+}
+
+AHGSK_sync_air_cost_idea = {
+	if = {
+		limit = {
+			has_global_flag = AHGSK_air_cost_light
+			NOT = { has_idea = AHGSK_air_cost_light }
+		}
+		add_ideas = AHGSK_air_cost_light
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AHGSK_air_cost_medium
+			NOT = { has_idea = AHGSK_air_cost_medium }
+		}
+		add_ideas = AHGSK_air_cost_medium
+	}
+	else_if = {
+		limit = {
+			has_global_flag = AHGSK_air_cost_heavy
+			NOT = { has_idea = AHGSK_air_cost_heavy }
+		}
+		add_ideas = AHGSK_air_cost_heavy
+	}
+}
+
+AHGSK_apply_air_cost_to_all = {
+	every_country = {
+		AHGSK_sync_air_cost_idea = yes
+	}
+}
+
+AHGSK_shift_count_others = {
+	set_variable = { AHGSK_shift_count = 0 }
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 1 } }
+			check_variable = { AHGSK_p1 > 0 }
+		}
+		add_to_variable = { AHGSK_shift_count = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 2 } }
+			check_variable = { AHGSK_p2 > 0 }
+		}
+		add_to_variable = { AHGSK_shift_count = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 3 } }
+			check_variable = { AHGSK_p3 > 0 }
+		}
+		add_to_variable = { AHGSK_shift_count = 1 }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 4 } }
+			check_variable = { AHGSK_p4 > 0 }
+		}
+		add_to_variable = { AHGSK_shift_count = 1 }
+	}
+}
+
+AHGSK_shift_read_target = {
+	if = {
+		limit = { check_variable = { AHGSK_shift_who = 1 } }
+		set_variable = { AHGSK_shift_cur = AHGSK_p1 }
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_shift_who = 2 } }
+		set_variable = { AHGSK_shift_cur = AHGSK_p2 }
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_shift_who = 3 } }
+		set_variable = { AHGSK_shift_cur = AHGSK_p3 }
+	}
+	else = {
+		set_variable = { AHGSK_shift_cur = AHGSK_p4 }
+	}
+}
+
+AHGSK_shift_write_target = {
+	if = {
+		limit = { check_variable = { AHGSK_shift_who = 1 } }
+		set_variable = { AHGSK_p1 = AHGSK_shift_cur }
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_shift_who = 2 } }
+		set_variable = { AHGSK_p2 = AHGSK_shift_cur }
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_shift_who = 3 } }
+		set_variable = { AHGSK_p3 = AHGSK_shift_cur }
+	}
+	else = {
+		set_variable = { AHGSK_p4 = AHGSK_shift_cur }
+	}
+}
+
+AHGSK_shift_add_share_to_others = {
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 1 } }
+			check_variable = { AHGSK_p1 > 0 }
+		}
+		add_to_variable = { AHGSK_p1 = AHGSK_shift_share }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 2 } }
+			check_variable = { AHGSK_p2 > 0 }
+		}
+		add_to_variable = { AHGSK_p2 = AHGSK_shift_share }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 3 } }
+			check_variable = { AHGSK_p3 > 0 }
+		}
+		add_to_variable = { AHGSK_p3 = AHGSK_shift_share }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 4 } }
+			check_variable = { AHGSK_p4 > 0 }
+		}
+		add_to_variable = { AHGSK_p4 = AHGSK_shift_share }
+	}
+}
+
+AHGSK_shift_take_share_from_others = {
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 1 } }
+			check_variable = { AHGSK_p1 > 0 }
+		}
+		set_variable = { AHGSK_shift_take = AHGSK_shift_share }
+		if = {
+			limit = { check_variable = { AHGSK_p1 < AHGSK_shift_take } }
+			set_variable = { AHGSK_shift_take = AHGSK_p1 }
+		}
+		subtract_from_variable = { AHGSK_p1 = AHGSK_shift_take }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 2 } }
+			check_variable = { AHGSK_p2 > 0 }
+		}
+		set_variable = { AHGSK_shift_take = AHGSK_shift_share }
+		if = {
+			limit = { check_variable = { AHGSK_p2 < AHGSK_shift_take } }
+			set_variable = { AHGSK_shift_take = AHGSK_p2 }
+		}
+		subtract_from_variable = { AHGSK_p2 = AHGSK_shift_take }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 3 } }
+			check_variable = { AHGSK_p3 > 0 }
+		}
+		set_variable = { AHGSK_shift_take = AHGSK_shift_share }
+		if = {
+			limit = { check_variable = { AHGSK_p3 < AHGSK_shift_take } }
+			set_variable = { AHGSK_shift_take = AHGSK_p3 }
+		}
+		subtract_from_variable = { AHGSK_p3 = AHGSK_shift_take }
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { AHGSK_shift_who = 4 } }
+			check_variable = { AHGSK_p4 > 0 }
+		}
+		set_variable = { AHGSK_shift_take = AHGSK_shift_share }
+		if = {
+			limit = { check_variable = { AHGSK_p4 < AHGSK_shift_take } }
+			set_variable = { AHGSK_shift_take = AHGSK_p4 }
+		}
+		subtract_from_variable = { AHGSK_p4 = AHGSK_shift_take }
+	}
+}
+
+AHGSK_shift_trim_excess = {
+	set_variable = { AHGSK_shift_sum = AHGSK_p1 }
+	add_to_variable = { AHGSK_shift_sum = AHGSK_p2 }
+	add_to_variable = { AHGSK_shift_sum = AHGSK_p3 }
+	add_to_variable = { AHGSK_shift_sum = AHGSK_p4 }
+	set_variable = { AHGSK_shift_excess = AHGSK_shift_sum }
+	subtract_from_variable = { AHGSK_shift_excess = 100 }
+	if = {
+		limit = { check_variable = { AHGSK_shift_excess > 0.001 } }
+		AHGSK_shift_count_others = yes
+		if = {
+			limit = { check_variable = { AHGSK_shift_count > 0 } }
+			set_variable = { AHGSK_shift_share = AHGSK_shift_excess }
+			divide_variable = { AHGSK_shift_share = AHGSK_shift_count }
+			AHGSK_shift_take_share_from_others = yes
+		}
+		else = {
+			AHGSK_shift_read_target = yes
+			subtract_from_variable = { AHGSK_shift_cur = AHGSK_shift_excess }
+			AHGSK_shift_write_target = yes
+		}
+	}
+}
+
+AHGSK_shift_shadow_pool = {
+	if = {
+		limit = { check_variable = { AHGSK_shift_amt < 0 } }
+		AHGSK_shift_count_others = yes
+		AHGSK_shift_read_target = yes
+		set_variable = { AHGSK_shift_cut = AHGSK_shift_amt }
+		multiply_variable = { AHGSK_shift_cut = -1 }
+		if = {
+			limit = { check_variable = { AHGSK_shift_cur < AHGSK_shift_cut } }
+			set_variable = { AHGSK_shift_cut = AHGSK_shift_cur }
+		}
+		if = {
+			limit = {
+				check_variable = { AHGSK_shift_count > 0 }
+				check_variable = { AHGSK_shift_cut > 0 }
+			}
+			subtract_from_variable = { AHGSK_shift_cur = AHGSK_shift_cut }
+			AHGSK_shift_write_target = yes
+			set_variable = { AHGSK_shift_share = AHGSK_shift_cut }
+			divide_variable = { AHGSK_shift_share = AHGSK_shift_count }
+			AHGSK_shift_add_share_to_others = yes
+		}
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_shift_amt > 0 } }
+		AHGSK_shift_read_target = yes
+		add_to_variable = { AHGSK_shift_cur = AHGSK_shift_amt }
+		AHGSK_shift_write_target = yes
+		AHGSK_shift_trim_excess = yes
+		AHGSK_shift_trim_excess = yes
+		AHGSK_shift_trim_excess = yes
+	}
+}
+
+AHGSK_shift_shadow_support = {
+	set_variable = { AHGSK_p1 = AHGSK_republican_support }
+	set_variable = { AHGSK_p2 = AHGSK_genesis_support }
+	set_variable = { AHGSK_p3 = AHGSK_senluo_support }
+	set_variable = { AHGSK_p4 = AHGSK_illegal_support }
+	AHGSK_shift_shadow_pool = yes
+	set_variable = { AHGSK_republican_support = AHGSK_p1 }
+	set_variable = { AHGSK_genesis_support = AHGSK_p2 }
+	set_variable = { AHGSK_senluo_support = AHGSK_p3 }
+	set_variable = { AHGSK_illegal_support = AHGSK_p4 }
+}
+
+AHGSK_shift_shadow_influence = {
+	set_variable = { AHGSK_p1 = AHGSK_republican_influence }
+	set_variable = { AHGSK_p2 = AHGSK_genesis_influence }
+	set_variable = { AHGSK_p3 = AHGSK_senluo_influence }
+	set_variable = { AHGSK_p4 = AHGSK_illegal_influence }
+	AHGSK_shift_shadow_pool = yes
+	set_variable = { AHGSK_republican_influence = AHGSK_p1 }
+	set_variable = { AHGSK_genesis_influence = AHGSK_p2 }
+	set_variable = { AHGSK_senluo_influence = AHGSK_p3 }
+	set_variable = { AHGSK_illegal_influence = AHGSK_p4 }
+}
+
+AHGSK_recalc_shadow_government = {
+	if = { limit = { NOT = { has_variable = AHGSK_genesis_army_fuel } } set_variable = { AHGSK_genesis_army_fuel = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_genesis_fuel_cap } } set_variable = { AHGSK_genesis_fuel_cap = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_genesis_fuel_oil } } set_variable = { AHGSK_genesis_fuel_oil = 0 } }
+	if = { limit = { NOT = { has_variable = AHGSK_genesis_pol_supply_node } } set_variable = { AHGSK_genesis_pol_supply_node = 0 } }
+	clamp_variable = {
+		var = AHGSK_republican_support
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_republican_influence
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_genesis_support
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_genesis_influence
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_senluo_support
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_senluo_influence
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_illegal_support
+		min = 0
+		max = 100
+	}
+	clamp_variable = {
+		var = AHGSK_illegal_influence
+		min = 0
+		max = 100
+	}
+	set_variable = { AHGSK_shadow_pp = AHGSK_republican_support }
+	subtract_from_variable = { AHGSK_shadow_pp = AHGSK_republican_influence }
+	divide_variable = { AHGSK_shadow_pp = 1000 }
+	multiply_variable = { AHGSK_shadow_pp = 100 }
+	round_variable = AHGSK_shadow_pp
+	divide_variable = { AHGSK_shadow_pp = 100 }
+	set_variable = { AHGSK_shadow_st = AHGSK_shadow_pp }
+	set_variable = { AHGSK_shadow_illegal_sum = AHGSK_illegal_support }
+	add_to_variable = { AHGSK_shadow_illegal_sum = AHGSK_illegal_influence }
+	set_variable = { AHGSK_shadow_st_extra = 100 }
+	subtract_from_variable = { AHGSK_shadow_st_extra = AHGSK_shadow_illegal_sum }
+	divide_variable = { AHGSK_shadow_st_extra = 1000 }
+	multiply_variable = { AHGSK_shadow_st_extra = 100 }
+	round_variable = AHGSK_shadow_st_extra
+	divide_variable = { AHGSK_shadow_st_extra = 100 }
+	add_to_variable = { AHGSK_shadow_st = AHGSK_shadow_st_extra }
+	set_variable = { AHGSK_shadow_ws = 100 }
+	subtract_from_variable = { AHGSK_shadow_ws = AHGSK_republican_influence }
+	divide_variable = { AHGSK_shadow_ws = 1000 }
+	multiply_variable = { AHGSK_shadow_ws = 100 }
+	round_variable = AHGSK_shadow_ws
+	divide_variable = { AHGSK_shadow_ws = 100 }
+	add_to_variable = { AHGSK_shadow_pp = 0.05 }
+	set_variable = { AHGSK_genesis_diff = AHGSK_genesis_influence }
+	subtract_from_variable = { AHGSK_genesis_diff = AHGSK_genesis_support }
+	set_variable = { AHGSK_genesis_cg = AHGSK_genesis_diff }
+	divide_variable = { AHGSK_genesis_cg = 1500 }
+	multiply_variable = { AHGSK_genesis_cg = -1 }
+	multiply_variable = { AHGSK_genesis_cg = 100 }
+	round_variable = AHGSK_genesis_cg
+	divide_variable = { AHGSK_genesis_cg = 100 }
+	add_to_variable = { AHGSK_genesis_cg = AHGSK_genesis_cg_policy }
+	set_variable = { AHGSK_genesis_econ = AHGSK_genesis_diff }
+	divide_variable = { AHGSK_genesis_econ = 1500 }
+	multiply_variable = { AHGSK_genesis_econ = 100 }
+	round_variable = AHGSK_genesis_econ
+	divide_variable = { AHGSK_genesis_econ = 100 }
+	set_variable = { AHGSK_genesis_pp_mod = -0.05 }
+	add_to_variable = { AHGSK_genesis_pp_mod = AHGSK_genesis_pol_pp }
+	set_variable = { AHGSK_genesis_build_speed = AHGSK_genesis_econ }
+	add_to_variable = { AHGSK_genesis_build_speed = AHGSK_genesis_pol_build }
+	set_variable = { AHGSK_genesis_factory_out = AHGSK_genesis_econ }
+	add_to_variable = { AHGSK_genesis_factory_out = AHGSK_genesis_pol_factory }
+	set_variable = { AHGSK_genesis_eff_gain = AHGSK_genesis_econ }
+	add_to_variable = { AHGSK_genesis_eff_gain = AHGSK_genesis_pol_eff_gain }
+	set_variable = { AHGSK_genesis_eff_cap = AHGSK_genesis_econ }
+	add_to_variable = { AHGSK_genesis_eff_cap = AHGSK_genesis_pol_eff_cap }
+	set_variable = { AHGSK_genesis_research = AHGSK_genesis_econ }
+	add_to_variable = { AHGSK_genesis_research = AHGSK_genesis_pol_research }
+	set_variable = { AHGSK_genesis_resources = AHGSK_genesis_econ }
+	add_to_variable = { AHGSK_genesis_resources = AHGSK_genesis_pol_resources }
+	set_variable = { AHGSK_senluo_bonus = AHGSK_senluo_influence }
+	subtract_from_variable = { AHGSK_senluo_bonus = AHGSK_senluo_support }
+	divide_variable = { AHGSK_senluo_bonus = 1500 }
+	multiply_variable = { AHGSK_senluo_bonus = 100 }
+	round_variable = AHGSK_senluo_bonus
+	divide_variable = { AHGSK_senluo_bonus = 100 }
+	set_variable = { AHGSK_senluo_air_acc = AHGSK_senluo_bonus }
+	multiply_variable = { AHGSK_senluo_air_acc = -1 }
+	add_to_variable = { AHGSK_senluo_air_acc = AHGSK_senluo_pol_air_acc }
+	set_variable = { AHGSK_senluo_org = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_org = 0.05 }
+	add_to_variable = { AHGSK_senluo_org = AHGSK_senluo_pol_org }
+	set_variable = { AHGSK_senluo_mastery = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_mastery = -0.05 }
+	add_to_variable = { AHGSK_senluo_mastery = AHGSK_senluo_pol_mastery }
+	set_variable = { AHGSK_senluo_sf = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_sf = AHGSK_senluo_pol_sf }
+	set_variable = { AHGSK_senluo_org_regain = -0.05 }
+	add_to_variable = { AHGSK_senluo_org_regain = AHGSK_senluo_pol_org_regain }
+	set_variable = { AHGSK_senluo_army_atk = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_army_atk = AHGSK_senluo_pol_army_atk }
+	set_variable = { AHGSK_senluo_army_def = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_army_def = AHGSK_senluo_pol_army_def }
+	set_variable = { AHGSK_senluo_breakthrough = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_breakthrough = AHGSK_senluo_pol_breakthrough }
+	set_variable = { AHGSK_senluo_naval_dmg = AHGSK_senluo_bonus }
+	add_to_variable = { AHGSK_senluo_naval_dmg = AHGSK_senluo_pol_naval_dmg }
+	set_variable = { AHGSK_senluo_doctrine_cost = 0.15 }
+	add_to_variable = { AHGSK_senluo_doctrine_cost = AHGSK_senluo_pol_doctrine_cost }
+	AHGSK_fold_static_senluo_intel = yes
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = AHGSK_shadow_government_enabled
+				has_country_flag = AHGSK_intel_base_folded
+				has_country_flag = AHGSK_intel_expanded_folded
+				has_completed_focus = AHGSK_special_section_alice
+			}
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = AHGSK_senluo_intel_spirit
+				}
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AHGSK_senluo_intel_spirit
+		}
+	}
+}
+
+AHGSK_fold_static_senluo_intel = {
+	if = {
+		limit = { has_idea = AHGSK_senluo_intel_unrest }
+		if = {
+			limit = { NOT = { has_country_flag = AHGSK_intel_unrest_folded } }
+			add_to_variable = { AHGSK_intel_pol_manpower = -30 }
+			set_country_flag = AHGSK_intel_unrest_folded
+		}
+		remove_ideas = AHGSK_senluo_intel_unrest
+	}
+	if = {
+		limit = { has_idea = AHGSK_senluo_intel_expanded }
+		if = {
+			limit = { NOT = { has_country_flag = AHGSK_intel_expanded_folded } }
+			add_to_variable = { AHGSK_intel_pol_manpower = -10 }
+			add_to_variable = { AHGSK_senluo_pol_garrison_dmg = -0.1 }
+			add_to_variable = { AHGSK_senluo_pol_req_garrison = 0.05 }
+			add_to_variable = { AHGSK_senluo_pol_op_detect = 0.05 }
+			add_to_variable = { AHGSK_senluo_pol_agency_def = 1 }
+			set_country_flag = AHGSK_intel_expanded_folded
+		}
+		if = {
+			limit = { NOT = { has_country_flag = AHGSK_intel_base_folded } }
+			add_to_variable = { AHGSK_senluo_pol_operative_slot = 1 }
+			set_country_flag = AHGSK_intel_base_folded
+		}
+		remove_ideas = AHGSK_senluo_intel_expanded
+	}
+	if = {
+		limit = { has_idea = AHGSK_military_committee_intel_senluo }
+		if = {
+			limit = { NOT = { has_country_flag = AHGSK_intel_base_folded } }
+			add_to_variable = { AHGSK_senluo_pol_operative_slot = 1 }
+			set_country_flag = AHGSK_intel_base_folded
+		}
+		remove_ideas = AHGSK_military_committee_intel_senluo
+	}
+}
+
+AHGSK_clear_marisa_deputy = {
+	if = {
+		limit = { has_idea = FRA_Marisa_idea }
+		remove_ideas = FRA_Marisa_idea
+	}
+	if = {
+		limit = { check_variable = { deputy_country_leader_var = token:FRA_Marisa } }
+		clear_variable = deputy_country_leader_var
+	}
+}
+
+AHGSK_strip_fra_gensokyo_air_ideas = {
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea }
+		remove_ideas = FRA_Gensokyo_Air_idea
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_1 }
+		remove_ideas = FRA_Gensokyo_Air_idea_1
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_2 }
+		remove_ideas = FRA_Gensokyo_Air_idea_2
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_3 }
+		remove_ideas = FRA_Gensokyo_Air_idea_3
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_4 }
+		remove_ideas = FRA_Gensokyo_Air_idea_4
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_5 }
+		remove_ideas = FRA_Gensokyo_Air_idea_5
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_6 }
+		remove_ideas = FRA_Gensokyo_Air_idea_6
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_7 }
+		remove_ideas = FRA_Gensokyo_Air_idea_7
+	}
+	if = {
+		limit = { has_idea = FRA_Gensokyo_Air_idea_8 }
+		remove_ideas = FRA_Gensokyo_Air_idea_8
+	}
+}
+
+AHGSK_init_shadow_government = {
+	set_country_flag = AHGSK_shadow_government_enabled
+	set_variable = { AHGSK_senluo_conscription = -0.005 }
+	set_variable = { AHGSK_genesis_cg_policy = 0 }
+	set_variable = { AHGSK_genesis_pol_pp = 0 }
+	set_variable = { AHGSK_genesis_pol_build = 0 }
+	set_variable = { AHGSK_genesis_pol_infra = 0 }
+	set_variable = { AHGSK_genesis_pol_civ = 0 }
+	set_variable = { AHGSK_genesis_pol_mil = 0 }
+	set_variable = { AHGSK_genesis_pol_factory = 0 }
+	set_variable = { AHGSK_genesis_pol_eff_gain = 0 }
+	set_variable = { AHGSK_genesis_pol_eff_cap = 0 }
+	set_variable = { AHGSK_genesis_pol_research = 0 }
+	set_variable = { AHGSK_genesis_pol_resources = 0 }
+	set_variable = { AHGSK_genesis_pol_retention = 0 }
+	set_variable = { AHGSK_genesis_pol_stability = 0 }
+	set_variable = { AHGSK_genesis_pol_dockyard = 0 }
+	set_variable = { AHGSK_genesis_pol_slots = 0 }
+	set_variable = { AHGSK_genesis_pol_facility = 0 }
+	set_variable = { AHGSK_genesis_pol_rubber = 0 }
+	set_variable = { AHGSK_genesis_pol_advisor = 0 }
+	set_variable = { AHGSK_genesis_pol_chief = 0 }
+	set_variable = { AHGSK_genesis_pol_theorist = 0 }
+	set_variable = { AHGSK_genesis_pol_justify = 0 }
+	set_variable = { AHGSK_genesis_pol_supply_node = 0 }
+	set_variable = { AHGSK_genesis_pol_fascism = -0.02 }
+	set_variable = { AHGSK_senluo_pol_org = 0 }
+	set_variable = { AHGSK_senluo_pol_org_regain = 0 }
+	set_variable = { AHGSK_senluo_pol_sf = 0 }
+	set_variable = { AHGSK_senluo_pol_army_xp_daily = 0 }
+	set_variable = { AHGSK_senluo_pol_exp_loss = 0 }
+	set_variable = { AHGSK_senluo_pol_trickleback = 0 }
+	set_variable = { AHGSK_senluo_pol_inf_attack = 0 }
+	set_variable = { AHGSK_senluo_pol_inf_defence = 0 }
+	set_variable = { AHGSK_senluo_pol_manpower = 0 }
+	set_variable = { AHGSK_senluo_pol_training = 0 }
+	set_variable = { AHGSK_senluo_pol_cold_acclim = 0 }
+	set_variable = { AHGSK_senluo_pol_hot_acclim = 0 }
+	set_variable = { AHGSK_senluo_pol_combat_width = 0 }
+	set_variable = { AHGSK_senluo_pol_army_speed = 0 }
+	set_variable = { AHGSK_senluo_pol_army_xp = 0 }
+	set_variable = { AHGSK_senluo_pol_mastery = 0 }
+	set_variable = { AHGSK_senluo_pol_doctrine_cost = 0 }
+	set_variable = { AHGSK_senluo_pol_army_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_army_def = 0 }
+	set_variable = { AHGSK_senluo_pol_breakthrough = 0 }
+	set_variable = { AHGSK_senluo_pol_naval_dmg = 0 }
+	set_variable = { AHGSK_senluo_pol_armor_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_armor_def = 0 }
+	set_variable = { AHGSK_senluo_pol_mech_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_mech_def = 0 }
+	set_variable = { AHGSK_senluo_pol_mot_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_mot_def = 0 }
+	set_variable = { AHGSK_senluo_pol_arty_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_arty_def = 0 }
+	set_variable = { AHGSK_senluo_pol_dig_in = 0 }
+	set_variable = { AHGSK_senluo_pol_planning = 0 }
+	set_variable = { AHGSK_senluo_pol_supply = 0 }
+	set_variable = { AHGSK_senluo_pol_coord = 0 }
+	set_variable = { AHGSK_senluo_pol_reinforce = 0 }
+	set_variable = { AHGSK_senluo_pol_cmd = 0 }
+	set_variable = { AHGSK_senluo_pol_core_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_core_def = 0 }
+	set_variable = { AHGSK_senluo_pol_sf_cap = 0 }
+	set_variable = { AHGSK_senluo_pol_night = 0 }
+	set_variable = { AHGSK_senluo_pol_crypto = 0 }
+	set_variable = { AHGSK_senluo_pol_decrypt = 0 }
+	set_variable = { AHGSK_senluo_pol_civ_intel = 0 }
+	set_variable = { AHGSK_senluo_pol_army_intel = 0 }
+	set_variable = { AHGSK_senluo_pol_navy_intel = 0 }
+	set_variable = { AHGSK_senluo_pol_air_intel = 0 }
+	set_variable = { AHGSK_senluo_pol_intel_net = 0 }
+	set_variable = { AHGSK_senluo_pol_enemy_intel_net = 0 }
+	set_variable = { AHGSK_senluo_pol_garrison_dmg = 0 }
+	set_variable = { AHGSK_senluo_pol_subversive = 0 }
+	set_variable = { AHGSK_senluo_pol_air_acc = 0 }
+	set_variable = { AHGSK_senluo_pol_air_superiority = 0 }
+	set_variable = { AHGSK_senluo_pol_ground_support = 0 }
+	set_variable = { AHGSK_senluo_pol_air_weather = 0 }
+	set_variable = { AHGSK_senluo_pol_ace = 0 }
+	set_variable = { AHGSK_senluo_pol_fighter_agility = 0 }
+	set_variable = { AHGSK_senluo_pol_fighter_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_fighter_def = 0 }
+	set_variable = { AHGSK_senluo_pol_home_air = 0 }
+	set_variable = { AHGSK_senluo_pol_cap_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_cap_def = 0 }
+	set_variable = { AHGSK_senluo_pol_scr_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_scr_def = 0 }
+	set_variable = { AHGSK_senluo_pol_positioning = 0 }
+	set_variable = { AHGSK_senluo_pol_naval_speed = 0 }
+	set_variable = { AHGSK_senluo_pol_naval_range = 0 }
+	set_variable = { AHGSK_senluo_pol_torpedo = 0 }
+	set_variable = { AHGSK_senluo_pol_dockyard_speed = 0 }
+	set_variable = { AHGSK_senluo_pol_dockyard_out = 0 }
+	set_variable = { AHGSK_senluo_pol_invasion_prep = 0 }
+	set_variable = { AHGSK_senluo_pol_invasion_def = 0 }
+	set_variable = { AHGSK_senluo_pol_invasion_penalty = 0 }
+	set_variable = { AHGSK_senluo_pol_shore = 0 }
+	set_variable = { AHGSK_senluo_pol_agency_time = 0 }
+	set_variable = { AHGSK_senluo_pol_operative_slot = 1 }
+	set_country_flag = AHGSK_intel_base_folded
+	set_variable = { AHGSK_intel_pol_manpower = 0 }
+	set_variable = { AHGSK_senluo_pol_req_garrison = 0 }
+	set_variable = { AHGSK_senluo_pol_op_detect = 0 }
+	set_variable = { AHGSK_senluo_pol_agency_def = 0 }
+	set_variable = { AHGSK_senluo_pol_air_night = 0 }
+	set_variable = { AHGSK_senluo_pol_army_air_sup = 0 }
+	set_variable = { AHGSK_senluo_pol_cas_eff = 0 }
+	set_variable = { AHGSK_senluo_pol_cas_org = 0 }
+	set_variable = { AHGSK_senluo_pol_cas_present = 0 }
+	set_variable = { AHGSK_senluo_pol_air_range = 0 }
+	set_variable = { AHGSK_senluo_pol_port_strike = 0 }
+	set_variable = { AHGSK_senluo_pol_strat_bomb = 0 }
+	set_variable = { AHGSK_senluo_pol_air_xp = 0 }
+	set_variable = { AHGSK_senluo_pol_air_mission = 0 }
+	set_variable = { AHGSK_senluo_pol_carrier_air_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_carrier_air_agi = 0 }
+	set_variable = { AHGSK_senluo_pol_light_gun = 0 }
+	set_variable = { AHGSK_senluo_pol_sub_atk = 0 }
+	set_variable = { AHGSK_senluo_pol_sub_retreat = 0 }
+	set_variable = { AHGSK_senluo_pol_heavy_gun = 0 }
+	# 原机械工程与科研人民委员会修正并入 genesis，不再单独挂机械工程部精神
+	set_variable = { AHGSK_genesis_pol_pp = -0.2 }
+	set_variable = { AHGSK_genesis_pol_research = 0.05 }
+	set_variable = { AHGSK_genesis_pol_build = 0.05 }
+	set_variable = { AHGSK_genesis_pol_eff_gain = -0.05 }
+	set_variable = { AHGSK_genesis_pol_eff_cap = 0.05 }
+	set_variable = { AHGSK_genesis_pol_resources = 0.05 }
+	if = {
+		limit = {
+			NOT = { has_country_flag = AHGSK_genesis_eng_folded }
+		}
+		set_country_flag = AHGSK_genesis_eng_folded
+		add_to_variable = { exincome_modifier = -0.1 }
+	}
+	set_variable = { AHGSK_wd_dvl_atk_perm = 0 }
+	set_variable = { AHGSK_wd_dvl_def_perm = 0 }
+	set_variable = { AHGSK_wd_dvl_atk_applied = 0 }
+	set_variable = { AHGSK_wd_dvl_def_applied = 0 }
+	set_variable = { AHGSK_wd_ita_perm = 0 }
+	set_variable = { AHGSK_wd_ita_atk_applied = 0 }
+	set_variable = { AHGSK_wd_ita_def_applied = 0 }
+	set_variable = { AHGSK_wd_ger_perm = 0 }
+	set_variable = { AHGSK_wd_ger_atk_applied = 0 }
+	set_variable = { AHGSK_wd_ger_def_applied = 0 }
+	set_variable = { AHGSK_republican_support = 25 }
+	set_variable = { AHGSK_republican_influence = 30 }
+	set_variable = { AHGSK_genesis_support = 45 }
+	set_variable = { AHGSK_genesis_influence = 35 }
+	set_variable = { AHGSK_senluo_support = 15 }
+	set_variable = { AHGSK_senluo_influence = 25 }
+	set_variable = { AHGSK_illegal_support = 15 }
+	set_variable = { AHGSK_illegal_influence = 10 }
+	AHGSK_recalc_shadow_government = yes
+	if = {
+		limit = {
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = AHGSK_shadow_government_spirit
+				}
+			}
+		}
+		add_dynamic_modifier = {
+			modifier = AHGSK_shadow_government_spirit
+		}
+		add_dynamic_modifier = {
+			modifier = AHGSK_genesis_spirit
+		}
+		add_dynamic_modifier = {
+			modifier = AHGSK_senluo_spirit
+		}
+	}
+}
+
+AHGSK_debug_jump_after_reunify = {
+	set_country_flag = AHGSK_debug_silent_focus
+	set_country_flag = AHGSK_debug_skip_triple_events
+	clr_country_flag = FRA_Elections_begin
+	if = {
+		limit = { has_active_mission = FRA_election_results_in_mission }
+		remove_mission = FRA_election_results_in_mission
+	}
+	if = {
+		limit = { has_active_mission = FRA_Peolple_Font_is_action }
+		remove_mission = FRA_Peolple_Font_is_action
+	}
+	if = {
+		limit = { has_active_mission = FRA_PFG_is_action }
+		remove_mission = FRA_PFG_is_action
+	}
+	if = {
+		limit = { has_active_mission = FRA_IDU_is_action }
+		remove_mission = FRA_IDU_is_action
+	}
+	if = {
+		limit = { has_active_mission = FRA_National_is_action }
+		remove_mission = FRA_National_is_action
+	}
+	set_country_flag = AHGSK_shinki_visited
+	set_country_flag = AHGSK_provisional_government
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	add_to_variable = { support_of_GPM = support_of_KYR }
+	set_variable = { support_of_KYR = 0 }
+	FRA_change_to_hoi_pie_chart = yes
+	FRA_Calculate_support_of_Ruling_Coalition_Vate = yes
+	if = {
+		limit = {
+			has_idea = FRA_Kazami_Yuka_idea
+		}
+		remove_ideas = FRA_Kazami_Yuka_idea
+	}
+	clear_variable = deputy_country_leader_var
+	AHGSK_shinki_become_leader = yes
+	load_focus_tree = AHGSK_provisional_government
+	AHGSK_enable_pc98_characters = yes
+	AHGSK_remove_political_unrest = yes
+	if = {
+		limit = {
+			NOT = { has_country_flag = AHGSK_mima_joined }
+		}
+		AHGSK_mima_returns = yes
+	}
+	AHGSK_stabilize_former_enemies_effect = yes
+	if = {
+		limit = {
+			NOT = { has_idea = AHGSK_gensokyo_provisional_government }
+		}
+		add_ideas = AHGSK_gensokyo_provisional_government
+	}
+	if = {
+		limit = {
+			NOT = { has_idea = AHGSK_gensokyo_consultative_conference }
+			NOT = { has_idea = AHGSK_gensokyo_consultative_conference_genesis }
+		}
+		add_ideas = AHGSK_gensokyo_consultative_conference
+	}
+	if = {
+		limit = {
+			NOT = { has_idea = AHGSK_provisional_military_committee }
+		}
+		add_ideas = AHGSK_provisional_military_committee
+	}
+	if = {
+		limit = {
+			NOT = { has_idea = AHGSK_military_committee_intel }
+			NOT = { has_idea = AHGSK_military_committee_intel_senluo }
+		}
+		add_ideas = AHGSK_military_committee_intel
+	}
+	if = {
+		limit = {
+			NOT = { has_idea = AHGSK_engineering_research_committee }
+		}
+		add_ideas = AHGSK_engineering_research_committee
+	}
+	AHGSK_rename_shadow_institutions = yes
+	AHGSK_init_shadow_government = yes
+	AHGSK_apply_genesis_party_labels = yes
+	set_variable = { AHGSK_senluo_conscription = -0.01 }
+	AHGSK_recalc_shadow_government = yes
+	AHGSK_enable_great_depression = yes
+	set_variable = { FRA_financial_crisis_var = 80 }
+	set_variable = { FRA_credit_crunch_var = 80 }
+	set_variable = { FRA_Overcapacity_var = 80 }
+	FRA_Calculate_Great_Depression_debuff = yes
+	if = {
+		limit = {
+			NOT = { has_active_mission = AHGSK_constitutional_pressure_mission }
+		}
+		activate_mission = AHGSK_constitutional_pressure_mission
+	}
+	if = {
+		limit = {
+			NOT = { has_active_mission = AHGSK_genesis_demand_mission }
+		}
+		activate_mission = AHGSK_genesis_demand_mission
+	}
+	if = {
+		limit = {
+			NOT = { has_active_mission = AHGSK_solve_depression_mission }
+		}
+		activate_mission = AHGSK_solve_depression_mission
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = AHGSK_gensokyo_reunified }
+		}
+		add_political_power = 200
+		add_stability = 0.2
+	}
+	set_country_flag = AHGSK_gensokyo_reunified
+	every_state = {
+		limit = {
+			OR = {
+				is_core_of = KMK
+				is_core_of = KNM
+			}
+		}
+		add_core_of = FRA
+	}
+	if = {
+		limit = { country_exists = KMK }
+		KMK = {
+			every_character = {
+				set_nationality = FRA
+			}
+		}
+	}
+	if = {
+		limit = { country_exists = KNM }
+		KNM = {
+			every_character = {
+				set_nationality = FRA
+			}
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_reorganize_provisional_government }
+		}
+		complete_national_focus = AHGSK_reorganize_provisional_government
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_contain_melee_damage }
+		}
+		complete_national_focus = AHGSK_contain_melee_damage
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_military_reorganization }
+		}
+		complete_national_focus = AHGSK_military_reorganization
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_suppress_rebellion }
+		}
+		complete_national_focus = AHGSK_suppress_rebellion
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_win_over_neutral_gensokyo }
+		}
+		complete_national_focus = AHGSK_win_over_neutral_gensokyo
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_stabilize_former_enemies }
+		}
+		complete_national_focus = AHGSK_stabilize_former_enemies
+	}
+	if = {
+		limit = {
+			NOT = { has_completed_focus = AHGSK_reunify_gensokyo }
+		}
+		complete_national_focus = AHGSK_reunify_gensokyo
+	}
+	if = {
+		limit = { country_exists = KNM }
+		if = {
+			limit = { has_war_with = KNM }
+			white_peace = KNM
+		}
+		annex_country = {
+			target = KNM
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = { country_exists = KMK }
+		if = {
+			limit = { has_war_with = KMK }
+			white_peace = KMK
+		}
+		annex_country = {
+			target = KMK
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = { country_exists = ROG }
+		if = {
+			limit = { has_war_with = ROG }
+			white_peace = ROG
+		}
+		annex_country = {
+			target = ROG
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = { country_exists = GOG }
+		if = {
+			limit = { has_war_with = GOG }
+			white_peace = GOG
+		}
+		annex_country = {
+			target = GOG
+			transfer_troops = yes
+		}
+	}
+	if = {
+		limit = { country_exists = GRF }
+		if = {
+			limit = { has_war_with = GRF }
+			white_peace = GRF
+		}
+		annex_country = {
+			target = GRF
+			transfer_troops = yes
+		}
+	}
+	clr_country_flag = AHGSK_debug_silent_focus
+	mark_focus_tree_layout_dirty = yes
+}
+
+AHGSK_naval_decisive_apply_temp = {
+	add_to_variable = { AHGSK_senluo_pol_cap_atk = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_cap_def = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_scr_atk = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_scr_def = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_positioning = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_naval_speed = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_torpedo = 0.05 }
+	AHGSK_recalc_shadow_government = yes
+}
+
+AHGSK_naval_decisive_clear_temp = {
+	add_to_variable = { AHGSK_senluo_pol_cap_atk = -0.05 }
+	add_to_variable = { AHGSK_senluo_pol_cap_def = -0.05 }
+	add_to_variable = { AHGSK_senluo_pol_scr_atk = -0.05 }
+	add_to_variable = { AHGSK_senluo_pol_scr_def = -0.05 }
+	add_to_variable = { AHGSK_senluo_pol_positioning = -0.05 }
+	add_to_variable = { AHGSK_senluo_pol_naval_speed = -0.05 }
+	add_to_variable = { AHGSK_senluo_pol_torpedo = -0.05 }
+	AHGSK_recalc_shadow_government = yes
+}
+
+AHGSK_naval_decisive_success_effect = {
+	clr_country_flag = AHGSK_naval_decisive_active
+	AHGSK_naval_decisive_clear_temp = yes
+	add_to_variable = { AHGSK_senluo_pol_naval_dmg = 0.05 }
+	add_to_variable = { AHGSK_senluo_pol_naval_range = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_invasion_prep = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_invasion_def = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_shore = 0.1 }
+	AHGSK_recalc_shadow_government = yes
+}
+
+AHGSK_naval_decisive_fail_effect = {
+	clr_country_flag = AHGSK_naval_decisive_active
+	AHGSK_naval_decisive_clear_temp = yes
+	set_country_flag = AHGSK_naval_decisive_failed
+	add_to_variable = { AHGSK_senluo_pol_dockyard_speed = -0.25 }
+	add_to_variable = { AHGSK_senluo_pol_dockyard_out = -0.5 }
+	add_to_variable = { AHGSK_senluo_pol_invasion_prep = -0.2 }
+	add_to_variable = { AHGSK_senluo_pol_invasion_def = -0.2 }
+	add_to_variable = { AHGSK_senluo_pol_shore = -0.1 }
+	add_to_variable = { AHGSK_senluo_pol_cap_atk = -0.2 }
+	add_to_variable = { AHGSK_senluo_pol_cap_def = -0.2 }
+	add_to_variable = { AHGSK_senluo_pol_scr_atk = -0.2 }
+	add_to_variable = { AHGSK_senluo_pol_scr_def = -0.2 }
+	AHGSK_recalc_shadow_government = yes
+}
+
+AHGSK_naval_decisive_recover_effect = {
+	clr_country_flag = AHGSK_naval_decisive_failed
+	set_country_flag = AHGSK_naval_decisive_recovered
+	add_to_variable = { AHGSK_senluo_pol_dockyard_speed = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_dockyard_out = 0.25 }
+	add_to_variable = { AHGSK_senluo_pol_invasion_def = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_invasion_prep = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_cap_atk = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_cap_def = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_scr_atk = 0.1 }
+	add_to_variable = { AHGSK_senluo_pol_scr_def = 0.1 }
+	AHGSK_recalc_shadow_government = yes
+}
+
+AHGSK_naval_decisive_abort_effect = {
+	clr_country_flag = AHGSK_naval_decisive_active
+	AHGSK_naval_decisive_clear_temp = yes
+}
+
+# 森罗对外战争部门：非定向加成写入 AHGSK_senluo_spirit；对某国攻防写入森罗对外战争部门精神
+AHGSK_war_dept_try_start_missions = {
+	# 战役任务改由「作战指令」决议启动；此处仅同步已激活任务的 started 旗
+	if = {
+		limit = { has_active_mission = AHGSK_mission_strategic_defense }
+		set_country_flag = AHGSK_wd_started_strat
+	}
+	if = {
+		limit = { has_active_mission = AHGSK_mission_take_sardinia }
+		set_country_flag = AHGSK_wd_started_sardinia
+	}
+	if = {
+		limit = { has_active_mission = AHGSK_mission_youkai_mountain }
+		set_country_flag = AHGSK_wd_started_youkai
+	}
+	if = {
+		limit = { has_active_mission = AHGSK_mission_raid_rome }
+		set_country_flag = AHGSK_wd_started_raid
+	}
+	if = {
+		limit = { has_active_mission = AHGSK_mission_danube_pearl }
+		set_country_flag = AHGSK_wd_started_danube
+	}
+	if = {
+		limit = { has_active_mission = AHGSK_mission_break_slovenia }
+		set_country_flag = AHGSK_wd_started_slovenia
+	}
+}
+
+AHGSK_wd_issue_operation_order = {
+	if = {
+		limit = { FROM = { tag = DVL } }
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_mission_strat_def_done }
+				NOT = { has_active_mission = AHGSK_mission_strategic_defense }
+				NOT = { has_country_flag = AHGSK_wd_started_strat }
+			}
+			set_country_flag = AHGSK_wd_started_strat
+			activate_mission = AHGSK_mission_strategic_defense
+		}
+	}
+	else_if = {
+		limit = { FROM = { OR = { tag = ITA tag = ALS } } }
+		set_country_flag = AHGSK_wd_order_ita
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_ita_sardinia_done }
+				NOT = { has_active_mission = AHGSK_mission_take_sardinia }
+				NOT = { has_country_flag = AHGSK_raid_rome_success }
+				NOT = { has_country_flag = AHGSK_wd_started_sardinia }
+			}
+			set_country_flag = AHGSK_wd_started_sardinia
+			activate_mission = AHGSK_mission_take_sardinia
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_ita_youkai_done }
+				NOT = { has_active_mission = AHGSK_mission_youkai_mountain }
+				NOT = { has_country_flag = AHGSK_raid_rome_success }
+				NOT = { has_country_flag = AHGSK_wd_started_youkai }
+			}
+			set_country_flag = AHGSK_wd_started_youkai
+			activate_mission = AHGSK_mission_youkai_mountain
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_raid_rome_done }
+				NOT = { has_active_mission = AHGSK_mission_raid_rome }
+				NOT = { has_country_flag = AHGSK_ita_sardinia_done }
+				NOT = { has_country_flag = AHGSK_ita_youkai_done }
+				NOT = { has_country_flag = AHGSK_wd_started_raid }
+			}
+			set_country_flag = AHGSK_wd_started_raid
+			activate_mission = AHGSK_mission_raid_rome
+		}
+	}
+	else_if = {
+		limit = { FROM = { tag = GER } }
+		set_country_flag = AHGSK_wd_order_ger
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_ger_danube_done }
+				NOT = { has_active_mission = AHGSK_mission_danube_pearl }
+				NOT = { has_country_flag = AHGSK_wd_started_danube }
+			}
+			set_country_flag = AHGSK_wd_started_danube
+			activate_mission = AHGSK_mission_danube_pearl
+		}
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_ger_slovenia_done }
+				NOT = { has_active_mission = AHGSK_mission_break_slovenia }
+				NOT = { has_country_flag = AHGSK_wd_started_slovenia }
+			}
+			set_country_flag = AHGSK_wd_started_slovenia
+			activate_mission = AHGSK_mission_break_slovenia
+		}
+	}
+	else_if = {
+		limit = { FROM = { tag = ENG } }
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_eng_lotus_started }
+				NOT = { has_active_mission = AHGSK_mission_eng_lotus }
+			}
+			set_country_flag = AHGSK_eng_lotus_started
+			activate_mission = AHGSK_mission_eng_lotus
+			add_ideas = AHGSK_eng_lotus
+		}
+	}
+	else_if = {
+		limit = { FROM = { tag = SOV } }
+		if = {
+			limit = { NOT = { has_country_flag = AHGSK_sov_kiev_started } }
+			set_country_flag = AHGSK_sov_kiev_started
+			activate_mission = AHGSK_mission_sov_kiev
+			activate_mission = AHGSK_mission_sov_minsk
+		}
+	}
+	else_if = {
+		limit = { FROM = { tag = JAP } }
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_jap_kyushu_started }
+				NOT = { has_active_mission = AHGSK_mission_jap_kyushu }
+			}
+			set_country_flag = AHGSK_jap_kyushu_started
+			activate_mission = AHGSK_mission_jap_kyushu
+		}
+	}
+	else_if = {
+		limit = { FROM = { tag = USA } }
+		if = {
+			limit = { NOT = { has_country_flag = AHGSK_usa_landing_started } }
+			set_country_flag = AHGSK_usa_landing_started
+			activate_mission = AHGSK_mission_usa_florida
+			activate_mission = AHGSK_mission_usa_ratatoskr
+		}
+	}
+}
+
+AHGSK_war_dept_sync_temp = {
+	# 清除旧版「另挂一个森罗 idea」残留
+	if = { limit = { has_idea = AHGSK_wd_temp_strat_def } remove_ideas = AHGSK_wd_temp_strat_def }
+	if = { limit = { has_idea = AHGSK_wd_temp_ky } remove_ideas = AHGSK_wd_temp_ky }
+	if = { limit = { has_idea = AHGSK_wd_temp_encircle } remove_ideas = AHGSK_wd_temp_encircle }
+	if = { limit = { has_idea = AHGSK_wd_temp_bohemia } remove_ideas = AHGSK_wd_temp_bohemia }
+	if = { limit = { has_idea = AHGSK_wd_temp_hamburg } remove_ideas = AHGSK_wd_temp_hamburg }
+	if = { limit = { has_idea = AHGSK_wd_temp_berlin } remove_ideas = AHGSK_wd_temp_berlin }
+	if = { limit = { has_idea = AHGSK_wd_temp_sardinia } remove_ideas = AHGSK_wd_temp_sardinia }
+	if = { limit = { has_idea = AHGSK_wd_temp_youkai } remove_ideas = AHGSK_wd_temp_youkai }
+	if = { limit = { has_idea = AHGSK_wd_temp_garibaldi } remove_ideas = AHGSK_wd_temp_garibaldi }
+	if = { limit = { has_idea = AHGSK_wd_temp_po } remove_ideas = AHGSK_wd_temp_po }
+	if = { limit = { has_idea = AHGSK_wd_temp_rome } remove_ideas = AHGSK_wd_temp_rome }
+	if = { limit = { has_idea = AHGSK_wd_temp_danube } remove_ideas = AHGSK_wd_temp_danube }
+	if = { limit = { has_idea = AHGSK_wd_temp_slovenia } remove_ideas = AHGSK_wd_temp_slovenia }
+
+	# 战略防御：核心防+10% 进攻-10%
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_strategic_defense
+			NOT = { has_country_flag = AHGSK_wd_tmp_strat }
+		}
+		set_country_flag = AHGSK_wd_tmp_strat
+		add_to_variable = { AHGSK_senluo_pol_core_def = 0.1 }
+		add_to_variable = { AHGSK_senluo_pol_army_atk = -0.1 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_strat
+			NOT = { has_active_mission = AHGSK_mission_strategic_defense }
+		}
+		clr_country_flag = AHGSK_wd_tmp_strat
+		add_to_variable = { AHGSK_senluo_pol_core_def = -0.1 }
+		add_to_variable = { AHGSK_senluo_pol_army_atk = 0.1 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+
+	# 突破类任务：各 +5% breakthrough（可叠加）
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_ky_rhineland
+			NOT = { has_country_flag = AHGSK_wd_tmp_ky }
+		}
+		set_country_flag = AHGSK_wd_tmp_ky
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_ky
+			NOT = { has_active_mission = AHGSK_mission_ky_rhineland }
+		}
+		clr_country_flag = AHGSK_wd_tmp_ky
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_encircle_rhine
+			NOT = { has_country_flag = AHGSK_wd_tmp_encircle }
+		}
+		set_country_flag = AHGSK_wd_tmp_encircle
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_encircle
+			NOT = { has_active_mission = AHGSK_mission_encircle_rhine }
+		}
+		clr_country_flag = AHGSK_wd_tmp_encircle
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_to_bohemia
+			NOT = { has_country_flag = AHGSK_wd_tmp_bohemia }
+		}
+		set_country_flag = AHGSK_wd_tmp_bohemia
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_bohemia
+			NOT = { has_active_mission = AHGSK_mission_to_bohemia }
+		}
+		clr_country_flag = AHGSK_wd_tmp_bohemia
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_hamburg
+			NOT = { has_country_flag = AHGSK_wd_tmp_hamburg }
+		}
+		set_country_flag = AHGSK_wd_tmp_hamburg
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_hamburg
+			NOT = { has_active_mission = AHGSK_mission_hamburg }
+		}
+		clr_country_flag = AHGSK_wd_tmp_hamburg
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_berlin
+			NOT = { has_country_flag = AHGSK_wd_tmp_berlin }
+		}
+		set_country_flag = AHGSK_wd_tmp_berlin
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_berlin
+			NOT = { has_active_mission = AHGSK_mission_berlin }
+		}
+		clr_country_flag = AHGSK_wd_tmp_berlin
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_take_sardinia
+			NOT = { has_country_flag = AHGSK_wd_tmp_sardinia }
+		}
+		set_country_flag = AHGSK_wd_tmp_sardinia
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_sardinia
+			NOT = { has_active_mission = AHGSK_mission_take_sardinia }
+		}
+		clr_country_flag = AHGSK_wd_tmp_sardinia
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_rome
+			NOT = { has_country_flag = AHGSK_wd_tmp_rome }
+		}
+		set_country_flag = AHGSK_wd_tmp_rome
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_rome
+			NOT = { has_active_mission = AHGSK_mission_rome }
+		}
+		clr_country_flag = AHGSK_wd_tmp_rome
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_danube_pearl
+			NOT = { has_country_flag = AHGSK_wd_tmp_danube }
+		}
+		set_country_flag = AHGSK_wd_tmp_danube
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_danube
+			NOT = { has_active_mission = AHGSK_mission_danube_pearl }
+		}
+		clr_country_flag = AHGSK_wd_tmp_danube
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_break_slovenia
+			NOT = { has_country_flag = AHGSK_wd_tmp_slovenia }
+		}
+		set_country_flag = AHGSK_wd_tmp_slovenia
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_slovenia
+			NOT = { has_active_mission = AHGSK_mission_break_slovenia }
+		}
+		clr_country_flag = AHGSK_wd_tmp_slovenia
+		add_to_variable = { AHGSK_senluo_pol_breakthrough = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+
+	# 加里波第：登陆准备时间-25% → pol_invasion_prep +0.25
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_garibaldi
+			NOT = { has_country_flag = AHGSK_wd_tmp_garibaldi }
+		}
+		set_country_flag = AHGSK_wd_tmp_garibaldi
+		add_to_variable = { AHGSK_senluo_pol_invasion_prep = 0.25 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_garibaldi
+			NOT = { has_active_mission = AHGSK_mission_garibaldi }
+		}
+		clr_country_flag = AHGSK_wd_tmp_garibaldi
+		add_to_variable = { AHGSK_senluo_pol_invasion_prep = -0.25 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_active_mission = AHGSK_mission_usa_rocky
+			NOT = { has_country_flag = AHGSK_wd_tmp_usa_rocky }
+		}
+		set_country_flag = AHGSK_wd_tmp_usa_rocky
+		add_to_variable = { AHGSK_senluo_pol_army_speed = 0.05 }
+		add_to_variable = { AHGSK_senluo_pol_supply = -0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wd_tmp_usa_rocky
+			NOT = { has_active_mission = AHGSK_mission_usa_rocky }
+		}
+		clr_country_flag = AHGSK_wd_tmp_usa_rocky
+		add_to_variable = { AHGSK_senluo_pol_army_speed = -0.05 }
+		add_to_variable = { AHGSK_senluo_pol_supply = 0.05 }
+		AHGSK_recalc_shadow_government = yes
+		set_country_flag = AHGSK_wd_senluo_dirty
+	}
+	if = {
+		limit = { has_country_flag = AHGSK_wd_senluo_dirty }
+		clr_country_flag = AHGSK_wd_senluo_dirty
+		if = {
+			limit = {
+				has_dynamic_modifier = {
+					modifier = AHGSK_senluo_spirit
+				}
+			}
+			remove_dynamic_modifier = { modifier = AHGSK_senluo_spirit }
+			add_dynamic_modifier = { modifier = AHGSK_senluo_spirit }
+		}
+	}
+	AHGSK_refresh_war_dept_spirit = yes
+}
+
+AHGSK_senluo_add_army = {
+	add_to_variable = { AHGSK_senluo_pol_army_atk = AHGSK_senluo_add }
+	add_to_variable = { AHGSK_senluo_pol_army_def = AHGSK_senluo_add }
+	AHGSK_recalc_shadow_government = yes
+}
+
+AHGSK_eng_war_daily = {
+	if = {
+		limit = { has_war_with = ENG }
+		add_to_variable = { AHGSK_eng_war_days = 1 }
+		if = {
+			limit = {
+				NOT = { has_country_flag = AHGSK_shrine_maiden_fired }
+				check_variable = { AHGSK_eng_war_days > 119 }
+				has_country_flag = AHGSK_mima_joined
+				has_character = FRA_Mima
+				NOT = { AHGSK_eng_core_held = yes }
+				# ENG = {
+				#	network_strength = {
+				#		target = ROOT
+				#		value > 40
+				#	}
+				# }
+			}
+			set_country_flag = AHGSK_shrine_maiden_fired
+			country_event = { id = ahgsk.50 }
+		}
+	}
+	else = {
+		set_variable = { AHGSK_eng_war_days = 0 }
+	}
+}
+
+AHGSK_jap_war_daily = {
+}
+
+AHGSK_usa_war_daily = {
+}
+
+AHGSK_roc_annex_wuh = {
+	if = {
+		limit = {
+			country_exists = WUH
+			country_exists = ROC
+			WUH = { is_subject_of = ROC }
+		}
+		every_state = {
+			limit = { is_core_of = WUH }
+			add_core_of = ROC
+		}
+		ROC = {
+			annex_country = {
+				target = WUH
+				transfer_troops = yes
+			}
+		}
+	}
+}
+
+AHGSK_roc_start_civil_war = {
+	if = {
+		limit = {
+			country_exists = PRC
+			NOT = { has_war_with = PRC }
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = PRC
+		}
+	}
+	if = {
+		limit = {
+			country_exists = CHI
+			NOT = { has_war_with = CHI }
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = CHI
+		}
+	}
+	if = {
+		limit = { country_exists = ROC }
+		ROC = { AHGSK_bind_fra_puppet = yes }
+		set_autonomy = {
+			target = ROC
+			autonomous_state = autonomy_AHGSK_economic_contact
+		}
+		ROC = {
+			add_ideas = AHGSK_roc_raid_liberated
+			add_ideas = AHGSK_roc_northern_shame
+		}
+	}
+}
+
+AHGSK_supply_roc = {
+	if = {
+		limit = { country_exists = ROC }
+		send_equipment = {
+			target = ROC
+			type = infantry_equipment
+			amount = 10000
+		}
+		send_equipment = {
+			target = ROC
+			type = support_equipment
+			amount = 500
+		}
+		send_equipment = {
+			target = ROC
+			type = artillery_equipment
+			amount = 100
+		}
+		ROC = {
+			division_template = {
+				name = "幻想乡教导总队"
+				is_locked = yes
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+					infantry = { x = 2 y = 2 }
+					infantry = { x = 2 y = 3 }
+					artillery_brigade = { x = 3 y = 0 }
+					artillery_brigade = { x = 3 y = 1 }
+					artillery_brigade = { x = 3 y = 2 }
+				}
+				support = {
+					engineer = { x = 0 y = 0 }
+				}
+			}
+			division_template = {
+				name = "国民革命军整编师"
+				is_locked = yes
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+					infantry = { x = 2 y = 0 }
+					infantry = { x = 2 y = 1 }
+				}
+				support = {
+					artillery = { x = 0 y = 0 }
+				}
+			}
+			random_owned_controlled_state = {
+				create_unit = { division = "name = \"幻想乡教导总队\" division_template = \"幻想乡教导总队\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"幻想乡教导总队\" division_template = \"幻想乡教导总队\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"幻想乡教导总队\" division_template = \"幻想乡教导总队\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"国民革命军整编师\" division_template = \"国民革命军整编师\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+			}
+		}
+	}
+}
+
+AHGSK_mima_apply_wounded = {
+	if = {
+		limit = { has_character = FRA_Mima }
+		FRA_Mima = {
+			if = {
+				limit = { is_field_marshal = yes }
+				add_unit_leader_trait = AHGSK_mima_wounded
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_country_leader = {
+				character = FRA_Mima
+				ruling_only = yes
+			}
+		}
+		add_country_leader_trait = AHGSK_mima_wounded
+	}
+}
+
+AHGSK_mima_clear_wounded = {
+	if = {
+		limit = { has_character = FRA_Mima }
+		FRA_Mima = {
+			if = {
+				limit = { is_field_marshal = yes }
+				remove_unit_leader_trait = AHGSK_mima_wounded
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_country_leader = {
+				character = FRA_Mima
+				ruling_only = yes
+			}
+		}
+		remove_country_leader_trait = AHGSK_mima_wounded
+	}
+}
+
+AHGSK_raise_ireland = {
+	119 = { remove_core_of = IRE }
+	135 = { add_core_of = IRE }
+	113 = { add_core_of = IRE }
+	134 = { add_core_of = IRE }
+	if = {
+		limit = { NOT = { country_exists = IRE } }
+		random_country = {
+			limit = {
+				OR = {
+					owns_state = 113
+					owns_state = 134
+					owns_state = 135
+				}
+			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 113
+						state = 134
+						state = 135
+					}
+				}
+				remove_core_of = PREV
+			}
+			release = IRE
+		}
+	}
+	if = {
+		limit = { country_exists = IRE }
+		IRE = {
+			transfer_state = 134
+			transfer_state = 113
+			transfer_state = 135
+			AHGSK_bind_fra_puppet = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 7200
+			}
+			division_template = {
+				name = "爱尔兰共和军"
+				is_locked = yes
+				regiments = {
+					infantry = { x = 0 y = 0 }
+					infantry = { x = 0 y = 1 }
+					infantry = { x = 0 y = 2 }
+					infantry = { x = 0 y = 3 }
+					infantry = { x = 1 y = 0 }
+					infantry = { x = 1 y = 1 }
+					infantry = { x = 1 y = 2 }
+					infantry = { x = 1 y = 3 }
+				}
+			}
+			113 = {
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+				create_unit = { division = "name = \"爱尔兰共和军\" division_template = \"爱尔兰共和军\" start_experience_factor = 0.2 start_equipment_factor = 1" owner = PREV }
+			}
+		}
+		119 = { add_core_of = IRE }
+	}
+}
+
+AHGSK_refresh_creation_plan_spirit = {
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = AHGSK_creation_plan_spirit
+			}
+		}
+		remove_dynamic_modifier = { modifier = AHGSK_creation_plan_spirit }
+		add_dynamic_modifier = { modifier = AHGSK_creation_plan_spirit }
+	}
+}
+
+AHGSK_begin_creation_plan_spirit = {
+	set_variable = { AHGSK_cp_research = 0.10 }
+	set_variable = { AHGSK_cp_army_def = 0.10 }
+	set_variable = { AHGSK_cp_army_atk = 0 }
+	set_variable = { AHGSK_cp_trickleback = 0 }
+	set_variable = { AHGSK_cp_supply = 0 }
+	set_variable = { AHGSK_cp_naval_dmg = 0 }
+	if = {
+		limit = {
+			NOT = {
+				has_dynamic_modifier = {
+					modifier = AHGSK_creation_plan_spirit
+				}
+			}
+		}
+		add_dynamic_modifier = { modifier = AHGSK_creation_plan_spirit }
+	}
+	else = {
+		AHGSK_refresh_creation_plan_spirit = yes
+	}
+}
+
+AHGSK_cp_add_sheath = {
+	add_to_variable = { AHGSK_cp_trickleback = 0.10 }
+	AHGSK_refresh_creation_plan_spirit = yes
+	set_country_flag = AHGSK_wedge_sheath_found
+	AHGSK_try_last_wedge_event = yes
+}
+
+AHGSK_cp_add_norilsk = {
+	add_manpower = -1000
+	add_to_variable = { AHGSK_cp_supply = -0.10 }
+	AHGSK_refresh_creation_plan_spirit = yes
+	set_country_flag = AHGSK_wedge_norilsk_found
+	AHGSK_try_last_wedge_event = yes
+}
+
+AHGSK_cp_add_penglai = {
+	add_manpower = -50
+	add_to_variable = { AHGSK_cp_army_atk = 0.10 }
+	AHGSK_refresh_creation_plan_spirit = yes
+	set_country_flag = AHGSK_wedge_penglai_found
+	AHGSK_try_last_wedge_event = yes
+}
+
+AHGSK_cp_add_fontaine = {
+	add_to_variable = { AHGSK_cp_naval_dmg = 0.10 }
+	AHGSK_refresh_creation_plan_spirit = yes
+	set_country_flag = AHGSK_wedge_fontaine_found
+	AHGSK_try_last_wedge_event = yes
+}
+
+AHGSK_cp_gulag_effect = {
+	if = {
+		limit = {
+			country_exists = SIB
+			NOT = { SIB = { is_subject_of = ROOT } }
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = SIB
+		}
+	}
+	add_to_variable = { AHGSK_genesis_pol_supply_node = 0.10 }
+	AHGSK_recalc_shadow_government = yes
+	if = {
+		limit = {
+			has_dynamic_modifier = {
+				modifier = AHGSK_genesis_spirit
+			}
+		}
+		remove_dynamic_modifier = { modifier = AHGSK_genesis_spirit }
+		add_dynamic_modifier = { modifier = AHGSK_genesis_spirit }
+	}
+}
+
+AHGSK_try_last_wedge_event = {
+	if = {
+		limit = {
+			has_country_flag = AHGSK_wedge_sheath_found
+			has_country_flag = AHGSK_wedge_norilsk_found
+			has_country_flag = AHGSK_wedge_penglai_found
+			has_country_flag = AHGSK_wedge_fontaine_found
+			NOT = { has_country_flag = AHGSK_last_wedge_fired }
+		}
+		set_country_flag = AHGSK_last_wedge_fired
+		country_event = { id = ahgsk.67 days = 7 }
+	}
+}
+
+AHGSK_rome_colosseum_daily = {
+	if = {
+		limit = {
+			has_country_flag = AHGSK_tepest_collapsed
+			NOT = { has_country_flag = AHGSK_rome_colosseum_scheduled }
+			2 = { AHGSK_side_holds_state = yes }
+		}
+		set_country_flag = AHGSK_rome_colosseum_scheduled
+		country_event = { id = ahgsk.53 days = 7 }
+	}
+}
+
+AHGSK_sar_spawn_state_16 = {
+	if = {
+		limit = { NOT = { country_exists = SAR } }
+		16 = { add_core_of = SAR }
+		release = SAR
+	}
+	else = {
+		SAR = { transfer_state = 16 }
+	}
+	338 = { add_core_of = SAR }
+	1174 = { add_core_of = SAR }
+	535 = { add_core_of = SAR }
+	304 = { add_core_of = SAR }
+	1020 = { add_core_of = SAR }
+	333 = { add_core_of = SAR }
+	327 = { add_core_of = SAR }
+	523 = { add_core_of = SAR }
+	113 = { add_core_of = SAR }
+	543 = { add_core_of = SAR }
+	1 = { add_core_of = SAR }
+	114 = { add_core_of = SAR }
+	100 = { add_core_of = SAR }
+	720 = { add_core_of = SAR }
+	182 = { add_core_of = SAR }
+	183 = { add_core_of = SAR }
+	177 = { add_core_of = SAR }
+	124 = { add_core_of = SAR }
+	422 = { add_core_of = SAR }
+	723 = { add_core_of = SAR }
+	315 = { add_core_of = SAR }
+	318 = { add_core_of = SAR }
+	SAR = {
+		transfer_state = 338
+		transfer_state = 1174
+		transfer_state = 535
+		transfer_state = 304
+		transfer_state = 1020
+		transfer_state = 333
+		transfer_state = 327
+		transfer_state = 523
+		transfer_state = 113
+		transfer_state = 543
+		transfer_state = 1
+		transfer_state = 114
+		transfer_state = 100
+		transfer_state = 720
+		transfer_state = 182
+		transfer_state = 183
+		transfer_state = 177
+		transfer_state = 124
+		transfer_state = 422
+		transfer_state = 723
+		transfer_state = 315
+		transfer_state = 318
+		set_capital = { state = 16 }
+		set_country_flag = AHGSK_sar_spread_active
+		set_variable = { AHGSK_sar_spread_cd = 0 }
+		clear_array = AHGSK_sar_frontier
+		clear_array = AHGSK_sar_frontier_next
+		add_to_array = { AHGSK_sar_frontier = 16 }
+		add_to_array = { AHGSK_sar_frontier = 338 }
+		add_to_array = { AHGSK_sar_frontier = 1174 }
+		add_to_array = { AHGSK_sar_frontier = 535 }
+		add_to_array = { AHGSK_sar_frontier = 304 }
+		add_to_array = { AHGSK_sar_frontier = 1020 }
+		add_to_array = { AHGSK_sar_frontier = 333 }
+		add_to_array = { AHGSK_sar_frontier = 327 }
+		add_to_array = { AHGSK_sar_frontier = 523 }
+		add_to_array = { AHGSK_sar_frontier = 113 }
+		add_to_array = { AHGSK_sar_frontier = 543 }
+		add_to_array = { AHGSK_sar_frontier = 1 }
+		add_to_array = { AHGSK_sar_frontier = 114 }
+		add_to_array = { AHGSK_sar_frontier = 100 }
+		add_to_array = { AHGSK_sar_frontier = 720 }
+		add_to_array = { AHGSK_sar_frontier = 182 }
+		add_to_array = { AHGSK_sar_frontier = 183 }
+		add_to_array = { AHGSK_sar_frontier = 177 }
+		add_to_array = { AHGSK_sar_frontier = 124 }
+		add_to_array = { AHGSK_sar_frontier = 422 }
+		add_to_array = { AHGSK_sar_frontier = 723 }
+		add_to_array = { AHGSK_sar_frontier = 315 }
+		add_to_array = { AHGSK_sar_frontier = 318 }
+		if = {
+			limit = { NOT = { has_character = SAR_Sariel } }
+			recruit_character = SAR_Sariel
+		}
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		set_popularities = {
+			democratic = 0
+			fascism = 0
+			communism = 0
+			neutrality = 100
+		}
+		promote_character = SAR_Sariel
+	}
+}
+
+AHGSK_sar_spread_once = {
+	clear_array = AHGSK_sar_frontier_next
+	if = {
+		limit = {
+			OR = {
+				NOT = { has_variable = AHGSK_sar_frontier^num }
+				check_variable = { AHGSK_sar_frontier^num < 1 }
+			}
+		}
+		clear_array = AHGSK_sar_frontier
+		every_owned_state = {
+			add_to_array = { ROOT.AHGSK_sar_frontier = THIS }
+		}
+	}
+	for_each_scope_loop = {
+		array = AHGSK_sar_frontier
+		every_neighbor_state = {
+			limit = {
+				NOT = { is_owned_by = ROOT }
+			}
+			transfer_state_to = ROOT
+			add_to_array = { ROOT.AHGSK_sar_frontier_next = THIS }
+		}
+	}
+	clear_array = AHGSK_sar_frontier
+	for_each_loop = {
+		array = AHGSK_sar_frontier_next
+		value = v
+		add_to_array = { AHGSK_sar_frontier = v }
+	}
+	clear_array = AHGSK_sar_frontier_next
+}
+
+AHGSK_sar_spread_daily = {
+	if = {
+		limit = { has_country_flag = AHGSK_sar_spread_active }
+		if = {
+			limit = {
+				OR = {
+					NOT = { has_variable = AHGSK_sar_spread_cd }
+					check_variable = { AHGSK_sar_spread_cd < 1 }
+				}
+			}
+			AHGSK_sar_spread_once = yes
+			set_variable = { AHGSK_sar_spread_cd = 2 }
+		}
+		else = {
+			subtract_from_variable = { AHGSK_sar_spread_cd = 1 }
+		}
+	}
+}
+
+AHGSK_init_human_village_memory = {
+	set_variable = { AHGSK_hvm_ws = -0.2 }
+	set_variable = { AHGSK_hvm_surrender = -0.1 }
+	set_variable = { AHGSK_hvm_conscription = -0.01 }
+	set_variable = { AHGSK_hvm_atk = -0.1 }
+	set_variable = { AHGSK_hvm_def = 0.05 }
+	set_variable = { AHGSK_hvm_org = -0.1 }
+	add_dynamic_modifier = {
+		modifier = AHGSK_human_village_memory
+	}
+	set_country_flag = AHGSK_human_village_memory_unlocked
+}
+

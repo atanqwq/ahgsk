@@ -1,0 +1,60 @@
+#自由佣兵决议组
+
+AHGSK_lib_decisions = {
+	##鼓励森罗军队投诚
+	AHGSK_encourage_senluo_defection = {
+		icon = generic_prepare_civil_war
+		allowed = {
+			tag = LIB
+		}
+		visible = {
+			has_country_flag = AHGSK_fw_merc_minigame_won
+		}
+		available = {
+			has_country_flag = AHGSK_fw_merc_minigame_won
+		}
+		cost = 50
+		days_remove = 30
+		fire_only_once = no
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_encourage_senluo_defection_collapse_tt
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = magic_assault_equipment
+				amount = 500
+				producer = FRA
+			}
+			capital_scope = {
+				create_unit = {
+					division = "name = \"自由佣兵卫队\" division_template = \"自由佣兵卫队\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PREV
+					count = 2
+					allow_spawning_on_enemy_provs = yes
+				}
+				create_unit = {
+					division = "name = \"自由佣兵灵装兵团\" division_template = \"自由佣兵灵装兵团\" start_experience_factor = 0.35 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PREV
+					count = 1
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			FRA = {
+				AHGSK_apply_senluo_collapsed_2 = yes
+				if = {
+					limit = { NOT = { has_variable = AHGSK_senluo_collapse_atk } }
+					set_variable = { AHGSK_senluo_collapse_atk = 0 }
+					set_variable = { AHGSK_senluo_collapse_def = 0 }
+				}
+				add_to_variable = { AHGSK_senluo_collapse_atk = -0.05 }
+				add_to_variable = { AHGSK_senluo_collapse_def = -0.05 }
+			}
+		}
+	}
+}

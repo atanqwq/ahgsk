@@ -1,0 +1,286 @@
+add_namespace = ahgsk
+
+#三头同盟
+
+##神绮退休？
+country_event = {
+	id = ahgsk.1
+	title = ahgsk.1.t
+	desc = ahgsk.1.d
+	picture = GFX_ahgsk_event_shinki
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+	}
+
+	option = {
+		name = ahgsk.1.a
+		retire_character = FRA_Shinki
+		set_country_flag = AHGSK_shinki_retired
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = ahgsk.1.b
+		add_political_power = -100
+		set_country_flag = AHGSK_shinki_stayed
+		ai_chance = {
+			base = 0
+		}
+	}
+}
+
+##玄武泽械斗
+country_event = {
+	id = ahgsk.2
+	title = ahgsk.2.t
+	desc = ahgsk.2.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+	}
+	option = {
+		name = ahgsk.2.a
+		17 = { set_demilitarized_zone = yes }
+		980 = { set_demilitarized_zone = yes }
+		29 = { set_demilitarized_zone = yes }
+		if = {
+			limit = { has_character = FRA_Inubashiri }
+			retire_character = FRA_Inubashiri
+		}
+		if = {
+			limit = { has_character = FRA_Nitori }
+			retire_character = FRA_Nitori
+		}
+		AHGSK_disable_okazaki_yumemi = yes
+		country_event = {
+			id = ahgsk.3
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = ahgsk.2.b
+		17 = { set_demilitarized_zone = yes }
+		980 = { set_demilitarized_zone = yes }
+		29 = { set_demilitarized_zone = yes }
+		if = {
+			limit = { has_character = FRA_Inubashiri }
+			retire_character = FRA_Inubashiri
+		}
+		if = {
+			limit = { has_character = FRA_Nitori }
+			retire_character = FRA_Nitori
+		}
+		AHGSK_disable_okazaki_yumemi = yes
+		country_event = {
+			id = ahgsk.3
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+
+##与蓬莱山辉夜的会面
+country_event = {
+	id = ahgsk.3
+	title = ahgsk.3.t
+	desc = ahgsk.3.d
+	picture = GFX_ahgsk_event_bamboo_tea
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+	}
+	option = {
+		name = ahgsk.3.a
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.05
+		}
+		if = {
+			limit = {
+				has_idea = AHGSK_Political_unrest_2
+			}
+			swap_ideas = {
+				remove_idea = AHGSK_Political_unrest_2
+				add_idea = AHGSK_Political_unrest_2_right
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = AHGSK_Political_unrest_3
+			}
+			swap_ideas = {
+				remove_idea = AHGSK_Political_unrest_3
+				add_idea = AHGSK_Political_unrest_3_right
+			}
+		}
+		AHGSK_add_eientei_unplanned_offensive = yes
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = ahgsk.3.b
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.05
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.05
+		}
+		if = {
+			limit = {
+				has_idea = AHGSK_Political_unrest_2
+			}
+			swap_ideas = {
+				remove_idea = AHGSK_Political_unrest_2
+				add_idea = AHGSK_Political_unrest_2_right
+			}
+		}
+		else_if = {
+			limit = {
+				has_idea = AHGSK_Political_unrest_3
+			}
+			swap_ideas = {
+				remove_idea = AHGSK_Political_unrest_3
+				add_idea = AHGSK_Political_unrest_3_right
+			}
+		}
+		AHGSK_add_eientei_unplanned_offensive = yes
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+
+##幻想乡政府共和派要求解除戒严
+country_event = {
+	id = ahgsk.4
+	title = ahgsk.4.t
+	desc = ahgsk.4.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+	}
+	option = {
+		name = ahgsk.4.a
+		785 = { set_demilitarized_zone = yes }
+		AHGSK_clear_marisa_deputy = yes
+		if = {
+			limit = { has_character = FRA_Marisa }
+			retire_character = FRA_Marisa
+		}
+		if = {
+			limit = { has_character = FRA_Reimu }
+			retire_character = FRA_Reimu
+		}
+		if = {
+			limit = { has_character = FRA_Kasen }
+			retire_character = FRA_Kasen
+		}
+		if = {
+			limit = { has_character = FRA_Kamishirasawa_Keine }
+			retire_character = FRA_Kamishirasawa_Keine
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+	option = {
+		name = ahgsk.4.b
+		785 = { set_demilitarized_zone = yes }
+		AHGSK_clear_marisa_deputy = yes
+		if = {
+			limit = { has_character = FRA_Marisa }
+			retire_character = FRA_Marisa
+		}
+		if = {
+			limit = { has_character = FRA_Reimu }
+			retire_character = FRA_Reimu
+		}
+		if = {
+			limit = { has_character = FRA_Kasen }
+			retire_character = FRA_Kasen
+		}
+		if = {
+			limit = { has_character = FRA_Kamishirasawa_Keine }
+			retire_character = FRA_Kamishirasawa_Keine
+		}
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+
+##全国共和运动的要求
+country_event = {
+	id = ahgsk.5
+	title = ahgsk.5.t
+	desc = ahgsk.5.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+	}
+	option = {
+		name = ahgsk.5.a
+		custom_effect_tooltip = AHGSK_triple_alliance_will_split_tt
+		hidden_effect = {
+			news_event = {
+				id = ahgsk.6
+				days = 7
+			}
+		}
+	}
+}
+
+##三头同盟的破裂
+news_event = {
+	id = ahgsk.6
+	title = ahgsk.6.t
+	desc = ahgsk.6.d
+	picture = GFX_news_event_generic
+	trigger = {
+		wants_world_news = yes
+		NOT = {
+			FRA = { has_country_flag = AHGSK_debug_skip_triple_events }
+		}
+	}
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = ahgsk.6.a
+		if = {
+			limit = {
+				tag = FRA
+			}
+			20 = { set_demilitarized_zone = yes }
+			32 = { set_demilitarized_zone = yes }
+			promote_character = FRA_Alice_Margatroid
+			add_ideas = FRA_Kazami_Yuka_idea
+			set_variable = { deputy_country_leader_var = token:FRA_Kazami_Yuka }
+			if = {
+				limit = { has_character = FRA_Watatsuki_no_Toyohime }
+				retire_character = FRA_Watatsuki_no_Toyohime
+			}
+			if = {
+				limit = { has_character = FRA_Watatsuki_no_Yorihime }
+				retire_character = FRA_Watatsuki_no_Yorihime
+			}
+			AHGSK_drop_mnr_from_politics = yes
+		}
+	}
+}

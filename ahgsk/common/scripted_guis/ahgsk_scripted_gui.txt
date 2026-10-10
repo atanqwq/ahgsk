@@ -1,0 +1,8 @@
+scripted_gui = {
+
+	AHGSK_shadow_government_ui = {
+		context_type = decision_category
+		window_name = "AHGSK_shadow_government_ui_window"
+	}
+
+}

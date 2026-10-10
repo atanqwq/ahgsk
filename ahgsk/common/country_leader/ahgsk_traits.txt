@@ -1,0 +1,75 @@
+leader_traits = {
+	AHGSK_chuangshishen = {
+		random = no
+		political_power_factor = 0.05
+		political_advisor_cost_factor = -0.25
+	}
+	AHGSK_chuangshishen_visited = {
+		random = no
+		political_power_factor = 0.1
+		political_advisor_cost_factor = -0.33
+	}
+	AHGSK_xunzhao_mengxiang_de_kexue = {
+		random = no
+		research_speed_factor = 0.15
+	}
+	AHGSK_meng_xiaoshi = {
+		random = no
+		targeted_modifier = {
+			tag = SOV
+			attack_bonus_against = 0.05
+			defense_bonus_against = 0.05
+		}
+	}
+	AHGSK_kongbai_shaonv_yu_sugeladi = {
+		random = no
+		political_power_factor = 0.05
+		compliance_growth = 0.05
+		opinion_gain_monthly_factor = 0.2
+	}
+	AHGSK_huanxiang_lvren = {
+		random = no
+		political_power_factor = 0.005
+		production_factory_max_efficiency_factor = 0.005
+		research_speed_factor = 0.005
+		consumer_goods_factor = -0.005
+		army_attack_factor = 0.005
+		army_defence_factor = 0.005
+		breakthrough_factor = 0.005
+		navy_screen_attack_factor = 0.005
+		navy_screen_defence_factor = 0.005
+		air_superiority_efficiency = 0.005
+		custom_modifier_tooltip = AHGSK_huanxiang_lvren_tt
+	}
+	AHGSK_shenqi_daren_zui_wanmei_de_zuopin = {
+		random = no
+		political_power_factor = 0.1
+		consumer_goods_factor = -0.1
+	}
+	AHGSK_penglai_ningxing = {
+		random = no
+		army_attack_factor = 0.15
+		experience_loss_factor = 0.15
+		weekly_manpower = -7
+	}
+	AHGSK_qian_zhimindi_zongdu = {
+		random = no
+		non_core_manpower = 0.02
+		resistance_target = -0.3
+		foreign_subversive_activites = -0.3
+		resistance_damage_to_garrison = -0.25
+		resistance_decay = -0.3
+		compliance_growth = -0.5
+	}
+	AHGSK_lujun_jingong = {
+		random = no
+		sprite = 1
+		experience_gain_army = 0.4
+		army_attack_factor = 0.15
+	}
+	AHGSK_mima_wounded = {
+		random = no
+		army_attack_factor = -0.05
+		army_defence_factor = -0.05
+	}
+}

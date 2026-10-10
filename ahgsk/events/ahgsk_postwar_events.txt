@@ -1,0 +1,429 @@
+add_namespace = ahgsk
+add_namespace = ahgsk_news
+
+#幻想乡临时政府内战后
+
+#宪政与影子政府
+
+##旧作派会议
+country_event = {
+	id = ahgsk.22
+	title = ahgsk.22.t
+	desc = ahgsk.22.d
+	picture = GFX_ahgsk_event_oldwork_meeting
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.22.a
+		AHGSK_rename_shadow_institutions = yes
+		AHGSK_init_shadow_government = yes
+		AHGSK_apply_genesis_party_labels = yes
+	}
+}
+
+##宪政压力
+country_event = {
+	id = ahgsk.23
+	title = ahgsk.23.t
+	desc = ahgsk.23.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.23.a
+		activate_mission = AHGSK_constitutional_pressure_mission
+	}
+}
+
+##幻想乡共建协商会议的未来
+country_event = {
+	id = ahgsk.24
+	title = ahgsk.24.t
+	desc = ahgsk.24.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.24.a
+	}
+}
+
+##撕下伪装
+country_event = {
+	id = ahgsk.25
+	title = ahgsk.25.t
+	desc = ahgsk.25.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.25.a
+		activate_mission = AHGSK_genesis_demand_mission
+	}
+}
+
+##军方代表会议
+country_event = {
+	id = ahgsk.26
+	title = ahgsk.26.t
+	desc = ahgsk.26.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.26.a
+		add_to_variable = {
+			var = AHGSK_senluo_conscription
+			value = -0.005
+		}
+	}
+}
+
+##处理大萧条
+country_event = {
+	id = ahgsk.27
+	title = ahgsk.27.t
+	desc = ahgsk.27.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.27.a
+		activate_mission = AHGSK_solve_depression_mission
+	}
+}
+
+##神绮宣布幻想乡重归稳定
+news_event = {
+	id = ahgsk.28
+	title = ahgsk.28.t
+	desc = ahgsk.28.d
+	picture = GFX_news_ahgsk_shinki_stable
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.28.a
+	}
+}
+
+##幻想乡重新选举
+news_event = {
+	id = ahgsk.29
+	title = ahgsk.29.t
+	desc = ahgsk.29.d
+	picture = GFX_news_ahgsk_reelection
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.29.a
+		FRA = {
+			if = {
+				limit = {
+					NOT = { has_character = FRA_Marisa }
+				}
+				recruit_character = FRA_Marisa
+			}
+			if = {
+				limit = { has_idea = FRA_Reimu_idea }
+				remove_ideas = FRA_Reimu_idea
+			}
+			if = {
+				limit = {
+					NOT = { has_idea = FRA_Marisa_idea }
+				}
+				add_ideas = FRA_Marisa_idea
+			}
+			set_variable = { deputy_country_leader_var = token:FRA_Marisa }
+		}
+	}
+}
+
+#emu
+
+##神绮与emu董事的会面
+country_event = {
+	id = ahgsk.31
+	title = ahgsk.31.t
+	desc = ahgsk.31.d
+	picture = GFX_ahgsk_event_shinki_emu
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.31.a
+		custom_effect_tooltip = AHGSK_emu_meeting_tt
+		add_stability = 0.05
+		add_tech_bonus = {
+			name = AHGSK_hospital_bonus
+			bonus = 1
+			uses = 2
+			category = hospital_tech
+		}
+		hidden_effect = {
+			add_to_variable = { AHGSK_senluo_pol_manpower = 200 }
+			add_to_variable = { AHGSK_genesis_cg_policy = 0.05 }
+			add_to_variable = { AHGSK_senluo_pol_exp_loss = -0.1 }
+			AHGSK_recalc_shadow_government = yes
+		}
+	}
+}
+
+##emu的实验
+country_event = {
+	id = ahgsk.32
+	title = ahgsk.32.t
+	desc = ahgsk.32.d
+	picture = GFX_report_event_generic_research
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.32.a
+		custom_effect_tooltip = AHGSK_emu_experiment_tt
+		custom_effect_tooltip = AHGSK_exincome_lose_2_tt
+		hidden_effect = {
+			add_to_variable = { AHGSK_senluo_pol_manpower = -3 }
+			add_to_variable = { AHGSK_genesis_cg_policy = 0.02 }
+			add_to_variable = { exincome_modifier = -0.02 }
+			add_to_variable = { AHGSK_senluo_pol_exp_loss = 0.05 }
+			add_to_variable = { AHGSK_senluo_pol_org = -0.05 }
+			add_to_variable = { AHGSK_senluo_pol_inf_attack = 0.1 }
+			add_to_variable = { AHGSK_senluo_pol_org_regain = -0.05 }
+			AHGSK_recalc_shadow_government = yes
+		}
+	}
+}
+
+#军改
+
+##军改范围的讨论
+country_event = {
+	id = ahgsk.33
+	title = ahgsk.33.t
+	desc = ahgsk.33.d
+	picture = GFX_report_event_military_planning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.33.a
+		country_event = {
+			id = ahgsk.34
+		}
+		ai_chance = {
+			base = 60
+		}
+	}
+	option = {
+		name = ahgsk.33.b
+		set_country_flag = AHGSK_yuuka_full_reform
+		army_experience = -100
+		hidden_effect = {
+			add_to_variable = { AHGSK_senluo_pol_mastery = -0.05 }
+			add_to_variable = { AHGSK_senluo_pol_doctrine_cost = 0.10 }
+			AHGSK_recalc_shadow_government = yes
+		}
+		custom_effect_tooltip = AHGSK_yuuka_full_reform_tt
+		ai_chance = {
+			base = 40
+		}
+	}
+}
+
+##军改方向的讨论
+country_event = {
+	id = ahgsk.34
+	title = ahgsk.34.t
+	desc = ahgsk.34.desc
+	picture = GFX_report_event_military_planning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.34.a
+		set_country_flag = AHGSK_yuuka_path_rika
+		add_doctrine_cost_reduction = {
+			name = ahgsk.34.a
+			cost_reduction = 1
+			uses = 1
+			category = cat_mobile_warfare
+		}
+		custom_effect_tooltip = AHGSK_yuuka_path_lock_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = ahgsk.34.b
+		set_country_flag = AHGSK_yuuka_path_marisa
+		add_doctrine_cost_reduction = {
+			name = ahgsk.34.b
+			cost_reduction = 1
+			uses = 1
+			category = cat_superior_firepower
+		}
+		custom_effect_tooltip = AHGSK_yuuka_path_lock_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = ahgsk.34.c
+		set_country_flag = AHGSK_yuuka_path_meiling
+		add_doctrine_cost_reduction = {
+			name = ahgsk.34.c
+			cost_reduction = 1
+			uses = 1
+			category = cat_grand_battle_plan
+		}
+		custom_effect_tooltip = AHGSK_yuuka_path_lock_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+	option = {
+		name = ahgsk.34.d
+		set_country_flag = AHGSK_yuuka_path_rumia
+		add_doctrine_cost_reduction = {
+			name = ahgsk.34.d
+			cost_reduction = 1
+			uses = 1
+			category = cat_mass_assault
+		}
+		custom_effect_tooltip = AHGSK_yuuka_path_lock_tt
+		ai_chance = {
+			base = 25
+		}
+	}
+}
+
+#森罗
+
+##博丽靈梦的记忆
+country_event = {
+	id = ahgsk.35
+	title = ahgsk.35.t
+	desc = ahgsk.35.d
+	picture = GFX_ahgsk_event_reimu_memory
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.35.a
+	}
+}
+
+##森罗四神将
+country_event = {
+	id = ahgsk.38
+	title = ahgsk.38.t
+	desc = ahgsk.38.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.38.a
+	}
+}
+
+##人间之里的记忆
+country_event = {
+	id = ahgsk.96
+	title = ahgsk.96.t
+	desc = ahgsk.96.d
+	picture = GFX_report_event_soldiers_in_france
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.96.a
+		custom_effect_tooltip = AHGSK_human_village_memory_gain_tt
+		custom_effect_tooltip = AHGSK_new_focus_available_tt
+		hidden_effect = {
+			AHGSK_init_human_village_memory = yes
+		}
+	}
+}
+
+##森罗军队与幻想乡军队
+country_event = {
+	id = ahgsk.97
+	title = ahgsk.97.t
+	desc = ahgsk.97.d
+	picture = GFX_report_event_military_planning
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.97.a
+		custom_effect_tooltip = AHGSK_senluo_army_event_tt
+		hidden_effect = {
+			set_variable = { AHGSK_senluo_pol_army_xp_daily = 0.1 }
+			add_to_variable = { AHGSK_senluo_pol_org = -0.05 }
+			AHGSK_recalc_shadow_government = yes
+		}
+	}
+}
+
+##神社巫女行动
+country_event = {
+	id = ahgsk.50
+	title = ahgsk.50.t
+	desc = ahgsk.50.d
+	picture = GFX_ahgsk_event_shrine_maiden
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			random_list = {
+				50 = { set_country_flag = AHGSK_mima_wounded_roll }
+				50 = { set_country_flag = AHGSK_mima_killed_roll }
+			}
+		}
+	}
+	option = {
+		name = ahgsk.50.a
+		trigger = { has_country_flag = AHGSK_mima_wounded_roll }
+		AHGSK_mima_apply_wounded = yes
+		add_manpower = -500
+		hidden_effect = {
+			news_event = { id = ahgsk_news.4 }
+		}
+		country_event = { id = ahgsk.51 days = 150 }
+	}
+	option = {
+		name = ahgsk.50.b
+		trigger = { has_country_flag = AHGSK_mima_killed_roll }
+		retire_character = FRA_Mima
+		clr_country_flag = AHGSK_mima_joined
+		add_manpower = -1000
+		hidden_effect = {
+			news_event = { id = ahgsk_news.5 }
+		}
+	}
+}
+
+country_event = {
+	id = ahgsk.51
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		AHGSK_mima_clear_wounded = yes
+	}
+}
+
+##魅魔遭遇刺杀
+news_event = {
+	id = ahgsk_news.4
+	title = ahgsk_news.4.t
+	desc = ahgsk_news.4.d
+	picture = GFX_news_event_generic_rally
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = ahgsk_news.4.a
+	}
+}
+
+##魅魔遇刺身亡
+news_event = {
+	id = ahgsk_news.5
+	title = ahgsk_news.5.t
+	desc = ahgsk_news.5.d
+	picture = GFX_news_event_generic_funeral
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = ahgsk_news.5.a
+	}
+}

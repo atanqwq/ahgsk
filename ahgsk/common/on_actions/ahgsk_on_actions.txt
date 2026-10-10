@@ -1,0 +1,326 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			FRA = {
+				set_portraits = {
+					character = FRA_Shinki
+					civilian = {
+						small = "gfx/interface/ideas/FRA/idea_FRA_Shinki.dds"
+					}
+				}
+				add_advisor_role = {
+					character = FRA_Shinki
+					activate = no
+					advisor = {
+						slot = political_advisor
+						idea_token = AHGSK_Shinki
+						allowed = {
+							original_tag = FRA
+						}
+						available = {
+							NOT = {
+								has_country_leader = {
+									ruling_only = yes
+									character = FRA_Shinki
+								}
+							}
+						}
+						traits = {
+							AHGSK_chuangshishen
+						}
+						cost = 150
+						ai_will_do = {
+							factor = 1
+						}
+					}
+				}
+				country_event = {
+					id = ahgsk.1
+					days = 14
+				}
+				if = {
+					limit = { is_ai = no }
+					country_event = { id = ahgsk.69 days = 1 }
+				}
+				AHGSK_init_huanxiang_lvren_states = yes
+			}
+		}
+	}
+	on_government_change = {
+		effect = {
+			if = {
+				limit = {
+					tag = FRA
+					has_country_leader = {
+						character = FRA_Triple_Alliance
+						ruling_only = yes
+					}
+					NOT = {
+						has_country_flag = AHGSK_provisional_government
+					}
+				}
+				set_country_flag = AHGSK_provisional_government
+				drop_cosmetic_tag = yes
+				set_cosmetic_tag = GTP
+			}
+			if = {
+				limit = {
+					tag = FRA
+					has_country_leader = {
+						character = FRA_Triple_Alliance
+						ruling_only = yes
+					}
+					has_country_flag = AHGSK_shinki_stayed
+					NOT = {
+						has_country_flag = AHGSK_triple_alliance_focus_loaded
+					}
+				}
+				set_country_flag = AHGSK_triple_alliance_focus_loaded
+				load_focus_tree = AHGSK_triple_alliance
+			}
+		}
+	}
+	on_daily = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = AHGSK_zun_zaichao_ni_weixiao
+					AHGSK_gensokyo_melee_enemies_gone = yes
+				}
+				remove_ideas = AHGSK_zun_zaichao_ni_weixiao
+			}
+			if = {
+				limit = {
+					has_idea = AHGSK_protect_gensokyo_from_war
+					AHGSK_gensokyo_melee_enemies_gone = yes
+				}
+				remove_ideas = AHGSK_protect_gensokyo_from_war
+			}
+			if = {
+				limit = {
+					has_idea = AHGSK_Ruizu
+				}
+				AHGSK_ensure_huanxiang_lvren = yes
+			}
+			AHGSK_sync_air_cost_idea = yes
+			if = {
+				limit = { tag = FRA has_country_flag = AHGSK_senluo_war_dept_unlocked }
+				AHGSK_war_dept_try_start_missions = yes
+				AHGSK_war_dept_sync_temp = yes
+			}
+			if = {
+				limit = { tag = FRA }
+				AHGSK_eng_war_daily = yes
+				AHGSK_jap_war_daily = yes
+				AHGSK_sov_war_daily = yes
+				AHGSK_usa_war_daily = yes
+				AHGSK_rome_colosseum_daily = yes
+			}
+			if = {
+				limit = {
+					tag = FRA
+					has_idea = AHGSK_they_shall_not_pass
+					OR = {
+						NOT = { country_exists = DVL }
+						AND = {
+							country_exists = DVL
+							DVL = { has_capitulated = yes }
+						}
+					}
+				}
+				remove_ideas = AHGSK_they_shall_not_pass
+			}
+			if = {
+				limit = {
+					tag = ENG
+					has_idea = AHGSK_why_die_for_kmk
+					NOT = { country_exists = DVL }
+				}
+				remove_ideas = AHGSK_why_die_for_kmk
+			}
+			if = {
+				limit = {
+					tag = FRA
+					has_country_flag = AHGSK_creation_plan_branch_unlocked
+					NOT = { has_completed_focus = AHGSK_creation_plan }
+				}
+				mark_focus_tree_layout_dirty = yes
+				complete_national_focus = AHGSK_creation_plan
+			}
+			if = {
+				limit = {
+					tag = FRA
+					has_country_flag = AHGSK_genesis_ending_armed
+					NOT = { country_exists = LIB }
+					NOT = { has_country_flag = AHGSK_genesis_ending_scheduled }
+				}
+				set_country_flag = AHGSK_genesis_ending_scheduled
+				country_event = { id = ahgsk.86 days = 5 }
+				country_event = { id = ahgsk.87 days = 7 }
+			}
+			if = {
+				limit = {
+					tag = LIB
+					has_country_flag = AHGSK_freegsk_ending_armed
+					NOT = { country_exists = FRA }
+					NOT = { has_country_flag = AHGSK_freegsk_ending_scheduled }
+				}
+				set_country_flag = AHGSK_freegsk_ending_scheduled
+				country_event = { id = ahgsk.93 days = 5 }
+				country_event = { id = ahgsk.95 days = 7 }
+			}
+			if = {
+				limit = {
+					tag = LIB
+					has_country_flag = AHGSK_statue_resolve_armed
+					NOT = { has_country_flag = AHGSK_statue_resolve_fired }
+					controls_province = 9523
+				}
+				set_country_flag = AHGSK_statue_resolve_fired
+				country_event = { id = ahgsk.92 }
+			}
+			if = {
+				limit = {
+					tag = FRA
+					NOT = { has_country_flag = AHGSK_last_wedge_true_fired }
+					controls_province = 1145
+				}
+				set_country_flag = AHGSK_last_wedge_true_fired
+				country_event = { id = ahgsk.94 }
+			}
+			if = {
+				limit = {
+					tag = SAR
+					has_country_flag = AHGSK_sar_spread_active
+				}
+				AHGSK_sar_spread_daily = yes
+			}
+			if = {
+				limit = { tag = FRA has_global_flag = AHGSK_tepest_eu_votes }
+				AHGSK_eu_recount_votes = yes
+			}
+			if = {
+				limit = {
+					tag = FRA
+					NOT = { has_country_flag = AHGSK_senluo_war_dept_unlocked }
+				}
+				AHGSK_refresh_war_dept_spirit = yes
+			}
+			if = {
+				limit = {
+					tag = FRA
+					has_country_flag = AHGSK_gensokyo_reunified
+					date > 1939.3.1
+					NOT = { has_country_flag = AHGSK_satori_meeting_fired }
+				}
+				country_event = { id = ahgsk.36 }
+			}
+			if = {
+				limit = {
+					tag = FRA
+					has_active_mission = AHGSK_mission_raid_rome
+					NOT = { has_country_flag = AHGSK_raid_rome_forts_built }
+				}
+				set_country_flag = AHGSK_raid_rome_forts_built
+				2 = {
+					add_building_construction = { type = coastal_bunker level = 3 instant_build = yes province = 11751 }
+					add_building_construction = { type = coastal_bunker level = 3 instant_build = yes province = 9904 }
+					add_building_construction = { type = coastal_bunker level = 3 instant_build = yes province = 11846 }
+				}
+			}
+		}
+	}
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					tag = LIB
+					has_country_flag = AHGSK_statue_resolve_armed
+					NOT = { has_country_flag = AHGSK_statue_resolve_fired }
+					FROM = { state = 16 }
+				}
+				set_country_flag = AHGSK_statue_resolve_fired
+				country_event = { id = ahgsk.92 }
+			}
+			if = {
+				limit = {
+					tag = FRA
+					NOT = { has_country_flag = AHGSK_last_wedge_true_fired }
+					FROM = { state = 459 }
+				}
+				set_country_flag = AHGSK_last_wedge_true_fired
+				country_event = { id = ahgsk.94 }
+			}
+			if = {
+				limit = {
+					has_idea = AHGSK_Ruizu
+				}
+				AHGSK_ensure_huanxiang_lvren = yes
+			}
+			if = {
+				limit = {
+					is_subject = yes
+					overlord = {
+						has_idea = AHGSK_Ruizu
+					}
+				}
+				overlord = {
+					AHGSK_ensure_huanxiang_lvren = yes
+				}
+			}
+		}
+	}
+	on_annex = {
+		effect = {
+			if = {
+				limit = {
+					has_idea = AHGSK_zun_zaichao_ni_weixiao
+					AHGSK_gensokyo_melee_enemies_gone = yes
+				}
+				remove_ideas = AHGSK_zun_zaichao_ni_weixiao
+			}
+			if = {
+				limit = {
+					has_idea = AHGSK_protect_gensokyo_from_war
+					AHGSK_gensokyo_melee_enemies_gone = yes
+				}
+				remove_ideas = AHGSK_protect_gensokyo_from_war
+			}
+		}
+	}
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = {
+					tag = FRA
+					FROM = { tag = SOV }
+					NOT = { has_global_flag = AHGSK_fra_sov_super_event }
+				}
+				set_global_flag = AHGSK_fra_sov_super_event
+				country_event = { id = ahgsk.52 days = 1 }
+			}
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							tag = FRA
+							FROM = { tag = DVL }
+						}
+						AND = {
+							tag = DVL
+							FROM = { tag = FRA }
+						}
+					}
+					NOT = { has_global_flag = AHGSK_grail_support_scheduled }
+				}
+				set_global_flag = AHGSK_grail_support_scheduled
+				FRA = {
+					hidden_effect = {
+						news_event = { id = ahgsk_news.6 days = 5 }
+						country_event = { id = ahgsk.96 days = 7 }
+					}
+				}
+			}
+		}
+	}
+}

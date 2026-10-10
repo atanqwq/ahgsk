@@ -1,0 +1,14 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_AHGSK_shadow_government"
+		texturefile = "gfx/interface/ideas/idea_AHGSK_shadow_government.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_AHGSK_genesis"
+		texturefile = "gfx/interface/ideas/idea_AHGSK_genesis.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_AHGSK_senluo"
+		texturefile = "gfx/interface/ideas/idea_AHGSK_senluo.dds"
+	}
+}

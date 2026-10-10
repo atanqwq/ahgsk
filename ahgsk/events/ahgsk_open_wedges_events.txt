@@ -1,0 +1,608 @@
+add_namespace = ahgsk
+add_namespace = ahgsk_news
+
+#五锲战役
+
+##失忆
+country_event = {
+	id = ahgsk.73
+	title = ahgsk.73.t
+	desc = ahgsk.73.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.73.a
+		add_stability = -0.1
+		hidden_effect = {
+			if = {
+				limit = {
+					has_dynamic_modifier = { modifier = AHGSK_shadow_government_spirit }
+				}
+				remove_dynamic_modifier = { modifier = AHGSK_shadow_government_spirit }
+			}
+			set_variable = { AHGSK_rpa_weekly_st = -0.001 }
+			set_variable = { AHGSK_rpa_weekly_ws = 0 }
+			set_variable = { AHGSK_rpa_dem = 0.01 }
+			set_variable = { AHGSK_rpa_com = 0.01 }
+			set_variable = { AHGSK_rpa_fas = 0 }
+			set_variable = { AHGSK_rpa_pp = 0.05 }
+			AHGSK_refresh_rising_public_awareness = yes
+		}
+		custom_effect_tooltip = AHGSK_rising_public_awareness_begin_tt
+	}
+}
+
+##为了幻想乡？
+country_event = {
+	id = ahgsk.74
+	title = ahgsk.74.t
+	desc = ahgsk.74.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.74.a
+		custom_effect_tooltip = AHGSK_stolen_airships_tt
+		hidden_effect = {
+			add_to_variable = { AHGSK_senluo_pol_air_acc = 0.05 }
+			add_to_variable = { AHGSK_senluo_pol_air_superiority = -0.30 }
+			add_to_variable = { AHGSK_senluo_pol_ground_support = -0.10 }
+			add_to_variable = { AHGSK_senluo_pol_air_weather = -0.10 }
+			add_to_variable = { AHGSK_senluo_pol_reinforce = -0.05 }
+			AHGSK_recalc_shadow_government = yes
+			925 = { set_demilitarized_zone = yes }
+			34 = { set_demilitarized_zone = yes }
+			6 = { set_demilitarized_zone = yes }
+			979 = { set_demilitarized_zone = yes }
+			948 = { set_demilitarized_zone = yes }
+			741 = { set_demilitarized_zone = yes }
+			8 = { set_demilitarized_zone = yes }
+		}
+	}
+}
+
+##不安的军队
+country_event = {
+	id = ahgsk.76
+	title = ahgsk.76.t
+	desc = ahgsk.76.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.76.a
+		custom_effect_tooltip = AHGSK_senluo_collapsed_tt
+		hidden_effect = {
+			add_to_variable = { AHGSK_rpa_weekly_ws = -0.001 }
+			AHGSK_refresh_rising_public_awareness = yes
+			if = {
+				limit = {
+					has_dynamic_modifier = { modifier = AHGSK_senluo_spirit }
+				}
+				remove_dynamic_modifier = { modifier = AHGSK_senluo_spirit }
+			}
+			if = {
+				limit = {
+					NOT = { has_idea = AHGSK_senluo_collapsed }
+					NOT = {
+						has_dynamic_modifier = { modifier = AHGSK_senluo_collapsed_2 }
+					}
+				}
+				add_ideas = AHGSK_senluo_collapsed
+			}
+		}
+	}
+}
+
+##genesis之变
+country_event = {
+	id = ahgsk.77
+	title = ahgsk.77.t
+	desc = ahgsk.77.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.77.a
+		custom_effect_tooltip = AHGSK_genesis_chaos_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					has_dynamic_modifier = { modifier = AHGSK_genesis_spirit }
+				}
+				remove_dynamic_modifier = { modifier = AHGSK_genesis_spirit }
+			}
+			if = {
+				limit = { NOT = { has_idea = AHGSK_genesis_chaos } }
+				add_ideas = AHGSK_genesis_chaos
+			}
+		}
+	}
+}
+
+##为了幻想乡……
+country_event = {
+	id = ahgsk.78
+	title = ahgsk.78.t
+	desc = ahgsk.78.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.78.a
+		custom_effect_tooltip = AHGSK_fw_start_gov_tt
+		add_manpower = -200000
+		hidden_effect = {
+			AHGSK_open_wedges_side_common = yes
+			set_country_flag = AHGSK_fw_side_gov
+			clr_country_flag = AHGSK_fw_side_merc
+			AHGSK_fw_start_campaign = yes
+		}
+		ai_chance = { base = 50 }
+	}
+	option = {
+		name = ahgsk.78.b
+		custom_effect_tooltip = AHGSK_fw_start_merc_tt
+		add_manpower = -200000
+		hidden_effect = {
+			AHGSK_open_wedges_side_common = yes
+			set_country_flag = AHGSK_fw_side_merc
+			clr_country_flag = AHGSK_fw_side_gov
+			AHGSK_fw_start_campaign = yes
+		}
+		ai_chance = { base = 50 }
+	}
+}
+
+##赢得锲的战斗
+country_event = {
+	id = ahgsk.81
+	title = ahgsk.81.t
+	desc = ahgsk.81.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.81.a
+		custom_effect_tooltip = AHGSK_new_focus_available_tt
+		AHGSK_fw_end_campaign = yes
+		set_country_flag = AHGSK_fw_gov_minigame_won
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+##粉碎创世计划
+country_event = {
+	id = ahgsk.89
+	title = ahgsk.89.t
+	desc = ahgsk.89.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.89.a
+		custom_effect_tooltip = AHGSK_new_focus_available_tt
+		AHGSK_fw_end_campaign = yes
+		set_country_flag = AHGSK_fw_merc_minigame_won
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+##输掉锲的战斗
+country_event = {
+	id = ahgsk.82
+	title = ahgsk.82.t
+	desc = ahgsk.82.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = no
+	option = {
+		name = ahgsk.82.a
+		add_political_power = -100
+		AHGSK_fw_start_campaign = yes
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+##最后审判
+country_event = {
+	id = ahgsk.83
+	title = ahgsk.83.t
+	desc = ahgsk.83.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.83.a
+		AHGSK_final_judgment_effects = yes
+	}
+}
+
+##自由幻想乡佣兵集团起义
+news_event = {
+	id = ahgsk.84
+	title = ahgsk.84.t
+	desc = ahgsk.84.d
+	picture = GFX_news_ahgsk_lib_uprising
+	is_triggered_only = yes
+	option = {
+		name = ahgsk.84.a
+		trigger = { tag = FRA }
+		hidden_effect = {
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = AHGSK_lib_uprising_se_fired }
+				}
+				set_global_flag = AHGSK_lib_uprising_se_fired
+				set_variable = { adorable_heart_super_event_music_button_var = 2 }
+				set_variable = { adorable_heart_super_event_var = 9004 }
+				adorable_heart_fire_super_event = yes
+			}
+			country_event = { id = ahgsk.85 days = 7 }
+		}
+	}
+	option = {
+		name = ahgsk.84.a
+		trigger = { tag = LIB }
+		hidden_effect = {
+			if = {
+				limit = {
+					is_ai = no
+					NOT = { has_global_flag = AHGSK_lib_uprising_se_fired }
+				}
+				set_global_flag = AHGSK_lib_uprising_se_fired
+				set_variable = { adorable_heart_super_event_music_button_var = 2 }
+				set_variable = { adorable_heart_super_event_var = 9004 }
+				adorable_heart_fire_super_event = yes
+			}
+			country_event = { id = ahgsk.91 days = 5 }
+		}
+	}
+}
+
+##龙神像前的决斗
+country_event = {
+	id = ahgsk.85
+	title = ahgsk.85.t
+	desc = ahgsk.85.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.85.a
+		if = {
+			limit = { has_character = FRA_Shinki }
+			retire_character = FRA_Shinki
+		}
+		if = {
+			limit = { has_character = FRA_Triple_Alliance }
+			retire_character = FRA_Triple_Alliance
+		}
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.5
+		}
+		if = {
+			limit = { has_character = FRA_Mima }
+			promote_character = FRA_Mima
+		}
+		else_if = {
+			limit = { has_character = FRA_Kazami_Yuka }
+			FRA_Kazami_Yuka = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = autocracy_subideology
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+		}
+	}
+}
+
+##至此，幻想乡的故事落幕了
+country_event = {
+	id = ahgsk.86
+	title = ahgsk.86.t
+	desc = ahgsk.86.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+	immediate = {
+		set_country_flag = AHGSK_genesis_ending_fired
+		set_variable = { end_ui_var = 1 }
+		set_country_flag = Adorable_Heart_End_window_view
+		scoped_play_song = "complete_darkness"
+	}
+	option = {
+		name = ahgsk.86.a
+	}
+}
+
+# 创世计划谢幕（LIB 灭亡后 7 天）：调试登场 SAR（仅 state 16）并切到 SAR
+##遁入幻想
+country_event = {
+	id = ahgsk.87
+	title = ahgsk.87.t
+	desc = ahgsk.87.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.87.a
+		custom_effect_tooltip = AHGSK_genesis_curtain_tt
+		set_country_flag = AHGSK_genesis_curtain_call
+		AHGSK_sar_spawn_state_16 = yes
+		SAR = { change_tag_from_ROOT = yes }
+	}
+}
+
+##红魔舰起义
+country_event = {
+	id = ahgsk.90
+	title = ahgsk.90.t
+	desc = ahgsk.90.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.90.a
+		AHGSK_hongmojian_uprising_effects = yes
+	}
+}
+
+##思兼的决意
+country_event = {
+	id = ahgsk.91
+	title = ahgsk.91.t
+	desc = ahgsk.91.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.91.a
+		FRA = {
+			every_character = {
+				limit = { is_character = FRA_Eirin_Yagokoro }
+				set_nationality = LIB
+			}
+			every_character = {
+				limit = { is_character = FRA_Reisen_Udongein_Inaba }
+				set_nationality = LIB
+			}
+		}
+		LIB = {
+			if = {
+				limit = { NOT = { has_character = FRA_Eirin_Yagokoro } }
+				recruit_character = FRA_Eirin_Yagokoro
+			}
+			if = {
+				limit = { NOT = { has_character = FRA_Reisen_Udongein_Inaba } }
+				recruit_character = FRA_Reisen_Udongein_Inaba
+			}
+			set_country_flag = retire_FRA_Eirin_Yagokoro
+		}
+	}
+}
+
+##龙神像前的决意
+country_event = {
+	id = ahgsk.92
+	title = ahgsk.92.t
+	desc = ahgsk.92.d
+	picture = GFX_ahgsk_event_dragon_statue
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.92.a
+		AHGSK_dragon_statue_resolve_effects = yes
+	}
+}
+
+##至此，幻想乡共和国的故事告一段落
+country_event = {
+	id = ahgsk.93
+	title = ahgsk.93.t
+	desc = ahgsk.93.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = yes
+	immediate = {
+		set_country_flag = AHGSK_freegsk_ending_fired
+		set_variable = { end_ui_var = 1 }
+		set_country_flag = Adorable_Heart_End_window_view
+		scoped_play_song = "freegsk_ending"
+		play_song = "freegsk_ending"
+	}
+	option = {
+		name = ahgsk.93.a
+	}
+}
+
+# 最后一座锲（有别于「最后一座锲？」ahgsk.67）
+##最后一座锲
+country_event = {
+	id = ahgsk.94
+	title = ahgsk.94.t
+	desc = ahgsk.94.d
+	picture = GFX_report_event_generic_military_parade
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.94.a
+		if = {
+			limit = { has_character = FRA_Mima }
+			retire_character = FRA_Mima
+		}
+		if = {
+			limit = { has_character = FRA_Kazami_Yuka }
+			retire_character = FRA_Kazami_Yuka
+		}
+		LIB = {
+			if = {
+				limit = { has_character = FRA_Yukari }
+				retire_character = FRA_Yukari
+			}
+			if = {
+				limit = { has_character = FRA_Ran }
+				retire_character = FRA_Ran
+			}
+			if = {
+				limit = { has_character = FRA_Chen }
+				retire_character = FRA_Chen
+			}
+			if = {
+				limit = { has_character = FRA_Houraisan_Kaguya }
+				retire_character = FRA_Houraisan_Kaguya
+			}
+			if = {
+				limit = { has_character = FRA_Huziwara_no_Mokou }
+				retire_character = FRA_Huziwara_no_Mokou
+			}
+		}
+		if = {
+			limit = { has_character = FRA_Yukari }
+			retire_character = FRA_Yukari
+		}
+		if = {
+			limit = { has_character = FRA_Ran }
+			retire_character = FRA_Ran
+		}
+		if = {
+			limit = { has_character = FRA_Chen }
+			retire_character = FRA_Chen
+		}
+		if = {
+			limit = { has_character = FRA_Houraisan_Kaguya }
+			retire_character = FRA_Houraisan_Kaguya
+		}
+		if = {
+			limit = { has_character = FRA_Huziwara_no_Mokou }
+			retire_character = FRA_Huziwara_no_Mokou
+		}
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.5
+		}
+		if = {
+			limit = { has_character = FRA_Reimu }
+			FRA_Reimu = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = autocracy_subideology
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+		}
+	}
+}
+
+##幻想乡最高法院的一天
+country_event = {
+	id = ahgsk.95
+	title = ahgsk.95.t
+	desc = ahgsk.95.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.95.a
+		add_manpower = 4
+		FRA = {
+			every_character = {
+				limit = {
+					NOT = {
+						OR = {
+							is_character = FRA_Shinki
+							is_character = FRA_Mima
+							is_character = AHGSK_Rika
+							is_character = AHGSK_Ruizu
+							is_character = AHGSK_Yumeko
+							is_character = AHGSK_Rikako
+							is_character = AHGSK_Ellen
+							is_character = AHGSK_Elly
+							is_character = AHGSK_Kana
+						}
+					}
+				}
+				set_nationality = LIB
+			}
+		}
+		LIB = {
+			if = {
+				limit = { NOT = { has_character = FRA_Marisa } }
+				recruit_character = FRA_Marisa
+			}
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.6
+			}
+			if = {
+				limit = { has_character = FRA_Marisa }
+				FRA_Marisa = {
+					add_country_leader_role = {
+						promote_leader = yes
+						country_leader = {
+							ideology = liberalism
+							expire = "1965.1.1.1"
+						}
+					}
+				}
+				promote_character = FRA_Marisa
+			}
+			set_variable = { deputy_country_leader_var = token:FRA_Reimu }
+		}
+	}
+}
+
+##骚乱
+news_event = {
+	id = ahgsk_news.10
+	title = ahgsk_news.10.t
+	desc = ahgsk_news.10.d
+	picture = GFX_news_event_generic_rally
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk_news.10.a
+		trigger = { tag = FRA }
+		custom_effect_tooltip = AHGSK_riot_news_tt
+		hidden_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_intel_unrest_folded } }
+				add_to_variable = { AHGSK_intel_pol_manpower = -30 }
+				set_country_flag = AHGSK_intel_unrest_folded
+			}
+			add_to_variable = { AHGSK_rpa_weekly_st = -0.001 }
+			add_to_variable = { AHGSK_rpa_dem = 0.01 }
+			add_to_variable = { AHGSK_rpa_com = 0.01 }
+			add_to_variable = { AHGSK_rpa_fas = 0.01 }
+			AHGSK_refresh_rising_public_awareness = yes
+			AHGSK_recalc_shadow_government = yes
+		}
+	}
+	option = {
+		name = ahgsk_news.10.a
+		trigger = { NOT = { tag = FRA } }
+	}
+}

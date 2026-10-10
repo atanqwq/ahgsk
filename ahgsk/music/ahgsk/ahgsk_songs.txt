@@ -1,0 +1,518 @@
+music_station = "FRA_sub1"
+
+music = {
+	song = "to_the_limit_c-clays"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+	}
+}
+
+music = {
+	song = "ash_f9_lapix"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+	}
+}
+
+music = {
+	song = "terminal_station_get_in_the_ring"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+	}
+}
+
+music = {
+	song = "thank_you_for_dears_get_in_the_ring"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "hoshi_no_umi_ichigo"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "majotachi_no_butoukai_lily-an_fi-fy_murasaki"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "meramipoppu_yubikiri"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			NOT = { has_government = neutrality }
+		}
+	}
+}
+
+music = {
+	song = "howling_at_the_moon_renna"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "tokeijikake_no_yume_ningyou_ripple_tale"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+	}
+}
+
+music = {
+	song = "kagerou_stack"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			NOT = { has_government = neutrality }
+		}
+	}
+}
+
+music = {
+	song = "taketori_hishou_acoustic_tompi"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "puppet_in_the_dark_vivienne"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "seiya_mangekyou_yonder_voice_yoosanhyakurei"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "hoshizora_no_hanataba_yonder_voice_yoosanhyakurei"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "saikyou_saiaku_no_hanakotoba_chea"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "genmu_mii_yukina"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "touhou_yourendan_bambi_nidankai_usetsu_no_hito"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "cold_sleep_premium_premiya"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = LIB }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "honmono_no_ame_wo_minuke_shanghai_alice_gengakudan"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "mythic_set_rin"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			NOT = { has_government = neutrality }
+		}
+	}
+}
+
+music = {
+	song = "toku_toku_toku_airanyon"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = LIB }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "sakura_horizon_sakagami_nachi"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = {
+				OR = {
+					original_tag = FRA
+					original_tag = LIB
+				}
+			}
+		}
+		modifier = {
+			factor = 0
+			has_government = neutrality
+		}
+	}
+}
+
+music = {
+	song = "you_say_akatsuki_records_stack"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = {
+				OR = {
+					original_tag = FRA
+					original_tag = LIB
+				}
+			}
+		}
+		modifier = {
+			factor = 0
+			has_government = neutrality
+		}
+	}
+}
+
+music = {
+	song = "mottomo_sumiwataru_sora_to_umi_danmaq"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "yume_shoushitsu_shanghai_alice_gengakudan"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "geminus_spira_ryuha_mikaidou"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "koukai_ryuha_mikaidou"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "kizu_no_ringo_yoosanhyakurei_komine_yingying_ei"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = no
+		}
+	}
+}
+
+music = {
+	song = "pages_hatsunetsumikos"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "never_ending_night_dai_zero_koukyou_shidan"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "our_ship_maika"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = {
+				OR = {
+					original_tag = FRA
+					original_tag = LIB
+				}
+			}
+		}
+		modifier = {
+			factor = 0
+			has_government = neutrality
+		}
+	}
+}
+
+music = {
+	song = "sekai_tojiru_basho_yujo"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			NOT = { has_government = neutrality }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "wujian_zhi_zhong_wujin_zhi_ye_fenglin_jinja"
+	chance = {
+		factor = 1
+		modifier = {
+			factor = 0
+			NOT = { original_tag = FRA }
+		}
+		modifier = {
+			factor = 0
+			NOT = { has_government = neutrality }
+		}
+		modifier = {
+			factor = 0
+			has_war = yes
+		}
+	}
+}
+
+music = {
+	song = "complete_darkness"
+	chance = {
+		factor = 0
+	}
+}
+
+
+music = {
+	song = "freegsk_ending"
+	chance = {
+		factor = 0
+	}
+}

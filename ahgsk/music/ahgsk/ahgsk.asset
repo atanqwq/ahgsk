@@ -1,0 +1,209 @@
+music = {
+	name = "to_the_limit_c-clays"
+	file = "to_the_limit_c-clays.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "ash_f9_lapix"
+	file = "ash_f9_lapix.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "terminal_station_get_in_the_ring"
+	file = "terminal_station_get_in_the_ring.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "thank_you_for_dears_get_in_the_ring"
+	file = "thank_you_for_dears_get_in_the_ring.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "hoshi_no_umi_ichigo"
+	file = "hoshi_no_umi_ichigo.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "majotachi_no_butoukai_lily-an_fi-fy_murasaki"
+	file = "majotachi_no_butoukai_lily-an_fi-fy_murasaki.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "meramipoppu_yubikiri"
+	file = "meramipoppu_yubikiri.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "howling_at_the_moon_renna"
+	file = "howling_at_the_moon_renna.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "tokeijikake_no_yume_ningyou_ripple_tale"
+	file = "tokeijikake_no_yume_ningyou_ripple_tale.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "kagerou_stack"
+	file = "kagerou_stack.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "taketori_hishou_acoustic_tompi"
+	file = "taketori_hishou_acoustic_tompi.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "puppet_in_the_dark_vivienne"
+	file = "puppet_in_the_dark_vivienne.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "seiya_mangekyou_yonder_voice_yoosanhyakurei"
+	file = "seiya_mangekyou_yonder_voice_yoosanhyakurei.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "hoshizora_no_hanataba_yonder_voice_yoosanhyakurei"
+	file = "hoshizora_no_hanataba_yonder_voice_yoosanhyakurei.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "saikyou_saiaku_no_hanakotoba_chea"
+	file = "saikyou_saiaku_no_hanakotoba_chea.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "genmu_mii_yukina"
+	file = "genmu_mii_yukina.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "touhou_yourendan_bambi_nidankai_usetsu_no_hito"
+	file = "touhou_yourendan_bambi_nidankai_usetsu_no_hito.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "cold_sleep_premium_premiya"
+	file = "cold_sleep_premium_premiya.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "honmono_no_ame_wo_minuke_shanghai_alice_gengakudan"
+	file = "honmono_no_ame_wo_minuke_shanghai_alice_gengakudan.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "mythic_set_rin"
+	file = "mythic_set_rin.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "toku_toku_toku_airanyon"
+	file = "toku_toku_toku_airanyon.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "sakura_horizon_sakagami_nachi"
+	file = "sakura_horizon_sakagami_nachi.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "you_say_akatsuki_records_stack"
+	file = "you_say_akatsuki_records_stack.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "mottomo_sumiwataru_sora_to_umi_danmaq"
+	file = "mottomo_sumiwataru_sora_to_umi_danmaq.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "yume_shoushitsu_shanghai_alice_gengakudan"
+	file = "yume_shoushitsu_shanghai_alice_gengakudan.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "geminus_spira_ryuha_mikaidou"
+	file = "geminus_spira_ryuha_mikaidou.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "koukai_ryuha_mikaidou"
+	file = "koukai_ryuha_mikaidou.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "kizu_no_ringo_yoosanhyakurei_komine_yingying_ei"
+	file = "kizu_no_ringo_yoosanhyakurei_komine_yingying_ei.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "pages_hatsunetsumikos"
+	file = "pages_hatsunetsumikos.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "never_ending_night_dai_zero_koukyou_shidan"
+	file = "never_ending_night_dai_zero_koukyou_shidan.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "our_ship_maika"
+	file = "our_ship_maika.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "sekai_tojiru_basho_yujo"
+	file = "sekai_tojiru_basho_yujo.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "wujian_zhi_zhong_wujin_zhi_ye_fenglin_jinja"
+	file = "wujian_zhi_zhong_wujin_zhi_ye_fenglin_jinja.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "complete_darkness"
+	file = "complete_darkness.ogg"
+	volume = 0.65
+}
+
+music = {
+	name = "freegsk_ending"
+	file = "freegsk_ending.ogg"
+	volume = 0.65
+}

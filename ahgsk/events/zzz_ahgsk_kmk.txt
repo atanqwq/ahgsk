@@ -1,0 +1,97 @@
+add_namespace = KMK
+
+# 覆盖母模 KMK.0104 的 AI 权重：决议 AHGSK_ensure_remilia_wins_misty_lake_war 会给 KMK 打上 AHGSK_force_remilia_survive，使蕾米必活
+##红魔馆的无妄之灾
+country_event = {
+	id = KMK.0104
+	title = KMK.0104.t
+	desc = KMK.0104.desc
+	fire_only_once = yes
+	is_triggered_only = yes
+	picture = GFX_KMK_kill_Remilia
+	option = {
+		name = KMK.0104.a
+		complete_national_focus = KMK_Remilia_01
+		ai_chance = {
+			base = 70
+			modifier = {
+				has_game_rule = {
+					rule = AH_KMK_ai_behavior_SELECTION
+					option = KMK_GAME_RULE_2
+				}
+				factor = 0
+			}
+			modifier = {
+				has_game_rule = {
+					rule = AH_KMK_ai_behavior_SELECTION
+					option = KMK_GAME_RULE_3
+				}
+				factor = 0
+			}
+			modifier = {
+				has_country_flag = AHGSK_force_remilia_survive
+				add = 10000
+			}
+		}
+	}
+	option = {
+		name = KMK.0104.b
+		retire_character = KMK_Remilia
+		KMK_Sakuya = {
+			add_country_leader_role = {
+				country_leader = {
+					desc = "KMK_Sakuya_desc"
+					ideology = moderatism
+					traits = {
+						perfect_meidou
+						nvpu_xiaoye
+					}
+					expire = "1999.1.1.1"
+					id = -1
+				}
+				promote_leader = yes
+			}
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = KMK_Sakuya_party
+			name = KMK_Sakuya_party
+		}
+		country_event = {
+			id = KMK.0013
+			days = 1
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.1
+		}
+		add_ideas = KMK_left_violence
+		hidden_effect = {
+			remove_ideas = KMK_Sakuya_idea
+		}
+		if = {
+			limit = {
+				KMK_Flandre = {
+					is_corps_commander = yes
+				}
+			}
+			KMK_Flandre = {
+				promote_leader = yes
+			}
+		}
+		ai_chance = {
+			base = 10
+			modifier = {
+				has_game_rule = {
+					rule = AH_KMK_ai_behavior_SELECTION
+					option = KMK_GAME_RULE_1
+				}
+				factor = 0
+			}
+			modifier = {
+				has_country_flag = AHGSK_force_remilia_survive
+				factor = 0
+			}
+		}
+	}
+}

@@ -1,0 +1,190 @@
+#幻想萌心平衡机制
+
+AHGSK_balance_decisions = {
+	##少量增加飞机造价
+	AHGSK_air_cost_light = {
+		icon = generic_air
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_air_cost_set }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_air_cost_set
+			set_global_flag = AHGSK_air_cost_light
+			AHGSK_apply_air_cost_to_all = yes
+		}
+	}
+	##中量增加飞机造价
+	AHGSK_air_cost_medium = {
+		icon = generic_air
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_air_cost_set }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_air_cost_set
+			set_global_flag = AHGSK_air_cost_medium
+			AHGSK_apply_air_cost_to_all = yes
+		}
+	}
+	##大量增加飞机造价
+	AHGSK_air_cost_heavy = {
+		icon = generic_air
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_air_cost_set }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_air_cost_set
+			set_global_flag = AHGSK_air_cost_heavy
+			AHGSK_apply_air_cost_to_all = yes
+		}
+	}
+	##增强圣杯海军
+	AHGSK_enhance_chalice_navy = {
+		icon = generic_naval
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_enhance_chalice_navy }
+			ENG = { has_idea = ENG_idea_hjhj }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_enhance_chalice_navy
+			ENG = {
+				swap_ideas = {
+					remove_idea = ENG_idea_hjhj
+					add_idea = AHGSK_ENG_idea_hjhj_buffed
+				}
+			}
+		}
+	}
+	##增强德国
+	AHGSK_enhance_germany = {
+		icon = generic_nationalism
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_enhance_germany }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_enhance_germany
+			GER = {
+				add_ideas = AHGSK_deutschland_uber_alles
+				every_state = {
+					limit = {
+						OR = {
+							has_state_flag = L_GER
+							is_core_of = CZE
+						}
+						NOT = { is_core_of = GER }
+					}
+					add_core_of = GER
+				}
+			}
+		}
+	}
+	##增强魔导国
+	AHGSK_enhance_dvl = {
+		icon = generic_nationalism
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_enhance_dvl }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_enhance_dvl
+			DVL = {
+				add_ideas = AHGSK_conquer_the_world
+			}
+		}
+	}
+	##增强苏联
+	AHGSK_enhance_soviet = {
+		icon = generic_nationalism
+		allowed = {
+			always = yes
+		}
+		visible = {
+			is_ai = no
+			NOT = { has_global_flag = AHGSK_enhance_soviet }
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_global_flag = AHGSK_enhance_soviet
+			SOV = {
+				add_ideas = AHGSK_salute_anti_capitalist_fighters
+			}
+		}
+	}
+}

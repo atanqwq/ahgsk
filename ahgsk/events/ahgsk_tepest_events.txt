@@ -1,0 +1,191 @@
+add_namespace = ahgsk
+
+#特恩佩斯特会议
+
+##特恩佩斯特会议召开
+country_event = {
+	id = ahgsk.40
+	title = ahgsk.40.t
+	desc = ahgsk.40.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.40.a
+	}
+}
+
+##第一项议程——占领区划分
+country_event = {
+	id = ahgsk.41
+	title = ahgsk.41.t
+	desc = ahgsk.41.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_tepest_collapsed }
+	}
+	option = {
+		name = ahgsk.41.a
+		set_variable = { AHGSK_tepest_a1 = 1 }
+		add_to_variable = { AHGSK_grail_discontent = 3 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_plus_3_tt
+		AHGSK_tepest_try_walkout = yes
+	}
+	option = {
+		name = ahgsk.41.b
+		set_variable = { AHGSK_tepest_a1 = 2 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_zero_tt
+	}
+	option = {
+		name = ahgsk.41.c
+		set_variable = { AHGSK_tepest_a1 = 3 }
+		add_to_variable = { AHGSK_grail_discontent = -1 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_minus_1_tt
+	}
+}
+
+##第二项议程——前战败国成员的领土
+country_event = {
+	id = ahgsk.42
+	title = ahgsk.42.t
+	desc = ahgsk.42.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_tepest_collapsed }
+	}
+	option = {
+		name = ahgsk.42.a
+		set_variable = { AHGSK_tepest_a2 = 1 }
+		add_to_variable = { AHGSK_grail_discontent = 3 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_plus_3_tt
+		AHGSK_tepest_try_walkout = yes
+	}
+	option = {
+		name = ahgsk.42.b
+		set_variable = { AHGSK_tepest_a2 = 2 }
+		add_to_variable = { AHGSK_grail_discontent = 1 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_plus_1_tt
+		AHGSK_tepest_try_walkout = yes
+	}
+	option = {
+		name = ahgsk.42.c
+		set_variable = { AHGSK_tepest_a2 = 3 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_zero_tt
+	}
+	option = {
+		name = ahgsk.42.dd
+		set_variable = { AHGSK_tepest_a2 = 4 }
+		add_to_variable = { AHGSK_grail_discontent = -3 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_minus_3_tt
+	}
+}
+
+##第三项议程——统一欧洲组织的设立？
+country_event = {
+	id = ahgsk.43
+	title = ahgsk.43.t
+	desc = ahgsk.43.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_tepest_collapsed }
+	}
+	option = {
+		name = ahgsk.43.a
+		set_variable = { AHGSK_tepest_a3 = 1 }
+		add_to_variable = { AHGSK_grail_discontent = 5 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_plus_5_tt
+		AHGSK_tepest_try_walkout = yes
+	}
+	option = {
+		name = ahgsk.43.b
+		set_variable = { AHGSK_tepest_a3 = 2 }
+		add_to_variable = { AHGSK_grail_discontent = 1 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_plus_1_tt
+		AHGSK_tepest_try_walkout = yes
+	}
+	option = {
+		name = ahgsk.43.c
+		set_variable = { AHGSK_tepest_a3 = 3 }
+		add_to_variable = { AHGSK_grail_discontent = -3 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_minus_3_tt
+	}
+}
+
+##第四项议程——民主国家联盟的未来
+country_event = {
+	id = ahgsk.44
+	title = ahgsk.44.t
+	desc = ahgsk.44.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_tepest_collapsed }
+	}
+	option = {
+		name = ahgsk.44.a
+		set_variable = { AHGSK_tepest_a4 = 1 }
+		add_to_variable = { AHGSK_grail_discontent = 3 }
+		custom_effect_tooltip = AHGSK_tepest_discontent_plus_3_tt
+	}
+	option = {
+		name = ahgsk.44.b
+		set_variable = { AHGSK_tepest_a4 = 2 }
+		if = {
+			limit = { check_variable = { AHGSK_tepest_a3 = 3 } }
+			add_to_variable = { AHGSK_grail_discontent = -3 }
+			custom_effect_tooltip = AHGSK_tepest_discontent_minus_3_tt
+		}
+		else = {
+			custom_effect_tooltip = AHGSK_tepest_discontent_zero_tt
+		}
+	}
+}
+
+##会议谢幕
+country_event = {
+	id = ahgsk.45
+	title = ahgsk.45.t
+	desc = ahgsk.45.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		NOT = { has_country_flag = AHGSK_tepest_collapsed }
+	}
+	option = {
+		name = ahgsk.45.a
+		trigger = {
+			check_variable = { AHGSK_grail_discontent < 5 }
+		}
+		AHGSK_tepest_smooth = yes
+	}
+	option = {
+		name = ahgsk.45.b
+		trigger = {
+			check_variable = { AHGSK_grail_discontent > 4 }
+			check_variable = { AHGSK_grail_discontent < 8 }
+		}
+		AHGSK_tepest_ordinary = yes
+	}
+	option = {
+		name = ahgsk.45.c
+		trigger = {
+			check_variable = { AHGSK_grail_discontent > 7 }
+		}
+		AHGSK_tepest_rupture = yes
+	}
+}
+
+##圣杯离开谈判桌
+country_event = {
+	id = ahgsk.46
+	title = ahgsk.46.t
+	desc = ahgsk.46.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.46.a
+		AHGSK_tepest_rupture = yes
+	}
+}

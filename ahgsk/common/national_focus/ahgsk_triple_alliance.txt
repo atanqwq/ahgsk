@@ -1,0 +1,188 @@
+#!gfx:interface\generic_goals.gfx
+focus_tree = {
+	id = AHGSK_triple_alliance
+	country = {
+		base = 0
+	}
+	default = no
+	continuous_focus_position = {
+		x = 20
+		y = 200
+	}
+
+	focus = {
+		id = AHGSK_strike_extremists
+		icon = GFX_AHGSK_strike_extremists
+		x = 16
+		y = 2
+		cost = 3
+		ai_will_do = {
+			base = 10
+		}
+		bypass = {
+			has_war_with = KMK
+		}
+		completion_reward = {
+			add_stability = 0.05
+			add_popularity = {
+				ideology = communism
+				popularity = -0.1
+			}
+			add_manpower = -5000
+			if = {
+				limit = {
+					has_idea = FRA_Political_unrest_01
+				}
+				swap_ideas = {
+					remove_idea = FRA_Political_unrest_01
+					add_idea = AHGSK_Political_unrest_2
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = FRA_Political_unrest
+				}
+				swap_ideas = {
+					remove_idea = FRA_Political_unrest
+					add_idea = AHGSK_Political_unrest_2
+				}
+			}
+			else = {
+				add_ideas = AHGSK_Political_unrest_2
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+				}
+				country_event = {
+					id = ahgsk.2
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AHGSK_stabilize_situation
+		icon = GFX_AHGSK_stabilize_situation
+		prerequisite = {
+			focus = AHGSK_strike_extremists
+		}
+		relative_position_id = AHGSK_strike_extremists
+		x = 0
+		y = 1
+		cost = 3
+		ai_will_do = {
+			base = 10
+		}
+		bypass = {
+			has_war_with = KMK
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.05
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.1
+			}
+			if = {
+				limit = {
+					has_idea = AHGSK_Political_unrest_2_right
+				}
+				swap_ideas = {
+					remove_idea = AHGSK_Political_unrest_2_right
+					add_idea = AHGSK_Political_unrest_3_right
+				}
+			}
+			else_if = {
+				limit = {
+					has_idea = AHGSK_Political_unrest_2
+				}
+				swap_ideas = {
+					remove_idea = AHGSK_Political_unrest_2
+					add_idea = AHGSK_Political_unrest_3
+				}
+			}
+			else = {
+				add_ideas = AHGSK_Political_unrest_3
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+				}
+				country_event = {
+					id = ahgsk.4
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AHGSK_internal_compromise
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {
+			focus = AHGSK_stabilize_situation
+		}
+		relative_position_id = AHGSK_stabilize_situation
+		x = 0
+		y = 1
+		cost = 3
+		ai_will_do = {
+			base = 10
+		}
+		bypass = {
+			has_war_with = KMK
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+				}
+				country_event = {
+					id = ahgsk.5
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = AHGSK_triple_alliance_future
+		icon = GFX_goal_generic_alliance
+		prerequisite = {
+			focus = AHGSK_internal_compromise
+		}
+		relative_position_id = AHGSK_internal_compromise
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = {
+			base = 10
+		}
+		cancelable = no
+		available = {
+			NOT = {
+				country_exists = KNM
+			}
+		}
+		bypass = {
+			has_war_with = KMK
+		}
+		select_effect = {
+			hidden_effect = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = AHGSK_debug_skip_triple_events }
+					}
+					news_event = {
+						id = ahgsk.7
+						days = 14
+					}
+				}
+			}
+		}
+		completion_reward = {
+		}
+	}
+}

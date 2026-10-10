@@ -1,0 +1,6523 @@
+ideas = {
+	country = {
+
+		# 森罗对外战争部门：对某国攻防。同一显示名，每个目标国同时只挂当前合计的一条。
+		# 意呆莉与意大利共和国、斯连教国与匈牙利按国家各挂一条，数值共用。
+		AHGSK_wd_slo_hun = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = SLO
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+			targeted_modifier = {
+				tag = HUN
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_slo = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = SLO
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_hun = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = HUN
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+
+		AHGSK_wd_dvl_a0_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_dvl_a10_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a10_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_dvl_a10_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_dvl_a10_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_dvl_a10_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a10_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a10_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a10_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a10_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a10_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a10_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_dvl_a10_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a10_dn10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.10
+			}
+		}
+		AHGSK_wd_dvl_a10_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a10_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a10_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a10_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a11_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_dvl_a11_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a11_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_dvl_a11_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a11_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a11_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a11_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a11_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a11_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a11_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a11_dn11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.11
+			}
+		}
+		AHGSK_wd_dvl_a11_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a11_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a11_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a11_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a11_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a12_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_dvl_a12_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a12_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_dvl_a12_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a12_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a12_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a12_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a12_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a12_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a12_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_dvl_a12_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a12_dn12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.12
+			}
+		}
+		AHGSK_wd_dvl_a12_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a12_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a12_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a12_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a12_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a12_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a13_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_dvl_a13_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a13_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_dvl_a13_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a13_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a13_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a13_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a13_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a13_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a13_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a13_dn13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.13
+			}
+		}
+		AHGSK_wd_dvl_a13_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a13_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a13_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a13_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a13_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a13_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a13_dn9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.09
+			}
+		}
+		AHGSK_wd_dvl_a14_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_dvl_a14_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a14_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_dvl_a14_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a14_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a14_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a14_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a14_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a14_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a14_dn10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.10
+			}
+		}
+		AHGSK_wd_dvl_a14_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a14_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a14_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a14_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a14_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a14_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.14
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a15_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_dvl_a15_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a15_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_dvl_a15_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a15_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a15_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a15_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a15_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a15_dn10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.10
+			}
+		}
+		AHGSK_wd_dvl_a15_dn11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.11
+			}
+		}
+		AHGSK_wd_dvl_a15_dn15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.15
+			}
+		}
+		AHGSK_wd_dvl_a15_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a15_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a15_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a15_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a15_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a15_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a15_dn9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.15
+				defense_bonus_against = -0.09
+			}
+		}
+		AHGSK_wd_dvl_a16_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_dvl_a16_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a16_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a16_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a16_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a16_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_dvl_a16_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a16_dn10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.10
+			}
+		}
+		AHGSK_wd_dvl_a16_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a16_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a16_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a16_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a16_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a16_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.16
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a17_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_dvl_a17_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a17_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a17_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a17_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a17_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a17_dn13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.13
+			}
+		}
+		AHGSK_wd_dvl_a17_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a17_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a17_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a17_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a17_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a17_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a17_dn9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.17
+				defense_bonus_against = -0.09
+			}
+		}
+		AHGSK_wd_dvl_a18_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a18_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a18_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a18_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a18_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a18_dn12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.12
+			}
+		}
+		AHGSK_wd_dvl_a18_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a18_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a18_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a18_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a18_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a18_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.18
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a19_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_dvl_a19_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a19_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a19_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a19_dn11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = -0.11
+			}
+		}
+		AHGSK_wd_dvl_a19_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a19_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a19_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a19_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a19_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.19
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a20_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_dvl_a20_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a20_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a20_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a20_dn10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = -0.10
+			}
+		}
+		AHGSK_wd_dvl_a20_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a20_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a20_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.20
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a21_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_dvl_a21_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a21_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.21
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a21_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.21
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a21_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.21
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a21_dn9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.21
+				defense_bonus_against = -0.09
+			}
+		}
+		AHGSK_wd_dvl_a22_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a22_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.22
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a22_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.22
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a22_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.22
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a23_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a23_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.23
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a23_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.23
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a23_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.23
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a25_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.25
+			}
+		}
+		AHGSK_wd_dvl_a25_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.25
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a2_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a2_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a2_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a2_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.02
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a3_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a3_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a3_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a3_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.03
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a4_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a4_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a4_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a4_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a4_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_dvl_a4_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.04
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a5_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a5_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a5_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_dvl_a5_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a5_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a5_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a5_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a6_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a6_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_dvl_a6_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a6_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a6_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a6_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a6_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a6_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a6_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a6_dn6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.06
+				defense_bonus_against = -0.06
+			}
+		}
+		AHGSK_wd_dvl_a7_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a7_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_dvl_a7_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a7_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a7_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a7_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a7_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a7_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a7_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a7_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a7_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a7_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_dvl_a8_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a8_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a8_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_dvl_a8_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a8_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a8_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a8_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a8_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_dvl_a8_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a8_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_dvl_a8_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_dvl_a8_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a8_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a8_dn8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.08
+			}
+		}
+		AHGSK_wd_dvl_a9_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_dvl_a9_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_dvl_a9_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_dvl_a9_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_dvl_a9_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_dvl_a9_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_dvl_a9_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_dvl_a9_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_dvl_a9_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_dvl_a9_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_dvl_a9_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_dvl_a9_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_dvl_a9_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_dvl_a9_dn9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = DVL
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.09
+			}
+		}
+		AHGSK_wd_ita_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_ita_a10_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_ita_a10_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.06
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_ita_a10_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.04
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_ita_a11_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.01
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_ita_a11_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.11
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_ita_a11_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.07
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_ita_a11_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.03
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_ita_a12_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.12
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_ita_a12_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_ita_a12_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_ita_a12_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_ita_a13_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.13
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_ita_a13_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.03
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_ita_a13_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.09
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_ita_a13_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.01
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_ita_a14_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_ita_a14_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.10
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_ita_a14_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_ita_a14_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.04
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_ita_a15_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.01
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_ita_a15_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.11
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_ita_a15_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_ita_a15_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_ita_a16_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.12
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_ita_a16_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.16
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_ita_a16_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_ita_a16_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.06
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_ita_a17_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.13
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_ita_a17_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.17
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_ita_a17_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.03
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_ita_a17_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.07
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_ita_a18_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_ita_a18_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.18
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_ita_a18_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.04
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_ita_a18_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_ita_a19_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_ita_a19_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.19
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_ita_a19_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_ita_a19_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.09
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_ita_a20_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.10
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_ita_a20_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.16
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_ita_a20_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.20
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_ita_a20_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.06
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_ita_a21_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.11
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_ita_a21_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.17
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_ita_a21_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.21
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_ita_a21_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.07
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_ita_a22_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.12
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_ita_a22_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.18
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_ita_a22_d22 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.22
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.22
+			}
+		}
+		AHGSK_wd_ita_a22_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_ita_a23_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.13
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_ita_a23_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.19
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_ita_a23_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.23
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_ita_a23_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.09
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_ita_a24_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.10
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_ita_a24_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_ita_a24_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.20
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_ita_a24_d24 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.24
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.24
+			}
+		}
+		AHGSK_wd_ita_a25_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.11
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_ita_a25_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_ita_a25_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.21
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_ita_a25_d25 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+			}
+		}
+		AHGSK_wd_ita_a26_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.12
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_ita_a26_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.16
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_ita_a26_d22 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.22
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.22
+			}
+		}
+		AHGSK_wd_ita_a26_d26 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.26
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.26
+			}
+		}
+		AHGSK_wd_ita_a27_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.13
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_ita_a27_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.17
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_ita_a27_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.23
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_ita_a28_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.14
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_ita_a28_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.18
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_ita_a28_d24 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.24
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.24
+			}
+		}
+		AHGSK_wd_ita_a28_d28 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.28
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.28
+			}
+		}
+		AHGSK_wd_ita_a29_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.15
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_ita_a29_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.19
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_ita_a2_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_ita_a2_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.02
+				defense_bonus_against = -0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.02
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_ita_a30_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.16
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_ita_a30_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_ita_a30_d26 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.26
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.26
+			}
+		}
+		AHGSK_wd_ita_a31_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.17
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_ita_a31_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.21
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_ita_a32_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.32
+				defense_bonus_against = 0.18
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.32
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_ita_a33_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.19
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_ita_a33_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.23
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_ita_a35_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.35
+				defense_bonus_against = 0.21
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.35
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_ita_a3_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.03
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_ita_a4_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.04
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_ita_a4_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.04
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_ita_a5_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.01
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_ita_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_ita_a5_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_ita_a6_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_ita_a6_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.06
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_ita_a7_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.03
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_ita_a7_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_ita_a7_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.03
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_ita_a7_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.07
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_ita_a8_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.04
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_ita_a8_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.08
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_ita_a8_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.02
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_ita_a9_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.05
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_ita_a9_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.09
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_ita_a9_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.01
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_ita_a9_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.05
+			}
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_ger_a2_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_ger_a3_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_ger_a3_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.03
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_ger_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_ger_a5_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_ger_a6_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_ger_a8_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_itasolo_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_alssolo_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_itasolo_a10_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_alssolo_a10_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_itasolo_a10_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_alssolo_a10_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_itasolo_a10_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_alssolo_a10_dn4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.10
+				defense_bonus_against = -0.04
+			}
+		}
+		AHGSK_wd_itasolo_a11_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_alssolo_a11_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_itasolo_a11_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_alssolo_a11_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_itasolo_a11_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_alssolo_a11_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_itasolo_a11_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_alssolo_a11_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.11
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_itasolo_a12_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_alssolo_a12_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_itasolo_a12_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_alssolo_a12_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_itasolo_a12_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_alssolo_a12_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_itasolo_a12_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_alssolo_a12_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.12
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_itasolo_a13_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_alssolo_a13_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_itasolo_a13_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_alssolo_a13_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_itasolo_a13_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_alssolo_a13_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_itasolo_a13_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_alssolo_a13_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.13
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_itasolo_a14_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_alssolo_a14_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_itasolo_a14_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_alssolo_a14_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_itasolo_a14_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_alssolo_a14_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_itasolo_a14_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_alssolo_a14_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.14
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_itasolo_a15_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_alssolo_a15_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_itasolo_a15_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_alssolo_a15_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_itasolo_a15_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_alssolo_a15_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_itasolo_a15_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_alssolo_a15_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_itasolo_a16_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_alssolo_a16_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_itasolo_a16_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_alssolo_a16_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_itasolo_a16_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_alssolo_a16_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_itasolo_a16_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_alssolo_a16_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.16
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_itasolo_a17_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_alssolo_a17_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_itasolo_a17_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_alssolo_a17_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_itasolo_a17_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_alssolo_a17_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_itasolo_a17_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_alssolo_a17_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.17
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_itasolo_a18_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_alssolo_a18_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_itasolo_a18_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_alssolo_a18_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_itasolo_a18_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_alssolo_a18_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_itasolo_a18_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_alssolo_a18_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_itasolo_a19_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_alssolo_a19_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_itasolo_a19_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_alssolo_a19_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_itasolo_a19_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_alssolo_a19_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_itasolo_a19_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_alssolo_a19_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.19
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_itasolo_a20_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_alssolo_a20_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_itasolo_a20_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_alssolo_a20_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_itasolo_a20_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_alssolo_a20_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_itasolo_a20_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_alssolo_a20_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_itasolo_a21_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_alssolo_a21_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_itasolo_a21_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_alssolo_a21_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_itasolo_a21_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_alssolo_a21_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_itasolo_a21_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_alssolo_a21_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.21
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_itasolo_a22_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_alssolo_a22_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_itasolo_a22_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_alssolo_a22_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_itasolo_a22_d22 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.22
+			}
+		}
+		AHGSK_wd_alssolo_a22_d22 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.22
+			}
+		}
+		AHGSK_wd_itasolo_a22_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_alssolo_a22_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.22
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_itasolo_a23_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_alssolo_a23_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_itasolo_a23_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_alssolo_a23_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_itasolo_a23_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_alssolo_a23_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_itasolo_a23_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_alssolo_a23_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.23
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_itasolo_a24_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_alssolo_a24_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_itasolo_a24_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_alssolo_a24_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_itasolo_a24_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_alssolo_a24_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_itasolo_a24_d24 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.24
+			}
+		}
+		AHGSK_wd_alssolo_a24_d24 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.24
+				defense_bonus_against = 0.24
+			}
+		}
+		AHGSK_wd_itasolo_a25_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_alssolo_a25_d11 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.11
+			}
+		}
+		AHGSK_wd_itasolo_a25_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_alssolo_a25_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_itasolo_a25_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_alssolo_a25_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_itasolo_a25_d25 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+			}
+		}
+		AHGSK_wd_alssolo_a25_d25 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.25
+				defense_bonus_against = 0.25
+			}
+		}
+		AHGSK_wd_itasolo_a26_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_alssolo_a26_d12 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.12
+			}
+		}
+		AHGSK_wd_itasolo_a26_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_alssolo_a26_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_itasolo_a26_d22 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.22
+			}
+		}
+		AHGSK_wd_alssolo_a26_d22 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.22
+			}
+		}
+		AHGSK_wd_itasolo_a26_d26 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.26
+			}
+		}
+		AHGSK_wd_alssolo_a26_d26 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.26
+				defense_bonus_against = 0.26
+			}
+		}
+		AHGSK_wd_itasolo_a27_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_alssolo_a27_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_itasolo_a27_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_alssolo_a27_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_itasolo_a27_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_alssolo_a27_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.27
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_itasolo_a28_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_alssolo_a28_d14 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.14
+			}
+		}
+		AHGSK_wd_itasolo_a28_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_alssolo_a28_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_itasolo_a28_d24 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.24
+			}
+		}
+		AHGSK_wd_alssolo_a28_d24 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.24
+			}
+		}
+		AHGSK_wd_itasolo_a28_d28 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.28
+			}
+		}
+		AHGSK_wd_alssolo_a28_d28 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.28
+				defense_bonus_against = 0.28
+			}
+		}
+		AHGSK_wd_itasolo_a29_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_alssolo_a29_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_itasolo_a29_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_alssolo_a29_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.29
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_itasolo_a2_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_alssolo_a2_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.02
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_itasolo_a2_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.02
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_alssolo_a2_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.02
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_itasolo_a30_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_alssolo_a30_d16 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.16
+			}
+		}
+		AHGSK_wd_itasolo_a30_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_alssolo_a30_d20 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.20
+			}
+		}
+		AHGSK_wd_itasolo_a30_d26 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.26
+			}
+		}
+		AHGSK_wd_alssolo_a30_d26 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.30
+				defense_bonus_against = 0.26
+			}
+		}
+		AHGSK_wd_itasolo_a31_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_alssolo_a31_d17 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.17
+			}
+		}
+		AHGSK_wd_itasolo_a31_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_alssolo_a31_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.31
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_itasolo_a32_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.32
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_alssolo_a32_d18 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.32
+				defense_bonus_against = 0.18
+			}
+		}
+		AHGSK_wd_itasolo_a33_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_alssolo_a33_d19 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.19
+			}
+		}
+		AHGSK_wd_itasolo_a33_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_alssolo_a33_d23 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.33
+				defense_bonus_against = 0.23
+			}
+		}
+		AHGSK_wd_itasolo_a35_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.35
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_alssolo_a35_d21 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.35
+				defense_bonus_against = 0.21
+			}
+		}
+		AHGSK_wd_itasolo_a3_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_alssolo_a3_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.03
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_itasolo_a4_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_alssolo_a4_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_itasolo_a4_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_alssolo_a4_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.04
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_itasolo_a5_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_alssolo_a5_d1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.01
+			}
+		}
+		AHGSK_wd_itasolo_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_alssolo_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_itasolo_a5_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_alssolo_a5_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.05
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_itasolo_a6_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_alssolo_a6_d2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.02
+			}
+		}
+		AHGSK_wd_itasolo_a6_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_alssolo_a6_d6 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.06
+				defense_bonus_against = 0.06
+			}
+		}
+		AHGSK_wd_itasolo_a7_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_alssolo_a7_d3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.03
+			}
+		}
+		AHGSK_wd_itasolo_a7_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_alssolo_a7_d7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = 0.07
+			}
+		}
+		AHGSK_wd_itasolo_a7_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_alssolo_a7_dn3 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.03
+			}
+		}
+		AHGSK_wd_itasolo_a7_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_alssolo_a7_dn7 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.07
+				defense_bonus_against = -0.07
+			}
+		}
+		AHGSK_wd_itasolo_a8_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_alssolo_a8_d4 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.04
+			}
+		}
+		AHGSK_wd_itasolo_a8_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_alssolo_a8_d8 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.08
+			}
+		}
+		AHGSK_wd_itasolo_a8_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_alssolo_a8_dn2 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.08
+				defense_bonus_against = -0.02
+			}
+		}
+		AHGSK_wd_itasolo_a9_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_alssolo_a9_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_itasolo_a9_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_alssolo_a9_d9 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = 0.09
+			}
+		}
+		AHGSK_wd_itasolo_a9_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_alssolo_a9_dn1 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.01
+			}
+		}
+		AHGSK_wd_itasolo_a9_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_alssolo_a9_dn5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ALS
+				attack_bonus_against = 0.09
+				defense_bonus_against = -0.05
+			}
+		}
+		AHGSK_wd_eng_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ENG
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_eng_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ENG
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_eng_an5_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ENG
+				attack_bonus_against = -0.05
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_eng_a15_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ENG
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_eng_a10_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = ENG
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_jap_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_jap_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_jap_a10_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_jap_a13_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_jap_a18_d13 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = JAP
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.13
+			}
+		}
+		AHGSK_wd_usa_a5_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_usa_a10_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_usa_a15_d0 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_usa_a5_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.05
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_usa_a8_d5 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.08
+				defense_bonus_against = 0.05
+			}
+		}
+		AHGSK_wd_usa_a10_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.10
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_usa_a13_d10 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.13
+				defense_bonus_against = 0.10
+			}
+		}
+		AHGSK_wd_usa_a15_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.15
+				defense_bonus_against = 0.15
+			}
+		}
+		AHGSK_wd_usa_a18_d15 = {
+			name = AHGSK_senluo_war_dept_spirit
+			picture = generic_intel_bonus
+			removal_cost = -1
+			targeted_modifier = {
+				tag = USA
+				attack_bonus_against = 0.18
+				defense_bonus_against = 0.15
+			}
+		}
+
+	}
+}

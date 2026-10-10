@@ -1,0 +1,58 @@
+AHGSK_is_gensokyo_civil_war_faction = {
+	OR = {
+		is_Gensokyo_tag = yes
+		tag = GRF
+		tag = ROG
+	}
+}
+
+AHGSK_gensokyo_melee_enemies_gone = {
+	NOT = { country_exists = KMK }
+	NOT = { country_exists = GRF }
+	NOT = { country_exists = ROG }
+	NOT = { country_exists = GOG }
+}
+
+AHGSK_side_holds_state = {
+	OR = {
+		is_controlled_by = ROOT
+		controller = { is_in_faction_with = ROOT }
+		controller = { is_subject_of = ROOT }
+	}
+}
+
+AHGSK_eng_core_held = {
+	any_state = {
+		is_core_of = ENG
+		AHGSK_side_holds_state = yes
+	}
+}
+
+AHGSK_jap_core_held = {
+	any_state = {
+		is_core_of = JAP
+		AHGSK_side_holds_state = yes
+	}
+}
+
+AHGSK_side_holds_province_10015 = {
+	OR = {
+		controls_province = 10015
+		any_allied_country = { controls_province = 10015 }
+		any_subject_country = { controls_province = 10015 }
+	}
+}
+
+AHGSK_sov_winter_now = {
+	OR = {
+		AND = { date > 1940.9.30 date < 1941.3.1 }
+		AND = { date > 1941.9.30 date < 1942.3.1 }
+		AND = { date > 1942.9.30 date < 1943.3.1 }
+		AND = { date > 1943.9.30 date < 1944.3.1 }
+		AND = { date > 1944.9.30 date < 1945.3.1 }
+		AND = { date > 1945.9.30 date < 1946.3.1 }
+		AND = { date > 1946.9.30 date < 1947.3.1 }
+		AND = { date > 1947.9.30 date < 1948.3.1 }
+		AND = { date > 1948.9.30 date < 1949.3.1 }
+	}
+}

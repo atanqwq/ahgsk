@@ -1,0 +1,37 @@
+music_station = "Adorable_heart_superevents"
+
+music = {
+	song = "super_event_9001"
+	chance = {
+		modifier = {
+			factor = 0
+		}
+	}
+}
+
+music = {
+	song = "super_event_9002"
+	chance = {
+		modifier = {
+			factor = 0
+		}
+	}
+}
+
+music = {
+	song = "super_event_9003"
+	chance = {
+		modifier = {
+			factor = 0
+		}
+	}
+}
+
+music = {
+	song = "super_event_9004"
+	chance = {
+		modifier = {
+			factor = 0
+		}
+	}
+}

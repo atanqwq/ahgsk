@@ -1,0 +1,131 @@
+#自由佣兵决议组
+AHGSK_lib_decisions = {
+	icon = generic_prepare_civil_war
+	priority = 190
+	allowed = {
+		tag = LIB
+	}
+	visible = {
+		always = yes
+	}
+}
+
+#幻想萌心决议组
+AHGSK_decisions = {
+	icon = generic_political_actions
+	priority = 200
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		always = yes
+	}
+}
+
+#幻想萌心平衡机制
+AHGSK_balance_decisions = {
+	icon = generic_industry
+	priority = 50
+	allowed = {
+		always = yes
+	}
+	visible = {
+		is_ai = no
+	}
+}
+
+#建设genesis总部
+AHGSK_genesis_hq_decisions = {
+	icon = generic_construction
+	priority = 120
+	visible_when_empty = yes
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_completed_focus = AHGSK_genesis_and_the_desired_city
+	}
+}
+
+#开采幻想乡矿产
+AHGSK_genesis_mining_decisions = {
+	icon = generic_prospect_for_resources
+	priority = 110
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_completed_focus = AHGSK_expand_gensokyo_mines
+	}
+}
+
+#幻想乡影子政府决议组
+AHGSK_shadow_government = {
+	icon = power_struggle
+	picture = GFX_decision_faction_tur_unaligned
+	priority = 180
+	visible_when_empty = yes
+	scripted_gui = AHGSK_shadow_government_ui
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_country_flag = AHGSK_shadow_government_enabled
+	}
+}
+
+#海军决战
+AHGSK_naval_decisive_battle = {
+	icon = generic_naval
+	picture = GFX_decision_eng_trade_unions_support
+	priority = 150
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_country_flag = AHGSK_naval_decisive_unlocked
+	}
+}
+
+#森罗对外战争部门
+AHGSK_senluo_war_dept = {
+	icon = generic_prepare_civil_war
+	priority = 145
+	visible_when_empty = yes
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		OR = {
+			has_country_flag = AHGSK_senluo_war_dept_unlocked
+			has_country_flag = AHGSK_iberia_decisions_unlocked
+			has_country_flag = AHGSK_east_wall_decisions_unlocked
+		}
+	}
+}
+
+#创世计划
+AHGSK_creation_plan_decisions = {
+	icon = generic_research
+	priority = 150
+	visible_when_empty = yes
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_country_flag = AHGSK_creation_plan_decisions_unlocked
+	}
+}
+
+#五锲战役
+AHGSK_five_wedges_campaign = {
+	icon = generic_prepare_civil_war
+	priority = 160
+	visible_when_empty = yes
+	allowed = {
+		tag = FRA
+	}
+	visible = {
+		has_country_flag = AHGSK_fw_active
+	}
+}

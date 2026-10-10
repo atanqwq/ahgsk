@@ -1,0 +1,123 @@
+#建设genesis总部
+
+AHGSK_genesis_hq_decisions = {
+	##本部
+	AHGSK_hq_headquarters = {
+		icon = generic_construction
+		cost = 100
+		days_remove = 180
+		fire_only_once = yes
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+		}
+		remove_effect = {
+			custom_effect_tooltip = AHGSK_hq_stage_1_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_pp = 0.05 }
+				add_to_variable = { AHGSK_genesis_pol_advisor = -0.33 }
+				add_to_variable = { AHGSK_genesis_pol_chief = -0.33 }
+				add_to_variable = { AHGSK_genesis_pol_theorist = -0.33 }
+				AHGSK_recalc_shadow_government = yes
+				set_country_flag = AHGSK_hq_stage_1_done
+			}
+			16 = {
+				add_extra_state_shared_building_slots = 2
+				add_victory_points = {
+					province = 9523
+					value = 10
+				}
+			}
+		}
+	}
+	##机械工程部与emu驻人里分部
+	AHGSK_hq_engineering_emu = {
+		icon = generic_research
+		cost = 100
+		days_remove = 180
+		fire_only_once = yes
+		available = {
+			has_country_flag = AHGSK_hq_stage_1_done
+		}
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+		}
+		remove_effect = {
+			custom_effect_tooltip = AHGSK_hq_stage_2_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_build = 0.05 }
+				add_to_variable = { AHGSK_genesis_pol_research = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_trickleback = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+				set_country_flag = AHGSK_hq_stage_2_done
+			}
+			16 = {
+				add_extra_state_shared_building_slots = 2
+				add_victory_points = {
+					province = 9523
+					value = 5
+				}
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = land_facility
+					level = 1
+					instant_build = yes
+					province = 9523
+				}
+			}
+		}
+	}
+	##森罗
+	AHGSK_hq_senluo = {
+		icon = generic_prepare_civil_war
+		cost = 100
+		days_remove = 180
+		fire_only_once = yes
+		available = {
+			has_country_flag = AHGSK_hq_stage_2_done
+		}
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+		ai_will_do = { factor = 10 }
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+		}
+		remove_effect = {
+			custom_effect_tooltip = AHGSK_hq_stage_3_tt
+			custom_effect_tooltip = AHGSK_hq_rename_province_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_sf = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+				set_country_flag = AHGSK_hq_stage_3_done
+			}
+			16 = {
+				add_victory_points = {
+					province = 9523
+					value = 15
+				}
+				add_dynamic_modifier = { modifier = AHGSK_defend_gensokyo_state }
+			}
+			set_province_name = {
+				id = 9523
+				name = VICTORY_POINTS_AHGSK_genesis_hq
+			}
+		}
+	}
+}

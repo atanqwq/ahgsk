@@ -1,0 +1,134 @@
+add_namespace = ahgsk
+
+#幻想乡临时政府
+
+##发动"政变"
+country_event = {
+	id = ahgsk.13
+	title = ahgsk.13.t
+	desc = ahgsk.13.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.13.a
+		AHGSK_launch_coup_effect = yes
+	}
+}
+
+##临时政府政变
+news_event = {
+	id = ahgsk.14
+	title = ahgsk.14.t
+	desc = ahgsk.14.d
+	picture = GFX_news_ahgsk_coup
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = ahgsk.14.a
+	}
+}
+
+##竹林与茶
+country_event = {
+	id = ahgsk.15
+	title = ahgsk.15.t
+	desc = ahgsk.15.d
+	picture = GFX_ahgsk_event_bamboo_tea
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.15.a
+	}
+}
+
+##幻想乡共建协商会议的成立
+country_event = {
+	id = ahgsk.16
+	title = ahgsk.16.t
+	desc = ahgsk.16.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.16.a
+		AHGSK_establish_consultative_conference_effect = yes
+	}
+}
+
+##临时政府军事委员会的成立
+country_event = {
+	id = ahgsk.17
+	title = ahgsk.17.t
+	desc = ahgsk.17.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.17.a
+		AHGSK_establish_military_committee_effect = yes
+	}
+}
+
+##今日的朋友-其一
+country_event = {
+	id = ahgsk.18
+	title = ahgsk.18.t
+	desc = ahgsk.18.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.18.a
+		hidden_effect = {
+			country_event = {
+				id = ahgsk.19
+			}
+		}
+	}
+}
+
+##今日的朋友-其二
+country_event = {
+	id = ahgsk.19
+	title = ahgsk.19.t
+	desc = ahgsk.19.d
+	picture = GFX_ahgsk_event_today_friend_2
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.19.a
+		hidden_effect = {
+			country_event = {
+				id = ahgsk.20
+			}
+		}
+	}
+}
+
+##今日的朋友-其三
+country_event = {
+	id = ahgsk.20
+	title = ahgsk.20.t
+	desc = ahgsk.20.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.20.a
+		hidden_effect = {
+			country_event = {
+				id = ahgsk.21
+				days = 7
+			}
+		}
+	}
+}
+
+##机械工程与科研人民委员会的成立
+country_event = {
+	id = ahgsk.21
+	title = ahgsk.21.t
+	desc = ahgsk.21.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.21.a
+		AHGSK_establish_engineering_committee_effect = yes
+	}
+}

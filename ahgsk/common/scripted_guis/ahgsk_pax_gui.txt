@@ -1,0 +1,33 @@
+scripted_gui = {
+	AHGSK_Pax_Worldmap_Window = {
+		window_name = "AHGSK_Pax_Worldmap_Window"
+		visible = {
+			tag = FRA
+		}
+		context_type = decision_category
+		triggers = {
+			AHGSK_Pax_Worldmap_DVN_visible = { has_subject = DVN }
+			AHGSK_Pax_Worldmap_DOM_visible = { has_subject = DOM }
+			AHGSK_Pax_Worldmap_DVR_visible = { has_subject = DVR }
+			AHGSK_Pax_Worldmap_DVE_visible = { has_subject = DVE }
+			AHGSK_Pax_Worldmap_DVD_visible = { has_subject = DVD }
+			AHGSK_Pax_Worldmap_DVG_visible = { has_subject = DVG }
+			AHGSK_Pax_Worldmap_DVM_visible = { has_subject = DVM }
+			AHGSK_Pax_Worldmap_DMF_visible = { has_subject = DMF }
+			AHGSK_Pax_Worldmap_DIN_visible = { has_subject = DIN }
+			AHGSK_Pax_Worldmap_DEA_visible = { has_subject = DEA }
+			AHGSK_Pax_Worldmap_DSE_visible = { has_subject = DSE }
+			AHGSK_Pax_Worldmap_DBM_visible = { has_subject = DBM }
+			AHGSK_Pax_Worldmap_DNM_visible = { has_subject = DNM }
+			AHGSK_Pax_Worldmap_DVI_visible = { has_subject = DVI }
+			AHGSK_Pax_Worldmap_DVC_visible = { has_subject = DVC }
+			AHGSK_Pax_Worldmap_DSH_visible = { has_subject = DSH }
+			AHGSK_Pax_Worldmap_DMA_visible = { has_subject = DMA }
+			AHGSK_Pax_Worldmap_DVB_visible = { has_subject = DVB }
+		}
+		properties = {
+		}
+		effects = {
+		}
+	}
+}

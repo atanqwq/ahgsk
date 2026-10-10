@@ -1,0 +1,16 @@
+#FRA_Debug
+
+FRA_Debug = {
+	##跳到幻想乡再统一之后
+	AHGSK_debug_after_reunify = {
+		icon = generic_political_actions
+		fire_only_once = no
+		cost = 0
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			AHGSK_debug_jump_after_reunify = yes
+		}
+	}
+}

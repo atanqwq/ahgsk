@@ -1,0 +1,472 @@
+#海军决战
+
+AHGSK_naval_decisive_battle = {
+	##对圣杯王国发起海军决战
+	AHGSK_naval_decisive_ENG = {
+		icon = generic_naval
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			has_country_flag = AHGSK_naval_decisive_unlocked
+		}
+		available = {
+			has_war_with = ENG
+			NOT = {
+				has_country_flag = AHGSK_naval_decisive_active
+			}
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_naval_decisive_active
+			custom_effect_tooltip = AHGSK_naval_decisive_temp_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_apply_temp = yes
+				activate_mission = AHGSK_naval_decisive_ENG_mission
+			}
+		}
+	}
+
+	##对圣杯王国的海军决战
+	AHGSK_naval_decisive_ENG_mission = {
+		icon = generic_naval
+		allowed = {
+			always = no
+		}
+		available = {
+			naval_strength_comparison = {
+				other = ENG
+				ratio > 1.5
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+			}
+		}
+		activation = {
+			always = no
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_war_with = ENG }
+				naval_strength_comparison = {
+					other = ENG
+					ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+				}
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 730
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_success_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_success_effect = yes
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_abort_effect = yes
+			}
+		}
+		cancel_effect = {
+			if = {
+				limit = {
+					naval_strength_comparison = {
+						other = ENG
+						ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+					}
+				}
+				custom_effect_tooltip = AHGSK_naval_decisive_fail_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_fail_effect = yes
+				}
+			}
+			else = {
+				custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_abort_effect = yes
+				}
+			}
+		}
+	}
+
+	##对精灵联邦发起海军决战
+	AHGSK_naval_decisive_ELF = {
+		icon = generic_naval
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			has_country_flag = AHGSK_naval_decisive_unlocked
+		}
+		available = {
+			has_war_with = ELF
+			NOT = {
+				has_country_flag = AHGSK_naval_decisive_active
+			}
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_naval_decisive_active
+			custom_effect_tooltip = AHGSK_naval_decisive_temp_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_apply_temp = yes
+				activate_mission = AHGSK_naval_decisive_ELF_mission
+			}
+		}
+	}
+
+	##对精灵联邦的海军决战
+	AHGSK_naval_decisive_ELF_mission = {
+		icon = generic_naval
+		allowed = {
+			always = no
+		}
+		available = {
+			naval_strength_comparison = {
+				other = ELF
+				ratio > 1.5
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+			}
+		}
+		activation = {
+			always = no
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_war_with = ELF }
+				naval_strength_comparison = {
+					other = ELF
+					ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+				}
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 730
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_success_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_success_effect = yes
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_abort_effect = yes
+			}
+		}
+		cancel_effect = {
+			if = {
+				limit = {
+					naval_strength_comparison = {
+						other = ELF
+						ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+					}
+				}
+				custom_effect_tooltip = AHGSK_naval_decisive_fail_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_fail_effect = yes
+				}
+			}
+			else = {
+				custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_abort_effect = yes
+				}
+			}
+		}
+	}
+
+	##对意大利共和国发起海军决战
+	AHGSK_naval_decisive_ITA = {
+		icon = generic_naval
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			has_country_flag = AHGSK_naval_decisive_unlocked
+		}
+		available = {
+			has_war_with = ITA
+			NOT = {
+				has_country_flag = AHGSK_naval_decisive_active
+			}
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_naval_decisive_active
+			custom_effect_tooltip = AHGSK_naval_decisive_temp_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_apply_temp = yes
+				activate_mission = AHGSK_naval_decisive_ITA_mission
+			}
+		}
+	}
+
+	##对意大利共和国的海军决战
+	AHGSK_naval_decisive_ITA_mission = {
+		icon = generic_naval
+		allowed = {
+			always = no
+		}
+		available = {
+			naval_strength_comparison = {
+				other = ITA
+				ratio > 1.5
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+			}
+		}
+		activation = {
+			always = no
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_war_with = ITA }
+				naval_strength_comparison = {
+					other = ITA
+					ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+				}
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 730
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_success_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_success_effect = yes
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_abort_effect = yes
+			}
+		}
+		cancel_effect = {
+			if = {
+				limit = {
+					naval_strength_comparison = {
+						other = ITA
+						ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+					}
+				}
+				custom_effect_tooltip = AHGSK_naval_decisive_fail_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_fail_effect = yes
+				}
+			}
+			else = {
+				custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_abort_effect = yes
+				}
+			}
+		}
+	}
+
+	##对樱花帝国发起海军决战
+	AHGSK_naval_decisive_JAP = {
+		icon = generic_naval
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			has_country_flag = AHGSK_naval_decisive_unlocked
+		}
+		available = {
+			has_war_with = JAP
+			NOT = {
+				has_country_flag = AHGSK_naval_decisive_active
+			}
+		}
+		fire_only_once = no
+		cost = 0
+		days_remove = 0
+		ai_will_do = {
+			base = 10
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_naval_decisive_active
+			custom_effect_tooltip = AHGSK_naval_decisive_temp_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_apply_temp = yes
+				activate_mission = AHGSK_naval_decisive_JAP_mission
+			}
+		}
+	}
+
+	##对樱花帝国的海军决战
+	AHGSK_naval_decisive_JAP_mission = {
+		icon = generic_naval
+		allowed = {
+			always = no
+		}
+		available = {
+			naval_strength_comparison = {
+				other = JAP
+				ratio > 1.5
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+			}
+		}
+		activation = {
+			always = no
+		}
+		cancel_trigger = {
+			OR = {
+				NOT = { has_war_with = JAP }
+				naval_strength_comparison = {
+					other = JAP
+					ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+				}
+			}
+		}
+		is_good = yes
+		days_mission_timeout = 730
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_success_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_success_effect = yes
+			}
+		}
+		timeout_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_abort_effect = yes
+			}
+		}
+		cancel_effect = {
+			if = {
+				limit = {
+					naval_strength_comparison = {
+						other = JAP
+						ratio < 0.1
+					sub_unit_def_weights = {
+						carrier = 0.25
+						battleship = 1
+						battle_cruiser = 0.8
+						heavy_cruiser = 0.5
+					}
+					}
+				}
+				custom_effect_tooltip = AHGSK_naval_decisive_fail_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_fail_effect = yes
+				}
+			}
+			else = {
+				custom_effect_tooltip = AHGSK_naval_decisive_timeout_tt
+				hidden_effect = {
+					AHGSK_naval_decisive_abort_effect = yes
+				}
+			}
+		}
+	}
+
+	##从失败的海军决战中恢复
+	AHGSK_naval_decisive_recover = {
+		icon = generic_naval
+		allowed = {
+			original_tag = FRA
+		}
+		visible = {
+			has_country_flag = AHGSK_naval_decisive_unlocked
+			has_country_flag = AHGSK_naval_decisive_failed
+			NOT = { has_country_flag = AHGSK_naval_decisive_recovered }
+		}
+		available = {
+			has_country_flag = AHGSK_naval_decisive_failed
+			NOT = { has_country_flag = AHGSK_naval_decisive_recovered }
+			has_navy_experience > 49.9
+		}
+		cost = 100
+		days_remove = 150
+		fire_only_once = yes
+		complete_effect = {
+			navy_experience = -50
+		}
+		remove_effect = {
+			custom_effect_tooltip = AHGSK_naval_decisive_recover_tt
+			hidden_effect = {
+				AHGSK_naval_decisive_recover_effect = yes
+			}
+		}
+		ai_will_do = {
+			base = 50
+		}
+	}
+}

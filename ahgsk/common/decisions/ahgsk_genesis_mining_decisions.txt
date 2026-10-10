@@ -1,0 +1,94 @@
+#开采幻想乡矿产
+
+AHGSK_genesis_mining_decisions = {
+	##开采伊奘诺物质
+	AHGSK_mine_originium = {
+		icon = generic_prospect_for_resources
+		fire_only_once = yes
+		days_remove = 100
+		available = {
+			has_tech = excavation2
+			controls_state = 763
+		}
+		modifier = { civilian_factory_use = 6 }
+		ai_will_do = { factor = 5 }
+		remove_effect = {
+			add_manpower = -100
+			763 = { add_resource = { type = originium amount = 64 } }
+		}
+	}
+	##开采地狱煤矿
+	AHGSK_mine_hell_coal = {
+		icon = generic_prospect_for_resources
+		fire_only_once = yes
+		days_remove = 70
+		available = {
+			has_tech = excavation2
+			controls_state = 30
+		}
+		modifier = { civilian_factory_use = 4 }
+		ai_will_do = { factor = 5 }
+		remove_effect = {
+			add_manpower = -150
+			30 = { add_resource = { type = coal amount = 24 } }
+		}
+	}
+	##玄武之泽炼钢厂
+	AHGSK_steel_west_xuanwu = {
+		icon = generic_industry
+		fire_only_once = yes
+		days_remove = 70
+		available = { controls_state = 17 }
+		modifier = { civilian_factory_use = 6 }
+		ai_will_do = { factor = 5 }
+		remove_effect = {
+			17 = { add_resource = { type = steel amount = 20 } }
+		}
+	}
+	##开采魔法森林特异金属
+	AHGSK_mine_magic_forest_metal = {
+		icon = generic_prospect_for_resources
+		fire_only_once = yes
+		days_remove = 120
+		available = {
+			has_tech = excavation3
+			controls_state = 33
+		}
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = { factor = 5 }
+		remove_effect = {
+			33 = { add_resource = { type = tungsten amount = 10 } }
+		}
+	}
+	##开采旧地狱石油
+	AHGSK_mine_hell_oil = {
+		icon = generic_prospect_for_resources
+		fire_only_once = yes
+		days_remove = 120
+		available = {
+			has_tech = excavation3
+			controls_state = 30
+		}
+		modifier = { civilian_factory_use = 8 }
+		ai_will_do = { factor = 5 }
+		remove_effect = {
+			add_manpower = -200
+			30 = { add_resource = { type = oil amount = 10 } }
+		}
+	}
+	##收集流入幻想乡的外界废弃金属器件
+	AHGSK_collect_scrap_metal = {
+		icon = generic_construction
+		fire_only_once = yes
+		days_remove = 240
+		available = { controls_state = 33 }
+		ai_will_do = { factor = 5 }
+		remove_effect = {
+			AHGSK_pay_hcp_50 = yes
+			33 = {
+				add_resource = { type = chromium amount = 8 }
+				add_resource = { type = steel amount = 10 }
+			}
+		}
+	}
+}

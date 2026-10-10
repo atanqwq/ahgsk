@@ -1,0 +1,83 @@
+add_namespace = ahgsk
+
+#幻想乡内战
+
+##红魔馆的行动
+news_event = {
+	id = ahgsk.7
+	title = ahgsk.7.t
+	desc = ahgsk.7.d
+	picture = GFX_news_ahgsk_scm_action
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = ahgsk.7.a
+		if = {
+			limit = {
+				tag = FRA
+			}
+			AHGSK_scarlet_mansion_confirmed = yes
+		}
+	}
+}
+
+##幻想乡陷入混战
+news_event = {
+	id = ahgsk.8
+	title = ahgsk.8.t
+	desc = ahgsk.8.d
+	picture = GFX_news_event_generic
+	is_triggered_only = yes
+	major = yes
+	option = {
+		name = ahgsk.8.a
+	}
+}
+
+##创世神的来访
+country_event = {
+	id = ahgsk.10
+	title = ahgsk.10.t
+	desc = ahgsk.10.d
+	picture = GFX_ahgsk_event_shinki
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.10.a
+		AHGSK_shinki_visit = yes
+	}
+}
+
+##贤者宣布与幻想乡临时政府对立
+country_event = {
+	id = ahgsk.11
+	title = ahgsk.11.t
+	desc = ahgsk.11.d
+	picture = GFX_ahgsk_event_sages_oppose
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.11.a
+		AHGSK_sage_declare_opposition = yes
+		hidden_effect = {
+			country_event = {
+				id = ahgsk.12
+				days = 2
+			}
+		}
+	}
+}
+
+##魅魔的回归
+country_event = {
+	id = ahgsk.12
+	title = ahgsk.12.t
+	desc = ahgsk.12.d
+	picture = GFX_ahgsk_event_mima_return
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.12.a
+		AHGSK_mima_returns = yes
+	}
+}

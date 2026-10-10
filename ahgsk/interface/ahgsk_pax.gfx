@@ -1,0 +1,97 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVN"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVN.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DOM"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DOM.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVR"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVR.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVE"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVE.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVD"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVD.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVG"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVG.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVM"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVM.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DMF"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DMF.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DIN"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DIN.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DEA"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DEA.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DSE"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DSE.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DBM"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DBM.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DNM"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DNM.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVI"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVI.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVC"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVC.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DSH"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DSH.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DMA"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DMA.dds"
+		transparencecheck = yes
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_Pax_Worldmap_DVB"
+		texturefile = "gfx/interface/gui/DVL/worldmap/DVL_Governor_District_Worldmap_DVB.dds"
+		transparencecheck = yes
+	}
+}

@@ -1,0 +1,78 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_ahgsk_event_shinki"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_shinki.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_bamboo_tea"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_bamboo_tea.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_sages_oppose"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_sages_oppose.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_mima_return"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_mima_return.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_today_friend_2"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_today_friend_2.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_oldwork_meeting"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_oldwork_meeting.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_shinki_emu"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_shinki_emu.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_reimu_memory"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_reimu_memory.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_satori_meeting"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_satori_meeting.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_shrine_maiden"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_shrine_maiden.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_creation_plan"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_creation_plan.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_discover_wedge"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_discover_wedge.dds"
+	}
+	SpriteType = {
+		name = "GFX_ahgsk_event_dragon_statue"
+		texturefile = "gfx/event_pictures/ahgsk/event_ahgsk_dragon_statue.dds"
+	}
+	SpriteType = {
+		name = "GFX_news_ahgsk_scm_action"
+		texturefile = "gfx/event_pictures/ahgsk/news_ahgsk_scm_action.dds"
+	}
+	SpriteType = {
+		name = "GFX_news_ahgsk_coup"
+		texturefile = "gfx/event_pictures/ahgsk/news_ahgsk_coup.dds"
+	}
+	SpriteType = {
+		name = "GFX_news_ahgsk_shinki_stable"
+		texturefile = "gfx/event_pictures/ahgsk/news_ahgsk_shinki_stable.dds"
+	}
+	SpriteType = {
+		name = "GFX_news_ahgsk_reelection"
+		texturefile = "gfx/event_pictures/ahgsk/news_ahgsk_reelection.dds"
+	}
+	SpriteType = {
+		name = "GFX_news_ahgsk_dvl_raid"
+		texturefile = "gfx/event_pictures/ahgsk/news_ahgsk_dvl_raid.dds"
+	}
+	SpriteType = {
+		name = "GFX_news_ahgsk_lib_uprising"
+		texturefile = "gfx/event_pictures/ahgsk/news_ahgsk_lib_uprising.dds"
+	}
+}

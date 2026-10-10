@@ -1,0 +1,267 @@
+characters = {
+	#里香
+	AHGSK_Rika = {
+		name = AHGSK_Rika
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Rika.dds"
+			}
+			army = {
+				large = "gfx/leaders/FRA/FRA_Rika.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Rika.dds"
+			}
+		}
+		advisor = {
+			slot = high_command
+			ledger = army
+			idea_token = AHGSK_Rika
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				army_armored_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = {
+				panzer_leader
+				bagua
+			}
+			skill = 2
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	#理香子
+	AHGSK_Rikako = {
+		name = AHGSK_Rikako
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Rikako.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AHGSK_Rikako
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				AHGSK_xunzhao_mengxiang_de_kexue
+			}
+			cost = 150
+			on_add = {
+				add_ideas = AHGSK_xunzhao_mengxiang_de_kexue_hidden
+			}
+			on_remove = {
+				remove_ideas = AHGSK_xunzhao_mengxiang_de_kexue_hidden
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	#卡娜
+	AHGSK_Kana = {
+		name = AHGSK_Kana
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Kana.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AHGSK_Kana
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				AHGSK_meng_xiaoshi
+			}
+			cost = 50
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	#爱莲
+	AHGSK_Ellen = {
+		name = AHGSK_Ellen
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Ellen.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AHGSK_Ellen
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				AHGSK_kongbai_shaonv_yu_sugeladi
+			}
+			cost = 50
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	#艾丽
+	AHGSK_Elly = {
+		name = AHGSK_Elly
+		portraits = {
+			army = {
+				large = "gfx/leaders/FRA/FRA_Elly.dds"
+				small = "gfx/interface/ideas/idea_unknown.dds"
+			}
+		}
+		corps_commander = {
+			traits = {
+				infantry_officer
+				unyielding_defender
+				old_guard
+				bagua
+			}
+			skill = 2
+			attack_skill = 1
+			defense_skill = 4
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	#露易兹
+	AHGSK_Ruizu = {
+		name = AHGSK_Ruizu
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Ruizu.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AHGSK_Ruizu
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				AHGSK_huanxiang_lvren
+			}
+			cost = 300
+			on_add = {
+				add_dynamic_modifier = {
+					modifier = AHGSK_huanxiang_lvren_modifier
+				}
+				AHGSK_update_huanxiang_lvren = yes
+			}
+			on_remove = {
+				remove_dynamic_modifier = {
+					modifier = AHGSK_huanxiang_lvren_modifier
+				}
+				clear_variable = AHGSK_hxlr_bonus
+				clear_variable = AHGSK_hxlr_cg
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	#梦子
+	AHGSK_Yumeko = {
+		name = AHGSK_Yumeko
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Yumeko.dds"
+			}
+			army = {
+				large = "gfx/leaders/FRA/FRA_Yumeko.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Yumeko.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AHGSK_Yumeko
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				AHGSK_shenqi_daren_zui_wanmei_de_zuopin
+			}
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		corps_commander = {
+			traits = {
+				adaptable
+				bagua
+			}
+			skill = 4
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	#夹克子
+	AHGSK_Jakettoko = {
+		name = AHGSK_Jakettoko
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/leader_unknown.dds"
+				small = "gfx/interface/ideas/FRA/idea_FRA_Jakettoko.dds"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = AHGSK_Jakettoko
+			allowed = {
+				original_tag = FRA
+			}
+			traits = {
+				AHGSK_penglai_ningxing
+				silent_workhorse
+			}
+			cost = 300
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	#萨丽艾尔
+	SAR_Sariel = {
+		name = SAR_Sariel
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/SAR/SAR_Sariel.dds"
+				small = "gfx/leaders/SAR/SAR_Sariel.dds"
+			}
+		}
+		country_leader = {
+			ideology = autocracy_subideology
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

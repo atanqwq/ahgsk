@@ -1,0 +1,149 @@
+#创世计划
+
+AHGSK_creation_plan_decisions = {
+
+	##在圣杯搜索锲
+	AHGSK_search_wedge_grail = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { is_subject_of = ROOT }
+			}
+		}
+		visible = {
+			has_country_flag = AHGSK_creation_plan_decisions_unlocked
+			NOT = { has_country_flag = AHGSK_wedge_sheath_found }
+		}
+		cost = 100
+		days_remove = 90
+		fire_only_once = yes
+		ai_will_do = { base = 10 }
+		remove_effect = {
+			country_event = { id = ahgsk.61 }
+		}
+	}
+
+	##在俄罗斯欧洲部分搜索锲
+	AHGSK_search_wedge_russia_europe = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			NOT = { country_exists = SOV }
+			country_exists = SIB
+			NOT = { SIB = { is_subject_of = ROOT } }
+		}
+		visible = {
+			has_country_flag = AHGSK_creation_plan_decisions_unlocked
+			NOT = { has_country_flag = AHGSK_search_russia_europe_done }
+			NOT = { has_country_flag = AHGSK_wedge_norilsk_found }
+		}
+		cost = 100
+		days_remove = 120
+		fire_only_once = yes
+		ai_will_do = { base = 10 }
+		complete_effect = {
+			set_country_flag = AHGSK_search_russia_europe_done
+		}
+		remove_effect = {
+			country_event = { id = ahgsk.62 }
+		}
+	}
+
+	##搜索西伯利亚
+	AHGSK_search_wedge_siberia = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			NOT = { country_exists = SOV }
+			OR = {
+				NOT = { country_exists = SIB }
+				SIB = { is_subject_of = ROOT }
+			}
+		}
+		visible = {
+			has_country_flag = AHGSK_creation_plan_decisions_unlocked
+			NOT = { has_country_flag = AHGSK_wedge_norilsk_found }
+		}
+		cost = 100
+		days_remove = 120
+		fire_only_once = yes
+		ai_will_do = { base = 10 }
+		remove_effect = {
+			country_event = { id = ahgsk.63 }
+		}
+	}
+
+	##寻找蓬莱仙岛
+	AHGSK_search_wedge_penglai = {
+		icon = generic_naval
+		allowed = { original_tag = FRA }
+		available = {
+			has_naval_control = 76
+			has_naval_control = 77
+		}
+		visible = {
+			has_country_flag = AHGSK_creation_plan_decisions_unlocked
+			NOT = { has_country_flag = AHGSK_wedge_penglai_found }
+		}
+		cost = 100
+		days_remove = 90
+		fire_only_once = yes
+		ai_will_do = { base = 10 }
+		remove_effect = {
+			country_event = { id = ahgsk.64 }
+		}
+	}
+
+	##寻找雷姆利亚
+	AHGSK_search_wedge_lemuria = {
+		icon = generic_naval
+		allowed = { original_tag = FRA }
+		available = {
+			has_naval_control = 60
+			has_naval_control = 71
+			has_naval_control = 99
+			has_naval_control = 74
+			has_naval_control = 85
+		}
+		visible = {
+			has_country_flag = AHGSK_creation_plan_decisions_unlocked
+			NOT = { has_country_flag = AHGSK_search_lemuria_done }
+		}
+		cost = 100
+		days_remove = 150
+		fire_only_once = yes
+		ai_will_do = { base = 10 }
+		complete_effect = {
+			set_country_flag = AHGSK_search_lemuria_done
+		}
+		remove_effect = {
+			country_event = { id = ahgsk.65 }
+		}
+	}
+
+	##搜索枫丹
+	AHGSK_search_wedge_fontaine = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = FOT }
+				FOT = { is_subject_of = ROOT }
+			}
+		}
+		visible = {
+			has_country_flag = AHGSK_creation_plan_decisions_unlocked
+			has_country_flag = AHGSK_fontaine_legend_heard
+			NOT = { has_country_flag = AHGSK_wedge_fontaine_found }
+		}
+		cost = 100
+		days_remove = 30
+		fire_only_once = yes
+		ai_will_do = { base = 10 }
+		remove_effect = {
+			country_event = { id = ahgsk.66 }
+		}
+	}
+}

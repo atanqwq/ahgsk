@@ -1,0 +1,5 @@
+l_simp_chinese:
+
+#影子政府界面
+  Ruling_party_Title: "§O[GetAHGSKCoalitionLabel]§!:§[GetRulingPartyColour][ROOT.GetRulingParty]§!([?Total_Influence_of_Ruling_Coalition|0])"
+  Ruling_coalition_Title: "[GetAHGSKCoalitionLabel]："

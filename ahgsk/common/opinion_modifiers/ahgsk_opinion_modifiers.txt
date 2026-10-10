@@ -1,0 +1,14 @@
+opinion_modifiers = {
+	AHGSK_sage_opposition = {
+		value = -200
+	}
+	AHGSK_gensokyo_republic_opinion = {
+		value = 20
+	}
+	AHGSK_human_united_front = {
+		value = 50
+	}
+	AHGSK_tepest_rupture_opinion = {
+		value = -50
+	}
+}

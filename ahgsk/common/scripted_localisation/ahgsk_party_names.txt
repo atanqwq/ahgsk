@@ -1,0 +1,80 @@
+# 覆盖父模 GET_GPM_Name / GET_KYR_Name / GetGPMIdeologySubtype（子模后加载）
+
+defined_text = {
+	name = GET_GPM_Name
+	text = {
+		trigger = {
+			has_country_flag = League_of_Strings_and_Gears
+		}
+		localization_key = League_of_Strings_and_Gears
+	}
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_gpm_genesis
+		}
+		localization_key = AHGSK_genesis_spirit
+	}
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_gpm_tac
+		}
+		localization_key = AHGSK_temporary_action_committee
+	}
+	text = {
+		localization_key = Gensokyo_Puppet_Movement
+	}
+}
+
+defined_text = {
+	name = GET_KYR_Name
+	text = {
+		trigger = {
+			has_country_flag = Sunflower_Order_Preservation_Front
+		}
+		localization_key = Sunflower_Order_Preservation_Front
+	}
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_kyr_senluo
+		}
+		localization_key = AHGSK_senluo_group
+	}
+	text = {
+		localization_key = Kazami_Yuuka_Regime
+	}
+}
+
+defined_text = {
+	name = GetGPMIdeologySubtype
+	text = {
+		trigger = {
+			OR = {
+				has_country_leader_ideology = corporate_state
+				has_country_flag = AHGSK_gpm_genesis
+			}
+		}
+		localization_key = corporate_state
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = Gestalt
+		}
+		localization_key = Gestalt
+	}
+	text = {
+		localization_key = military_politicism
+	}
+}
+
+defined_text = {
+	name = GetAHGSKCoalitionLabel
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_shadow_government_enabled
+		}
+		localization_key = AHGSK_shadow_government_spirit
+	}
+	text = {
+		localization_key = AHGSK_ruling_coalition_default
+	}
+}

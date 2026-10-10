@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+
+#修正显示
+  MODIFIER_ARMY_ORG_REGAIN: "£organization_gain_texticon 陆军师组织度恢复速率"
+  MODIFIER_LOCAL_ORG_REGAIN: "£organization_gain_texticon 陆军师组织度恢复速率"
+  self_propelled_artillery_equipment: "自行火炮装备"
+  self_propelled_anti_tank_equipment: "自行反坦克装备"
+  self_propelled_aa_equipment: "自行防空炮装备"

@@ -1,0 +1,1203 @@
+# 特恩佩斯特会议。欧盟计票只在本线打了 AHGSK_tepest_eu_votes 时重算，不改父模的 GER_Compute_European_Union。
+
+AHGSK_eu_add_self = {
+	if = {
+		limit = {
+			NOT = {
+				is_in_array = {
+					array = global.GER_European_Union_members_array
+					value = THIS
+				}
+			}
+		}
+		add_to_array = {
+			global.GER_European_Union_members_array = THIS
+		}
+	}
+}
+
+AHGSK_fra_found_eu = {
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	create_faction = AHGSK_european_union
+	AHGSK_eu_add_self = yes
+}
+
+# 破裂时只建人间之里协约，不进欧盟成员国名单，因此不打开欧盟决议组，也不发邀请。
+AHGSK_fra_found_community_silent = {
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	create_faction_from_template = faction_template_Paris_Entente
+	add_to_faction = ROOT
+}
+
+AHGSK_revive_dvl = {
+	if = {
+		limit = { NOT = { country_exists = DVL } }
+		every_country = {
+			limit = {
+				NOT = { country_exists = DVL }
+				any_owned_state = {
+					OR = {
+						is_core_of = DVL
+						state = 1222
+						state = 58
+						state = 56
+						state = 57
+						state = 59
+						state = 61
+					}
+				}
+			}
+			release = DVL
+		}
+	}
+}
+
+AHGSK_revive_ger = {
+	if = {
+		limit = { NOT = { country_exists = GER } }
+		random_country = {
+			limit = {
+				NOT = { country_exists = GER }
+				owns_state = 64
+			}
+			release = GER
+		}
+	}
+}
+
+AHGSK_revive_ita = {
+	if = {
+		limit = { NOT = { country_exists = ITA } }
+		every_country = {
+			limit = {
+				NOT = { country_exists = ITA }
+				any_owned_state = {
+					OR = {
+						is_core_of = ITA
+						state = 2
+					}
+				}
+			}
+			release = ITA
+		}
+	}
+}
+
+AHGSK_revive_als = {
+	if = {
+		limit = { NOT = { country_exists = ALS } }
+		every_country = {
+			limit = {
+				NOT = { country_exists = ALS }
+				any_owned_state = {
+					OR = {
+						is_core_of = ALS
+						state = 117
+					}
+				}
+			}
+			release = ALS
+		}
+	}
+}
+
+AHGSK_revive_shl = {
+	if = {
+		limit = { NOT = { country_exists = SHL } }
+		every_country = {
+			limit = {
+				NOT = { country_exists = SHL }
+				any_owned_state = {
+					OR = {
+						is_core_of = SHL
+						state = 58
+					}
+				}
+			}
+			release = SHL
+		}
+	}
+	if = {
+		limit = { NOT = { country_exists = SHL } }
+		random_country = {
+			limit = { owns_state = 58 }
+			58 = { remove_core_of = PREV }
+			release = SHL
+		}
+	}
+}
+
+# 北德意志以开局基尔政府为底模，不使用 DVL。
+AHGSK_give_north_germany = {
+	AHGSK_revive_shl = yes
+	if = {
+		limit = { country_exists = SHL }
+		SHL = {
+			AHGSK_bind_eng_puppet = yes
+			set_cosmetic_tag = AHGSK_NGF
+			transfer_state = 56
+			add_state_core = 56
+			transfer_state = 59
+			add_state_core = 59
+			transfer_state = 1222
+			add_state_core = 1222
+			transfer_state = 58
+			add_state_core = 58
+			transfer_state = 61
+			add_state_core = 61
+			transfer_state = 57
+			add_state_core = 57
+		}
+	}
+}
+
+AHGSK_bind_eng_puppet = {
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_subject = yes
+			NOT = { is_subject_of = ENG }
+		}
+		overlord = { end_puppet = PREV }
+	}
+	if = {
+		limit = { NOT = { is_subject_of = ENG } }
+		ENG = { puppet = PREV }
+	}
+}
+
+AHGSK_give_south_germany = {
+	AHGSK_revive_ger = yes
+	if = {
+		limit = { country_exists = GER }
+		GER = {
+			AHGSK_bind_fra_puppet = yes
+			set_cosmetic_tag = AHGSK_SGF
+			AHGSK_transfer_south_german_states = yes
+		}
+		AHGSK_return_ger_border_states = yes
+		AHGSK_ger_drop_outside_south = yes
+	}
+}
+
+AHGSK_transfer_south_german_states = {
+	transfer_state = 42
+	add_state_core = 42
+	transfer_state = 781
+	add_state_core = 781
+	transfer_state = 51
+	add_state_core = 51
+	transfer_state = 55
+	add_state_core = 55
+	transfer_state = 780
+	add_state_core = 780
+	transfer_state = 50
+	add_state_core = 50
+	transfer_state = 52
+	add_state_core = 52
+	transfer_state = 53
+	add_state_core = 53
+	transfer_state = 54
+	add_state_core = 54
+	transfer_state = 60
+	add_state_core = 60
+	transfer_state = 61
+	add_state_core = 61
+	transfer_state = 62
+	add_state_core = 62
+	transfer_state = 64
+	add_state_core = 64
+	transfer_state = 1163
+	add_state_core = 1163
+	transfer_state = 147
+	add_state_core = 147
+	transfer_state = 65
+	add_state_core = 65
+	transfer_state = 66
+	add_state_core = 66
+	transfer_state = 67
+	add_state_core = 67
+	transfer_state = 68
+	add_state_core = 68
+	transfer_state = 63
+	add_state_core = 63
+	transfer_state = 1158
+	add_state_core = 1158
+}
+
+AHGSK_give_all_germany = {
+	AHGSK_revive_ger = yes
+	if = {
+		limit = { country_exists = GER }
+		GER = {
+			AHGSK_transfer_south_german_states = yes
+			transfer_state = 56
+			add_state_core = 56
+			transfer_state = 59
+			add_state_core = 59
+			transfer_state = 1222
+			add_state_core = 1222
+			transfer_state = 58
+			add_state_core = 58
+			transfer_state = 61
+			add_state_core = 61
+			transfer_state = 57
+			add_state_core = 57
+			set_cosmetic_tag = AHGSK_FRG
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.5
+			}
+		}
+		AHGSK_return_ger_border_states = yes
+		AHGSK_ger_drop_outside_frg = yes
+	}
+}
+
+AHGSK_return_ger_border_states = {
+	if = {
+		limit = { 28 = { is_owned_by = GER } }
+		FRA = { transfer_state = 28 }
+	}
+	FRA = { transfer_state = 8 }
+	if = {
+		limit = { 86 = { is_owned_by = GER } }
+		if = {
+			limit = { NOT = { country_exists = POL } }
+			86 = { remove_core_of = GER }
+			GER = { release = POL }
+		}
+		if = {
+			limit = {
+				86 = { is_owned_by = GER }
+				country_exists = POL
+			}
+			POL = { transfer_state = 86 }
+		}
+	}
+	if = {
+		limit = { 776 = { is_owned_by = GER } }
+		if = {
+			limit = { NOT = { country_exists = POL } }
+			776 = { remove_core_of = GER }
+			GER = { release = POL }
+		}
+		if = {
+			limit = {
+				776 = { is_owned_by = GER }
+				country_exists = POL
+			}
+			POL = { transfer_state = 776 }
+		}
+	}
+	if = {
+		limit = { 777 = { is_owned_by = GER } }
+		if = {
+			limit = { NOT = { country_exists = POL } }
+			777 = { remove_core_of = GER }
+			GER = { release = POL }
+		}
+		if = {
+			limit = {
+				777 = { is_owned_by = GER }
+				country_exists = POL
+			}
+			POL = { transfer_state = 777 }
+		}
+	}
+	if = {
+		limit = { 5 = { is_owned_by = GER } }
+		if = {
+			limit = { NOT = { country_exists = PRE } }
+			5 = { remove_core_of = GER }
+			GER = { release = PRE }
+		}
+		if = {
+			limit = {
+				5 = { is_owned_by = GER }
+				country_exists = PRE
+			}
+			PRE = { transfer_state = 5 }
+		}
+	}
+	if = {
+		limit = { 188 = { is_owned_by = GER } }
+		if = {
+			limit = { NOT = { country_exists = PRE } }
+			188 = { remove_core_of = GER }
+			GER = { release = PRE }
+		}
+		if = {
+			limit = {
+				188 = { is_owned_by = GER }
+				country_exists = PRE
+			}
+			PRE = { transfer_state = 188 }
+		}
+	}
+	if = {
+		limit = { 782 = { is_owned_by = GER } }
+		if = {
+			limit = { NOT = { country_exists = DEN } }
+			782 = { remove_core_of = GER }
+			GER = { release = DEN }
+		}
+		if = {
+			limit = {
+				782 = { is_owned_by = GER }
+				country_exists = DEN
+			}
+			DEN = { transfer_state = 782 }
+		}
+	}
+}
+
+AHGSK_ger_drop_outside_south = {
+	every_state = {
+		limit = {
+			is_owned_by = GER
+			NOT = { state = 784 }
+			NOT = {
+				OR = {
+					state = 42
+					state = 781
+					state = 51
+					state = 55
+					state = 780
+					state = 50
+					state = 52
+					state = 53
+					state = 54
+					state = 60
+					state = 61
+					state = 62
+					state = 64
+					state = 1163
+					state = 147
+					state = 65
+					state = 66
+					state = 67
+					state = 68
+					state = 63
+					state = 1158
+				}
+			}
+		}
+		random_country = {
+			limit = {
+				NOT = { tag = GER }
+				PREV = { is_core_of = THIS }
+			}
+			transfer_state = PREV
+		}
+	}
+}
+
+AHGSK_ger_drop_outside_frg = {
+	every_state = {
+		limit = {
+			is_owned_by = GER
+			NOT = { state = 784 }
+			NOT = {
+				OR = {
+					state = 42
+					state = 781
+					state = 51
+					state = 55
+					state = 780
+					state = 50
+					state = 52
+					state = 53
+					state = 54
+					state = 60
+					state = 61
+					state = 62
+					state = 64
+					state = 1163
+					state = 147
+					state = 65
+					state = 66
+					state = 67
+					state = 68
+					state = 63
+					state = 1158
+					state = 56
+					state = 59
+					state = 1222
+					state = 58
+					state = 57
+				}
+			}
+		}
+		random_country = {
+			limit = {
+				NOT = { tag = GER }
+				PREV = { is_core_of = THIS }
+			}
+			transfer_state = PREV
+		}
+	}
+}
+
+AHGSK_revive_cze = {
+	if = {
+		limit = { NOT = { country_exists = CZE } }
+		every_country = {
+			limit = {
+				NOT = { country_exists = CZE }
+				any_owned_state = {
+					OR = {
+						is_core_of = CZE
+						state = 9
+					}
+				}
+			}
+			release = CZE
+		}
+	}
+	if = {
+		limit = { NOT = { country_exists = CZE } }
+		random_country = {
+			limit = { owns_state = 9 }
+			9 = {
+				add_core_of = CZE
+				remove_core_of = PREV
+			}
+			release = CZE
+		}
+	}
+}
+
+AHGSK_revive_aus = {
+	if = {
+		limit = { NOT = { country_exists = AUS } }
+		4 = { add_core_of = AUS }
+		random_country = {
+			limit = { owns_state = 4 }
+			4 = { remove_core_of = PREV }
+			release = AUS
+		}
+	}
+}
+
+# 任何德意志拆分都会放出巴哈斯公国和奥地利共和国，二者都是幻想乡的傀儡。
+AHGSK_install_bahas_and_austria = {
+	AHGSK_revive_cze = yes
+	if = {
+		limit = { country_exists = CZE }
+		CZE = {
+			transfer_state = 9
+			add_state_core = 9
+			transfer_state = 69
+			add_state_core = 69
+			transfer_state = 74
+			add_state_core = 74
+			transfer_state = 75
+			add_state_core = 75
+			transfer_state = 786
+			add_state_core = 786
+			transfer_state = 924
+			add_state_core = 924
+		}
+		every_state = {
+			limit = { is_core_of = CZE }
+			CZE = { transfer_state = PREV }
+		}
+		CZE = {
+			set_politics = {
+				ruling_party = neutrality
+				elections_allowed = no
+			}
+			add_popularity = {
+				ideology = neutrality
+				popularity = 0.6
+			}
+			AHGSK_bind_fra_puppet = yes
+		}
+	}
+	AHGSK_revive_aus = yes
+	if = {
+		limit = { country_exists = AUS }
+		AUS = {
+			transfer_state = 942
+			add_state_core = 942
+			transfer_state = 153
+			add_state_core = 153
+			transfer_state = 39
+			add_state_core = 39
+			transfer_state = 835
+			add_state_core = 835
+			transfer_state = 836
+			add_state_core = 836
+			transfer_state = 152
+			add_state_core = 152
+			transfer_state = 775
+			add_state_core = 775
+			transfer_state = 4
+			add_state_core = 4
+			transfer_state = 683
+			add_state_core = 683
+			transfer_state = 488
+			add_state_core = 488
+			transfer_state = 736
+			add_state_core = 736
+			transfer_state = 103
+			add_state_core = 103
+			transfer_state = 102
+			add_state_core = 102
+			transfer_state = 784
+			add_state_core = 784
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = yes
+			}
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.6
+			}
+			AHGSK_bind_fra_puppet = yes
+		}
+	}
+}
+
+AHGSK_release_german_tags = {
+	set_temp_variable = { tag_to_release = PRE }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = DDR }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = SAX }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = HAN }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = SHL }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = RHI }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = AUS }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = MEK }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = SIL }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = KSH }
+	release_targeted_tag = yes
+	set_temp_variable = { tag_to_release = BAY }
+	release_targeted_tag = yes
+}
+
+AHGSK_split_germany = {
+	GER_state_country_core = yes
+	every_country = {
+		limit = { any_owned_state = { has_state_flag = L_GER } }
+		AHGSK_release_german_tags = yes
+	}
+}
+
+AHGSK_give_north_italy = {
+	AHGSK_revive_ita = yes
+	if = {
+		limit = { country_exists = ITA }
+		ITA = {
+			transfer_state = 838
+			transfer_state = 159
+			transfer_state = 2
+			transfer_state = 158
+			transfer_state = 114
+			transfer_state = 764
+			transfer_state = 759
+			transfer_state = 160
+			transfer_state = 157
+			transfer_state = 1004
+			transfer_state = 162
+			transfer_state = 161
+			transfer_state = 1005
+			transfer_state = 1003
+			transfer_state = 783
+			add_state_core = 783
+			set_cosmetic_tag = AHGSK_ITA_NORTH
+		}
+		if = {
+			limit = {
+				761 = { NOT = { is_owned_by = TRB } }
+			}
+			ITA = {
+				transfer_state = 761
+				add_state_core = 761
+			}
+		}
+		if = {
+			limit = {
+				1092 = { NOT = { is_owned_by = TRB } }
+			}
+			ITA = {
+				transfer_state = 1092
+				add_state_core = 1092
+			}
+		}
+		ITA = { AHGSK_bind_north_italy = yes }
+	}
+}
+
+AHGSK_bind_north_italy = {
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_subject = yes
+			NOT = { is_subject_of = FRA }
+		}
+		overlord = { end_puppet = PREV }
+	}
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	add_popularity = {
+		ideology = neutrality
+		popularity = 0.6
+	}
+	if = {
+		limit = { NOT = { is_subject_of = FRA } }
+		FRA = { puppet = PREV }
+	}
+}
+
+AHGSK_give_naples = {
+	AHGSK_revive_als = yes
+	if = {
+		limit = { country_exists = ALS }
+		ALS = {
+			transfer_state = 117
+			transfer_state = 837
+			transfer_state = 742
+			transfer_state = 156
+			transfer_state = 115
+			transfer_state = 116
+			set_cosmetic_tag = AHGSK_NAPLES
+		}
+		ALS = { AHGSK_bind_naples = yes }
+	}
+}
+
+AHGSK_bind_naples = {
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_subject = yes
+			NOT = { is_subject_of = ENG }
+		}
+		overlord = { end_puppet = PREV }
+	}
+	set_politics = {
+		ruling_party = democratic
+		elections_allowed = yes
+	}
+	add_popularity = {
+		ideology = democratic
+		popularity = 0.6
+	}
+	if = {
+		limit = { NOT = { is_subject_of = ENG } }
+		ENG = { puppet = PREV }
+	}
+}
+
+AHGSK_bind_fra_puppet = {
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	if = {
+		limit = {
+			is_subject = yes
+			NOT = { is_subject_of = FRA }
+		}
+		overlord = { end_puppet = PREV }
+	}
+	if = {
+		limit = { NOT = { is_subject_of = FRA } }
+		FRA = { puppet = PREV }
+	}
+}
+
+AHGSK_settle_italy_periphery = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 1093
+				state = 1137
+				state = 1138
+				state = 1139
+				state = 163
+				state = 1094
+				state = 105
+				state = 841
+			}
+			OR = {
+				is_owned_by = ITA
+				is_owned_by = ALS
+				is_controlled_by = ITA
+				is_controlled_by = ALS
+			}
+		}
+		remove_core_of = ITA
+		remove_core_of = ALS
+		add_core_of = YUG
+		if = {
+			limit = { NOT = { country_exists = YUG } }
+			if = {
+				limit = { is_owned_by = ITA }
+				ITA = { release = YUG }
+			}
+			else_if = {
+				limit = { is_owned_by = ALS }
+				ALS = { release = YUG }
+			}
+			else_if = {
+				limit = { is_controlled_by = ITA }
+				ITA = { release_on_controlled = YUG }
+			}
+			else = {
+				ALS = { release_on_controlled = YUG }
+			}
+		}
+	}
+	if = {
+		limit = { country_exists = YUG }
+		every_state = {
+			limit = {
+				is_core_of = YUG
+				OR = {
+					state = 1093
+					state = 1137
+					state = 1138
+					state = 1139
+					state = 163
+					state = 1094
+					state = 105
+					state = 841
+				}
+				OR = {
+					is_owned_by = ITA
+					is_owned_by = ALS
+					is_controlled_by = ITA
+					is_controlled_by = ALS
+					is_owned_by = YUG
+				}
+			}
+			YUG = { transfer_state = PREV }
+		}
+	}
+	if = {
+		limit = {
+			106 = {
+				OR = {
+					is_owned_by = ITA
+					is_owned_by = ALS
+					is_controlled_by = ITA
+					is_controlled_by = ALS
+				}
+			}
+		}
+		106 = {
+			remove_core_of = ITA
+			remove_core_of = ALS
+		}
+		if = {
+			limit = { NOT = { country_exists = MAC } }
+			if = {
+				limit = { 106 = { is_owned_by = ITA } }
+				ITA = { release = MAC }
+			}
+			else_if = {
+				limit = { 106 = { is_owned_by = ALS } }
+				ALS = { release = MAC }
+			}
+			else_if = {
+				limit = { 106 = { is_controlled_by = ITA } }
+				ITA = { release_on_controlled = MAC }
+			}
+			else = {
+				ALS = { release_on_controlled = MAC }
+			}
+		}
+		if = {
+			limit = { country_exists = MAC }
+			MAC = {
+				transfer_state = 106
+				AHGSK_bind_fra_puppet = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			44 = {
+				OR = {
+					is_owned_by = ITA
+					is_owned_by = ALS
+					is_controlled_by = ITA
+					is_controlled_by = ALS
+				}
+			}
+		}
+		44 = {
+			remove_core_of = ITA
+			remove_core_of = ALS
+		}
+		if = {
+			limit = { NOT = { country_exists = ALB } }
+			if = {
+				limit = { 44 = { is_owned_by = ITA } }
+				ITA = { release = ALB }
+			}
+			else_if = {
+				limit = { 44 = { is_owned_by = ALS } }
+				ALS = { release = ALB }
+			}
+			else_if = {
+				limit = { 44 = { is_controlled_by = ITA } }
+				ITA = { release_on_controlled = ALB }
+			}
+			else = {
+				ALS = { release_on_controlled = ALB }
+			}
+		}
+		if = {
+			limit = { country_exists = ALB }
+			ALB = {
+				transfer_state = 44
+				AHGSK_bind_fra_puppet = yes
+			}
+		}
+	}
+}
+
+AHGSK_free_from_fra_or_eng = {
+	if = {
+		limit = {
+			is_subject = yes
+			OR = {
+				is_subject_of = FRA
+				is_subject_of = ENG
+			}
+		}
+		overlord = { end_puppet = PREV }
+	}
+}
+
+AHGSK_eu_join = {
+	AHGSK_free_from_fra_or_eng = yes
+	if = {
+		limit = { is_in_faction = yes }
+		leave_faction = yes
+	}
+	FRA = { add_to_faction = PREV }
+	AHGSK_eu_add_self = yes
+}
+
+AHGSK_tepest_link_ideas = {
+	ENG = { add_ideas = AHGSK_eu_link }
+	add_timed_idea = {
+		idea = AHGSK_subsidize_grail
+		days = 120
+	}
+}
+
+AHGSK_tepest_try_walkout = {
+	if = {
+		limit = {
+			check_variable = { AHGSK_grail_discontent > 9 }
+			NOT = { has_country_flag = AHGSK_tepest_collapsed }
+		}
+		set_country_flag = AHGSK_tepest_collapsed
+		country_event = { id = ahgsk.46 }
+	}
+}
+
+AHGSK_tepest_rupture = {
+	if = {
+		limit = { NOT = { has_country_flag = AHGSK_tepest_resolved } }
+		set_country_flag = AHGSK_tepest_resolved
+		set_country_flag = AHGSK_tepest_collapsed
+		AHGSK_fra_found_community_silent = yes
+		add_opinion_modifier = {
+			target = ENG
+			modifier = AHGSK_tepest_rupture_opinion
+		}
+		ENG = {
+			add_opinion_modifier = {
+				target = ROOT
+				modifier = AHGSK_tepest_rupture_opinion
+			}
+		}
+		diplomatic_relation = {
+			country = ENG
+			relation = guarantee
+			active = no
+		}
+		ENG = {
+			diplomatic_relation = {
+				country = ROOT
+				relation = guarantee
+				active = no
+			}
+		}
+		hidden_effect = {
+			news_event = { id = ahgsk_news.3 }
+		}
+	}
+}
+
+AHGSK_tepest_ordinary = {
+	if = {
+		limit = { NOT = { has_country_flag = AHGSK_tepest_resolved } }
+		set_country_flag = AHGSK_tepest_resolved
+		AHGSK_fra_found_eu = yes
+		AHGSK_give_north_germany = yes
+		AHGSK_give_north_italy = yes
+		AHGSK_give_naples = yes
+		AHGSK_settle_italy_periphery = yes
+		AHGSK_install_bahas_and_austria = yes
+		FRA = { transfer_state = 8 }
+		AHGSK_tepest_link_ideas = yes
+		hidden_effect = {
+			news_event = { id = ahgsk_news.7 }
+		}
+		AHGSK_open_europe_focus_tree = yes
+	}
+}
+
+AHGSK_tepest_apply_agenda3 = {
+	if = {
+		limit = { check_variable = { AHGSK_tepest_a3 = 1 } }
+		AHGSK_fra_found_eu = yes
+		AHGSK_tepest_link_ideas = yes
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { AHGSK_tepest_a3 = 2 }
+				check_variable = { AHGSK_tepest_a3 = 3 }
+			}
+		}
+		if = {
+			limit = { check_variable = { AHGSK_tepest_a4 = 1 } }
+			if = {
+				limit = { ENG = { is_faction_leader = yes } }
+				ENG = { dismantle_faction = yes }
+			}
+			AHGSK_fra_found_eu = yes
+			add_to_faction = ENG
+			ENG = {
+				set_variable = { AHGSK_eu_votes = 3 }
+				AHGSK_eu_add_self = yes
+			}
+			if = {
+				limit = { check_variable = { AHGSK_tepest_a3 = 2 } }
+				set_variable = { AHGSK_eu_votes = 3 }
+				ENG = { add_ideas = AHGSK_eu_councilor }
+			}
+			if = {
+				limit = { check_variable = { AHGSK_tepest_a3 = 3 } }
+				set_variable = { AHGSK_eu_votes = 1 }
+				ENG = { add_ideas = AHGSK_eu_president }
+			}
+			set_global_flag = AHGSK_tepest_eu_votes
+		}
+		if = {
+			limit = { check_variable = { AHGSK_tepest_a4 = 2 } }
+			AHGSK_fra_found_eu = yes
+			add_ideas = AHGSK_ofn_member
+			if = {
+				limit = { check_variable = { AHGSK_tepest_a3 = 2 } }
+				set_variable = { AHGSK_eu_votes = 2 }
+				ENG = { add_ideas = AHGSK_eu_councilor }
+			}
+			if = {
+				limit = { check_variable = { AHGSK_tepest_a3 = 3 } }
+				set_variable = { AHGSK_eu_votes = 1 }
+				ENG = { add_ideas = AHGSK_eu_president }
+			}
+			set_global_flag = AHGSK_tepest_eu_votes
+		}
+	}
+}
+
+AHGSK_tepest_apply_agenda1 = {
+	if = {
+		limit = { check_variable = { AHGSK_tepest_a1 = 1 } }
+		AHGSK_split_germany = yes
+		AHGSK_install_bahas_and_austria = yes
+	}
+	if = {
+		limit = { check_variable = { AHGSK_tepest_a1 = 2 } }
+		AHGSK_give_south_germany = yes
+		AHGSK_give_north_germany = yes
+		AHGSK_install_bahas_and_austria = yes
+	}
+	if = {
+		limit = { check_variable = { AHGSK_tepest_a1 = 3 } }
+		if = {
+			limit = { GER = { is_subject_of = ROOT } }
+			end_puppet = GER
+		}
+		if = {
+			limit = { GER = { is_subject_of = ENG } }
+			ENG = { end_puppet = GER }
+		}
+		AHGSK_give_all_germany = yes
+		if = {
+			limit = { country_exists = GER }
+			GER = {
+				add_timed_idea = {
+					idea = AHGSK_german_reparations
+					days = 720
+				}
+				AHGSK_eu_join = yes
+			}
+			add_ideas = AHGSK_german_indemnity
+			ENG = { add_ideas = AHGSK_german_indemnity }
+		}
+		AHGSK_install_bahas_and_austria = yes
+	}
+	if = {
+		limit = {
+			OR = {
+				check_variable = { AHGSK_tepest_a1 = 1 }
+				check_variable = { AHGSK_tepest_a1 = 2 }
+				check_variable = { AHGSK_tepest_a1 = 3 }
+			}
+		}
+		FRA = { transfer_state = 8 }
+	}
+}
+
+AHGSK_tepest_apply_agenda2 = {
+	if = {
+		limit = {
+			OR = {
+				check_variable = { AHGSK_tepest_a2 = 2 }
+				check_variable = { AHGSK_tepest_a2 = 3 }
+				check_variable = { AHGSK_tepest_a2 = 4 }
+			}
+		}
+		AHGSK_give_north_italy = yes
+		AHGSK_give_naples = yes
+		AHGSK_settle_italy_periphery = yes
+	}
+	if = {
+		limit = { check_variable = { AHGSK_tepest_a2 = 2 } }
+		if = {
+			limit = { country_exists = KVO }
+			KVO = { AHGSK_eu_join = yes }
+		}
+		if = {
+			limit = { country_exists = ROM }
+			ROM = { AHGSK_eu_join = yes }
+		}
+	}
+	if = {
+		limit = { check_variable = { AHGSK_tepest_a2 = 4 } }
+		ENG = { add_ideas = AHGSK_eu_member_subsidy }
+	}
+}
+
+AHGSK_tepest_smooth = {
+	if = {
+		limit = { NOT = { has_country_flag = AHGSK_tepest_resolved } }
+		set_country_flag = AHGSK_tepest_resolved
+		AHGSK_tepest_apply_agenda3 = yes
+		AHGSK_tepest_apply_agenda1 = yes
+		AHGSK_tepest_apply_agenda2 = yes
+		hidden_effect = {
+			news_event = { id = ahgsk_news.7 }
+		}
+		AHGSK_open_europe_focus_tree = yes
+	}
+}
+
+AHGSK_open_europe_focus_tree = {
+	if = {
+		limit = { country_exists = ENG }
+		diplomatic_relation = {
+			country = ENG
+			relation = non_aggression_pact
+			active = yes
+		}
+	}
+	complete_national_focus = AHGSK_tepest_conference
+	set_country_flag = AHGSK_tepest_resolved
+}
+
+AHGSK_eu_add_attitude_votes = {
+	if = {
+		limit = { check_variable = { GER_European_Union_attitude_VAR = 4 } }
+		add_to_variable = { global.num_of_GER_European_Union_Vote_support = AHGSK_votes }
+		set_variable = { GER_European_Union_Vote_VAR = 4 }
+	}
+	else_if = {
+		limit = { check_variable = { GER_European_Union_attitude_VAR = 3 } }
+		add_to_variable = { global.num_of_GER_European_Union_Vote_oppose = AHGSK_votes }
+		set_variable = { GER_European_Union_Vote_VAR = 3 }
+	}
+	else_if = {
+		limit = { check_variable = { GER_European_Union_attitude_VAR = 2 } }
+		add_to_variable = { global.num_of_GER_European_Union_Vote_neutrality = AHGSK_votes }
+		set_variable = { GER_European_Union_Vote_VAR = 2 }
+	}
+	else = {
+		add_to_variable = { global.num_of_GER_European_Union_Vote_nothing = AHGSK_votes }
+		set_variable = { GER_European_Union_Vote_VAR = 1 }
+	}
+	add_to_variable = { global.num_of_GER_European_Union_all_vote = AHGSK_votes }
+}
+
+# 只在本线结局写了票数之后运行。父模计票照旧，这里在每日结算里按本线规则覆写同一组全局票数。
+AHGSK_eu_recount_votes = {
+	if = {
+		limit = {
+			has_global_flag = AHGSK_tepest_eu_votes
+			has_global_flag = EU_bill_going
+		}
+		set_variable = { global.num_of_GER_European_Union_Vote_support = 0 }
+		set_variable = { global.num_of_GER_European_Union_Vote_oppose = 0 }
+		set_variable = { global.num_of_GER_European_Union_Vote_neutrality = 0 }
+		set_variable = { global.num_of_GER_European_Union_Vote_nothing = 0 }
+		set_variable = { global.num_of_GER_European_Union_all_vote = 0 }
+		set_variable = { global.num_of_GER_European_Union_half_vote = 0 }
+		for_each_scope_loop = {
+			array = global.GER_European_Union_members_array
+			if = {
+				limit = { has_variable = AHGSK_eu_votes }
+				set_temp_variable = { AHGSK_votes = AHGSK_eu_votes }
+				AHGSK_eu_add_attitude_votes = yes
+			}
+			else = {
+				set_country_flag = country_liberated_for_EU
+				add_to_variable = { global.num_of_GER_European_Union_Vote_support = 1 }
+				add_to_variable = { global.num_of_GER_European_Union_all_vote = 1 }
+				set_variable = { GER_European_Union_Vote_VAR = 4 }
+			}
+		}
+		set_variable = { global.num_of_GER_European_Union_half_vote = global.num_of_GER_European_Union_all_vote }
+		divide_variable = { global.num_of_GER_European_Union_half_vote = 2 }
+	}
+}

@@ -1,0 +1,62 @@
+add_namespace = ahgsk_news
+
+#特恩佩斯特会议
+
+##特恩佩斯特会议顺利闭幕
+news_event = {
+	id = ahgsk_news.1
+	title = ahgsk_news.1.t
+	desc = ahgsk_news.1.d
+	picture = GFX_news_event_generic_sign_treaty
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = ahgsk_news.1.a
+	}
+}
+
+##特恩佩斯特会议闭幕
+news_event = {
+	id = ahgsk_news.2
+	title = ahgsk_news.2.t
+	desc = ahgsk_news.2.d
+	picture = GFX_news_event_generic_sign_treaty
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = ahgsk_news.2.a
+	}
+}
+
+##特恩佩斯特会议破裂
+news_event = {
+	id = ahgsk_news.3
+	title = ahgsk_news.3.t
+	desc = ahgsk_news.3.d
+	picture = GFX_news_event_generic_sign_treaty
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = ahgsk_news.3.a
+	}
+}
+
+##特恩佩斯特会议结束
+news_event = {
+	id = ahgsk_news.7
+	title = ahgsk_news.7.t
+	desc = ahgsk_news.7.d
+	picture = GFX_news_event_generic_sign_treaty
+	major = yes
+	is_triggered_only = yes
+	option = {
+		name = ahgsk_news.7.a
+		if = {
+			limit = { NOT = { has_global_flag = AHGSK_tepest_end_senluo_justify } }
+			set_global_flag = AHGSK_tepest_end_senluo_justify
+			FRA = {
+				add_to_variable = { AHGSK_genesis_pol_justify = -22.14 }
+			}
+		}
+	}
+}

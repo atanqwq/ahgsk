@@ -1,0 +1,119 @@
+add_namespace = ahgsk
+add_namespace = ahgsk_news
+
+#外交
+
+##与圣杯的会谈
+country_event = {
+	id = ahgsk.30
+	title = ahgsk.30.t
+	desc = ahgsk.30.d
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.30.a
+		give_guarantee = ENG
+		ENG = {
+			give_guarantee = ROOT
+		}
+	}
+}
+
+##与古明地觉的会晤
+country_event = {
+	id = ahgsk.36
+	title = ahgsk.36.t
+	desc = ahgsk.36.d
+	picture = GFX_ahgsk_event_satori_meeting
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		set_country_flag = AHGSK_satori_meeting_fired
+	}
+	option = {
+		name = ahgsk.36.a
+		complete_national_focus = AHGSK_heed_satori
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+##魔导国突袭幻想乡
+news_event = {
+	id = ahgsk.37
+	title = ahgsk.37.t
+	desc = ahgsk.37.d
+	picture = GFX_news_ahgsk_dvl_raid
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	option = {
+		name = ahgsk.37.a
+		trigger = { tag = FRA }
+		hidden_effect = {
+			set_variable = { adorable_heart_super_event_music_button_var = 2 }
+			set_variable = { adorable_heart_super_event_var = 9002 }
+			adorable_heart_fire_super_event = yes
+		}
+	}
+	option = {
+		name = ahgsk.37.a
+		trigger = { NOT = { tag = FRA } }
+	}
+}
+
+##幻想乡入侵苏联
+country_event = {
+	id = ahgsk.52
+	title = ahgsk.52.t
+	desc = ahgsk.52.d
+	picture = GFX_report_event_generic_bombing
+	is_triggered_only = yes
+	fire_only_once = yes
+	major = yes
+	option = {
+		name = ahgsk.52.a
+		hidden_effect = {
+			set_variable = { adorable_heart_super_event_music_button_var = 2 }
+			set_variable = { adorable_heart_super_event_var = 9003 }
+			adorable_heart_fire_super_event = yes
+		}
+	}
+}
+
+##圣杯的支持
+news_event = {
+	id = ahgsk_news.6
+	title = ahgsk_news.6.t
+	desc = ahgsk_news.6.d
+	picture = GFX_news_event_generic_sign_treaty
+	major = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk_news.6.a
+		trigger = { tag = FRA }
+		custom_effect_tooltip = AHGSK_join_eng_faction_tt
+		if = {
+			limit = { ENG = { is_faction_leader = yes } }
+			ENG = { add_to_faction = ROOT }
+		}
+		else_if = {
+			limit = { ENG = { is_in_faction = yes } }
+			ENG = {
+				faction_leader = {
+					add_to_faction = ROOT
+				}
+			}
+		}
+		ENG = {
+			if = {
+				limit = { NOT = { has_idea = AHGSK_why_die_for_kmk } }
+				add_ideas = AHGSK_why_die_for_kmk
+			}
+		}
+	}
+	option = {
+		name = ahgsk_news.6.a
+		trigger = { NOT = { tag = FRA } }
+	}
+}

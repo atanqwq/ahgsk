@@ -1,0 +1,217 @@
+# 五锲战役 scripted localisation
+
+defined_text = {
+	name = AHGSK_GetFwMissionTitle
+	text = {
+		trigger = { check_variable = { AHGSK_fw_round = 1 } }
+		localization_key = AHGSK_fw_mission_title_1
+	}
+	text = {
+		trigger = { check_variable = { AHGSK_fw_round = 2 } }
+		localization_key = AHGSK_fw_mission_title_2
+	}
+	text = {
+		trigger = { check_variable = { AHGSK_fw_round = 3 } }
+		localization_key = AHGSK_fw_mission_title_3
+	}
+	text = {
+		trigger = { check_variable = { AHGSK_fw_round = 4 } }
+		localization_key = AHGSK_fw_mission_title_4
+	}
+	text = {
+		trigger = { check_variable = { AHGSK_fw_round = 5 } }
+		localization_key = AHGSK_fw_mission_title_5
+	}
+	text = {
+		localization_key = AHGSK_fw_mission_title_1
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwStanceAHq
+	text = {
+		trigger = { check_variable = { AHGSK_fw_last_a_hq = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwStanceAU1
+	text = {
+		trigger = { check_variable = { AHGSK_fw_last_a_u1 = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwStanceAU2
+	text = {
+		trigger = { check_variable = { AHGSK_fw_last_a_u2 = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwStanceBHq
+	text = {
+		trigger = { check_variable = { AHGSK_fw_last_b_hq = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwStanceBU1
+	text = {
+		trigger = { check_variable = { AHGSK_fw_last_b_u1 = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwStanceBU2
+	text = {
+		trigger = { check_variable = { AHGSK_fw_last_b_u2 = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwLastOutcome
+	text = {
+		trigger = { has_country_flag = AHGSK_fw_last_win }
+		localization_key = AHGSK_fw_outcome_win
+	}
+	text = {
+		trigger = { has_country_flag = AHGSK_fw_last_lose }
+		localization_key = AHGSK_fw_outcome_lose
+	}
+	text = {
+		localization_key = AHGSK_fw_outcome_draw
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwLastBattle
+	text = {
+		localization_key = AHGSK_fw_last_battle_line
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwLastBattleDesc
+	text = {
+		localization_key = AHGSK_fw_last_battle_table
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwRevStanceBHq
+	text = {
+		trigger = { check_variable = { AHGSK_fw_rev_b_hq = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwRevStanceBU1
+	text = {
+		trigger = { check_variable = { AHGSK_fw_rev_b_u1 = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+defined_text = {
+	name = AHGSK_GetFwRevStanceBU2
+	text = {
+		trigger = { check_variable = { AHGSK_fw_rev_b_u2 = 1 } }
+		localization_key = AHGSK_fw_stance_atk
+	}
+	text = {
+		localization_key = AHGSK_fw_stance_def
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwEnemyReveal
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_fw_reveal_enemy_hq
+			has_country_flag = AHGSK_fw_reveal_enemy_units
+		}
+		localization_key = AHGSK_fw_reveal_both_line
+	}
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_fw_reveal_enemy_hq
+			OR = {
+				has_country_flag = AHGSK_fw_reveal_enemy_u1
+				has_country_flag = AHGSK_fw_reveal_enemy_u2
+			}
+		}
+		localization_key = AHGSK_fw_reveal_hq_one_unit_line
+	}
+	text = {
+		trigger = { has_country_flag = AHGSK_fw_reveal_enemy_hq }
+		localization_key = AHGSK_fw_reveal_hq_line
+	}
+	text = {
+		trigger = { has_country_flag = AHGSK_fw_reveal_enemy_units }
+		localization_key = AHGSK_fw_reveal_units_line
+	}
+	text = {
+		localization_key = AHGSK_fw_reveal_none_line
+	}
+}
+
+defined_text = {
+	name = AHGSK_GetFwEnemyRevealDesc
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_fw_reveal_enemy_hq
+			has_country_flag = AHGSK_fw_reveal_enemy_units
+		}
+		localization_key = AHGSK_fw_reveal_both_desc
+	}
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_fw_reveal_enemy_hq
+			has_country_flag = AHGSK_fw_reveal_enemy_u1
+		}
+		localization_key = AHGSK_fw_reveal_hq_u1_desc
+	}
+	text = {
+		trigger = {
+			has_country_flag = AHGSK_fw_reveal_enemy_hq
+			has_country_flag = AHGSK_fw_reveal_enemy_u2
+		}
+		localization_key = AHGSK_fw_reveal_hq_u2_desc
+	}
+	text = {
+		trigger = { has_country_flag = AHGSK_fw_reveal_enemy_hq }
+		localization_key = AHGSK_fw_reveal_hq_desc
+	}
+	text = {
+		trigger = { has_country_flag = AHGSK_fw_reveal_enemy_units }
+		localization_key = AHGSK_fw_reveal_units_desc
+	}
+	text = {
+		localization_key = AHGSK_fw_reveal_none_line
+	}
+}

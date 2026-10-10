@@ -1,0 +1,2339 @@
+#森罗对外战争部门
+
+AHGSK_senluo_war_dept = {
+
+	##解放[FROM.GetName]
+	AHGSK_liberate_subject = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 10
+		fire_only_once = no
+		target_array = subjects
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				is_subject_of = ROOT
+				NOT = { has_autonomy_state = autonomy_AHGSK_economic_contact }
+			}
+		}
+		visible = {
+			has_country_flag = AHGSK_senluo_war_dept_unlocked
+			FROM = {
+				is_subject_of = ROOT
+				NOT = { has_autonomy_state = autonomy_AHGSK_economic_contact }
+			}
+		}
+		available = {
+			has_political_power > 9.9
+		}
+		complete_effect = {
+			set_autonomy = {
+				target = FROM
+				autonomous_state = autonomy_AHGSK_economic_contact
+			}
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##处理意大利异常分地
+	AHGSK_fix_north_italy = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		visible = { is_ai = no }
+		available = {
+			owns_state = 1003
+			owns_state = 158
+			owns_state = 838
+			owns_state = 1004
+			owns_state = 161
+			owns_state = 159
+			owns_state = 761
+			owns_state = 1092
+			owns_state = 160
+			owns_state = 759
+			owns_state = 114
+		}
+		cost = 0
+		fire_only_once = yes
+		ai_will_do = { base = 0 }
+		complete_effect = {
+			AHGSK_give_north_italy = yes
+			ITA = { AHGSK_bind_north_italy = yes }
+		}
+	}
+
+	##战略防御态势
+	AHGSK_mission_strategic_defense = {
+		icon = generic_civil_support
+		allowed = { original_tag = FRA }
+		available = { always = no }
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 150
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = DVL }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_mission_strat_def_done
+			activate_mission = AHGSK_mission_ky_rhineland
+			activate_mission = AHGSK_mission_encircle_rhine
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			set_country_flag = AHGSK_mission_strat_def_done
+			activate_mission = AHGSK_mission_ky_rhineland
+			activate_mission = AHGSK_mission_encircle_rhine
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##KY莱茵兰行动
+	AHGSK_mission_ky_rhineland = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				controls_state = 42
+				any_allied_country = { controls_state = 42 }
+				any_subject_country = { controls_state = 42 }
+			}
+			OR = {
+				controls_state = 781
+				any_allied_country = { controls_state = 781 }
+				any_subject_country = { controls_state = 781 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = DVL }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_wd_perm_dvl_3_tt
+			hidden_effect = { AHGSK_wd_add_dvl_3 = yes }
+			activate_mission = AHGSK_mission_to_bohemia
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_to_bohemia
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##包绕莱茵兰
+	AHGSK_mission_encircle_rhine = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				AND = {
+					OR = {
+						controls_state = 57
+						any_allied_country = { controls_state = 57 }
+						any_subject_country = { controls_state = 57 }
+					}
+					OR = {
+						controls_state = 55
+						any_allied_country = { controls_state = 55 }
+						any_subject_country = { controls_state = 55 }
+					}
+				}
+				AND = {
+					OR = {
+						controls_state = 57
+						any_allied_country = { controls_state = 57 }
+						any_subject_country = { controls_state = 57 }
+					}
+					OR = {
+						controls_state = 59
+						any_allied_country = { controls_state = 59 }
+						any_subject_country = { controls_state = 59 }
+					}
+				}
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = DVL }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_wd_perm_dvl_2_tt
+			hidden_effect = { AHGSK_wd_add_dvl_2 = yes }
+			activate_mission = AHGSK_mission_to_bohemia
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_hamburg
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##奔向波西米亚
+	AHGSK_mission_to_bohemia = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				controls_state = 54
+				any_allied_country = { controls_state = 54 }
+				any_subject_country = { controls_state = 54 }
+			}
+			OR = {
+				controls_state = 53
+				any_allied_country = { controls_state = 53 }
+				any_subject_country = { controls_state = 53 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = DVL }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_wd_perm_dvl_3_tt
+			hidden_effect = { AHGSK_wd_add_dvl_3 = yes }
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_berlin_started } }
+				set_country_flag = AHGSK_mission_berlin_started
+				activate_mission = AHGSK_mission_berlin
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_berlin_started } }
+				set_country_flag = AHGSK_mission_berlin_started
+				activate_mission = AHGSK_mission_berlin
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##发动汉堡-石勒苏益格战役
+	AHGSK_mission_hamburg = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = DVL }
+				DVL = { has_capitulated = yes }
+				AND = {
+					NOT = { DVL = { controls_state = 1222 } }
+					NOT = { DVL = { controls_state = 58 } }
+				}
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = DVL }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_wd_perm_dvl_2_tt
+			hidden_effect = { AHGSK_wd_add_dvl_2 = yes }
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_berlin_started } }
+				set_country_flag = AHGSK_mission_berlin_started
+				activate_mission = AHGSK_mission_berlin
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_berlin_started } }
+				set_country_flag = AHGSK_mission_berlin_started
+				activate_mission = AHGSK_mission_berlin
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##发动柏林战役
+	AHGSK_mission_berlin = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				OR = {
+					controls_state = 1163
+					any_allied_country = { controls_state = 1163 }
+					any_subject_country = { controls_state = 1163 }
+				}
+				OR = {
+					NOT = { country_exists = DVL }
+					DVL = { has_capitulated = yes }
+				}
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 90
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					1163 = {
+						CONTROLLER = {
+							NOT = { tag = FRA }
+							NOT = { tag = DVL }
+							NOT = { is_in_faction_with = FRA }
+							NOT = { is_subject_of = FRA }
+						}
+					}
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_berlin_senluo_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##夺取撒丁岛
+	AHGSK_mission_take_sardinia = {
+		icon = generic_naval_invasion
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				OR = {
+					controls_state = 114
+					any_allied_country = { controls_state = 114 }
+					any_subject_country = { controls_state = 114 }
+				}
+				OR = {
+					NOT = { country_exists = ITA }
+					ITA = { has_capitulated = yes }
+					NOT = { country_exists = ALS }
+					ALS = { has_capitulated = yes }
+				}
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ALS }
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_ita_sardinia_done
+			custom_effect_tooltip = AHGSK_wd_perm_ita_2_tt
+			hidden_effect = { AHGSK_wd_add_ita_2 = yes }
+			activate_mission = AHGSK_mission_garibaldi
+			if = {
+				limit = { has_active_mission = AHGSK_mission_raid_rome }
+				remove_mission = AHGSK_mission_raid_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			set_country_flag = AHGSK_ita_sardinia_done
+			activate_mission = AHGSK_mission_garibaldi
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##妖怪之山战役
+	AHGSK_mission_youkai_mountain = {
+		icon = generic_civil_support
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				controls_state = 158
+				any_allied_country = { controls_state = 158 }
+				any_subject_country = { controls_state = 158 }
+			}
+			OR = {
+				controls_state = 838
+				any_allied_country = { controls_state = 838 }
+				any_subject_country = { controls_state = 838 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 120
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ALS }
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_ita_youkai_done
+			custom_effect_tooltip = AHGSK_wd_perm_ita_5_tt
+			hidden_effect = { AHGSK_wd_add_ita_5 = yes }
+			activate_mission = AHGSK_mission_po_river
+			if = {
+				limit = { has_active_mission = AHGSK_mission_raid_rome }
+				remove_mission = AHGSK_mission_raid_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			set_country_flag = AHGSK_ita_youkai_done
+			custom_effect_tooltip = AHGSK_wd_perm_ita_3_tt
+			hidden_effect = { AHGSK_wd_add_ita_3 = yes }
+			activate_mission = AHGSK_mission_po_river
+			if = {
+				limit = { has_active_mission = AHGSK_mission_raid_rome }
+				remove_mission = AHGSK_mission_raid_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##KS加里波第行动
+	AHGSK_mission_garibaldi = {
+		icon = generic_naval_invasion
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				controls_state = 115
+				any_allied_country = { controls_state = 115 }
+				any_subject_country = { controls_state = 115 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ALS }
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_garibaldi_senluo_tt
+			hidden_effect = { AHGSK_wd_add_ita_2 = yes }
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_invasion_def = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_rome_started } }
+				set_country_flag = AHGSK_mission_rome_started
+				activate_mission = AHGSK_mission_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			# 文档 timeout 自指疑为笔误；与跨过波河一致：无永久加成开启罗马战役
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_rome_started } }
+				set_country_flag = AHGSK_mission_rome_started
+				activate_mission = AHGSK_mission_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##跨过波河
+	AHGSK_mission_po_river = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				controls_state = 159
+				any_allied_country = { controls_state = 159 }
+				any_subject_country = { controls_state = 159 }
+			}
+			OR = {
+				controls_state = 160
+				any_allied_country = { controls_state = 160 }
+				any_subject_country = { controls_state = 160 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ALS }
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_wd_perm_ita_3_tt
+			hidden_effect = { AHGSK_wd_add_ita_3 = yes }
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_rome_started } }
+				set_country_flag = AHGSK_mission_rome_started
+				activate_mission = AHGSK_mission_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_mission_rome_started } }
+				set_country_flag = AHGSK_mission_rome_started
+				activate_mission = AHGSK_mission_rome
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##发动罗马战役
+	AHGSK_mission_rome = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				OR = {
+					controls_state = 2
+					any_allied_country = { controls_state = 2 }
+					any_subject_country = { controls_state = 2 }
+				}
+				OR = {
+					NOT = { country_exists = ITA }
+					ITA = { has_capitulated = yes }
+					NOT = { country_exists = ALS }
+					ALS = { has_capitulated = yes }
+				}
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 90
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ALS }
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_rome_senluo_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##奇袭罗马
+	AHGSK_mission_raid_rome = {
+		icon = generic_coastal_defense
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				controls_state = 2
+				any_allied_country = { controls_state = 2 }
+				any_subject_country = { controls_state = 2 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 120
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = ITA }
+					NOT = { has_war_with = ALS }
+				}
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_raid_rome_done
+			set_country_flag = AHGSK_raid_rome_success
+			hidden_effect = { AHGSK_wd_add_ita_10 = yes }
+			custom_effect_tooltip = AHGSK_raid_rome_senluo_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_invasion_def = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_shore = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_invasion_penalty = -0.05 }
+				AHGSK_recalc_shadow_government = yes
+				if = {
+					limit = { has_active_mission = AHGSK_mission_take_sardinia }
+					remove_mission = AHGSK_mission_take_sardinia
+				}
+				if = {
+					limit = { has_active_mission = AHGSK_mission_youkai_mountain }
+					remove_mission = AHGSK_mission_youkai_mountain
+				}
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			set_country_flag = AHGSK_raid_rome_done
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##刺向多瑙之珠
+	AHGSK_mission_danube_pearl = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = SLO }
+				SLO = { has_capitulated = yes }
+			}
+			OR = {
+				controls_state = 43
+				any_allied_country = { controls_state = 43 }
+				any_subject_country = { controls_state = 43 }
+				controls_state = 155
+				any_allied_country = { controls_state = 155 }
+				any_subject_country = { controls_state = 155 }
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = GER }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_ger_danube_done
+			custom_effect_tooltip = AHGSK_wd_perm_ger_2_tt
+			hidden_effect = { AHGSK_wd_add_ger_2 = yes }
+			custom_effect_tooltip = AHGSK_danube_senluo_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.01 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.01 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			set_country_flag = AHGSK_ger_danube_done
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##突破斯洛文尼亚
+	AHGSK_mission_break_slovenia = {
+		icon = generic_operation
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				AND = {
+					OR = {
+						controls_state = 102
+						any_allied_country = { controls_state = 102 }
+						any_subject_country = { controls_state = 102 }
+					}
+					OR = {
+						controls_state = 103
+						any_allied_country = { controls_state = 103 }
+						any_subject_country = { controls_state = 103 }
+					}
+					OR = {
+						controls_state = 488
+						any_allied_country = { controls_state = 488 }
+						any_subject_country = { controls_state = 488 }
+					}
+				}
+				AND = {
+					OR = {
+						controls_state = 102
+						any_allied_country = { controls_state = 102 }
+						any_subject_country = { controls_state = 102 }
+					}
+					OR = {
+						controls_state = 103
+						any_allied_country = { controls_state = 103 }
+						any_subject_country = { controls_state = 103 }
+					}
+				}
+			}
+		}
+		activation = { always = no }
+		cancelable = no
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = GER }
+			}
+		}
+		cancel_effect = {
+			AHGSK_war_dept_sync_temp = yes
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_ger_slovenia_done
+			custom_effect_tooltip = AHGSK_wd_perm_ger_3_tt
+			hidden_effect = { AHGSK_wd_add_ger_3 = yes }
+			custom_effect_tooltip = AHGSK_slovenia_senluo_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.01 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.01 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_war_dept_sync_temp = yes
+		}
+		timeout_effect = {
+			set_country_flag = AHGSK_ger_slovenia_done
+			AHGSK_war_dept_sync_temp = yes
+		}
+	}
+
+	##针对[FROM.GetName]的作战指令
+	AHGSK_wd_operation_order = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		cost = 0
+		fire_only_once = yes
+		targets = { DVL ITA ALS GER ENG SOV JAP USA }
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = { has_war_with = ROOT }
+		}
+		visible = {
+			has_country_flag = AHGSK_senluo_war_dept_unlocked
+			has_war_with = FROM
+			OR = {
+				AND = {
+					FROM = { tag = DVL }
+					NOT = { has_country_flag = AHGSK_wd_started_strat }
+					NOT = { has_country_flag = AHGSK_mission_strat_def_done }
+				}
+				AND = {
+					FROM = { OR = { tag = ITA tag = ALS } }
+					NOT = { has_country_flag = AHGSK_wd_order_ita }
+				}
+				AND = {
+					FROM = { tag = GER }
+					NOT = { has_country_flag = AHGSK_wd_order_ger }
+				}
+				AND = {
+					FROM = { tag = ENG }
+					NOT = { has_country_flag = AHGSK_eng_lotus_started }
+				}
+				AND = {
+					FROM = { tag = SOV }
+					NOT = { has_country_flag = AHGSK_sov_kiev_started }
+				}
+				AND = {
+					FROM = { tag = JAP }
+					NOT = { has_country_flag = AHGSK_jap_kyushu_started }
+				}
+				AND = {
+					FROM = { tag = USA }
+					NOT = { has_country_flag = AHGSK_usa_landing_started }
+				}
+			}
+		}
+		available = {
+			command_power > 39.9
+		}
+		complete_effect = {
+			add_command_power = -40
+			AHGSK_wd_issue_operation_order = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##在伊比利亚发动政变
+	AHGSK_iberia_coup = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 100
+		days_remove = 105
+		targets = { NPT BLA MOR }
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					AND = {
+						tag = NPT
+						OR = { has_government = democratic has_government = neutrality }
+					}
+					AND = {
+						tag = BLA
+						has_government = democratic
+					}
+					AND = {
+						tag = MOR
+						OR = { has_government = democratic has_government = neutrality }
+					}
+				}
+			}
+		}
+		visible = {
+			has_country_flag = AHGSK_iberia_decisions_unlocked
+		}
+		available = {
+			has_equipment = { infantry_equipment > 999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			FROM = {
+				add_timed_idea = {
+					idea = AHGSK_iberia_coup_destab
+					days = 105
+				}
+			}
+		}
+		remove_effect = {
+			puppet = FROM
+			set_autonomy = {
+				target = FROM
+				autonomous_state = autonomy_AHGSK_economic_contact
+				freedom_level = 0.2
+			}
+		}
+	}
+
+	##颠覆伊比利亚政权
+	AHGSK_iberia_subvert = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		cost = 0
+		days_remove = 15
+		targets = { NPT ARF MOR }
+		targets_dynamic = yes
+		target_trigger = {
+			FROM = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					AND = {
+						tag = NPT
+						OR = { has_government = fascism has_government = communism }
+					}
+					AND = {
+						tag = ARF
+						OR = { has_government = fascism has_government = communism }
+					}
+					AND = {
+						tag = MOR
+						has_government = communism
+					}
+				}
+			}
+		}
+		visible = {
+			has_country_flag = AHGSK_iberia_decisions_unlocked
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = FROM
+				type = annex_everything
+			}
+		}
+	}
+
+	##在执念发动政变
+	AHGSK_pol_coup = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 100
+		fire_only_once = yes
+		days_remove = 70
+		visible = {
+			has_country_flag = AHGSK_east_wall_decisions_unlocked
+			country_exists = POL
+			POL = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = democratic
+					has_government = neutrality
+				}
+			}
+		}
+		available = {
+			has_equipment = { infantry_equipment > 999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			POL = {
+				add_timed_idea = {
+					idea = AHGSK_iberia_coup_destab
+					days = 70
+				}
+			}
+		}
+		remove_effect = {
+			puppet = POL
+			set_autonomy = {
+				target = POL
+				autonomous_state = autonomy_AHGSK_economic_contact
+				freedom_level = 0.2
+			}
+		}
+	}
+
+	##颠覆执念政权
+	AHGSK_pol_subvert = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		cost = 0
+		fire_only_once = yes
+		days_remove = 15
+		visible = {
+			has_country_flag = AHGSK_east_wall_decisions_unlocked
+			country_exists = POL
+			POL = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = POL
+				type = annex_everything
+			}
+		}
+	}
+
+	##颠覆吉斯塔特政权
+	AHGSK_bal_subvert = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		cost = 0
+		fire_only_once = yes
+		days_remove = 15
+		visible = {
+			has_country_flag = AHGSK_east_wall_decisions_unlocked
+			country_exists = BAL
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = BAL
+				type = annex_everything
+			}
+		}
+	}
+
+	##在特恩佩斯特联邦发动政变
+	AHGSK_nor_coup = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 100
+		fire_only_once = yes
+		days_remove = 70
+		visible = {
+			has_country_flag = AHGSK_nordic_decisions_unlocked
+			country_exists = NOR
+			NOR = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = democratic
+					has_government = neutrality
+				}
+			}
+		}
+		available = {
+			has_equipment = { infantry_equipment > 999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			NOR = {
+				add_timed_idea = {
+					idea = AHGSK_iberia_coup_destab
+					days = 70
+				}
+			}
+		}
+		remove_effect = {
+			puppet = NOR
+			set_autonomy = {
+				target = NOR
+				autonomous_state = autonomy_AHGSK_economic_contact
+				freedom_level = 0.2
+			}
+		}
+	}
+
+	##在瑞典发动政变
+	AHGSK_swe_coup = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 100
+		fire_only_once = yes
+		days_remove = 70
+		visible = {
+			has_country_flag = AHGSK_nordic_decisions_unlocked
+			country_exists = SWE
+			SWE = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = democratic
+					has_government = neutrality
+				}
+			}
+		}
+		available = {
+			has_equipment = { infantry_equipment > 999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			SWE = {
+				add_timed_idea = {
+					idea = AHGSK_iberia_coup_destab
+					days = 70
+				}
+			}
+		}
+		remove_effect = {
+			puppet = SWE
+			set_autonomy = {
+				target = SWE
+				autonomous_state = autonomy_AHGSK_economic_contact
+				freedom_level = 0.2
+			}
+		}
+	}
+
+	##在杜伦布发动政变
+	AHGSK_den_coup = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 100
+		fire_only_once = yes
+		days_remove = 70
+		visible = {
+			has_country_flag = AHGSK_nordic_decisions_unlocked
+			country_exists = DEN
+			DEN = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = democratic
+					has_government = neutrality
+				}
+			}
+		}
+		available = {
+			has_equipment = { infantry_equipment > 999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+			DEN = {
+				add_timed_idea = {
+					idea = AHGSK_iberia_coup_destab
+					days = 70
+				}
+			}
+		}
+		remove_effect = {
+			puppet = DEN
+			set_autonomy = {
+				target = DEN
+				autonomous_state = autonomy_AHGSK_economic_contact
+				freedom_level = 0.2
+			}
+		}
+	}
+
+	##颠覆杜伦布政权
+	AHGSK_den_subvert = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		cost = 0
+		fire_only_once = yes
+		days_remove = 15
+		visible = {
+			has_country_flag = AHGSK_nordic_decisions_unlocked
+			country_exists = DEN
+			DEN = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = DEN
+				type = annex_everything
+			}
+		}
+	}
+
+	##颠覆瑞典政权
+	AHGSK_swe_subvert = {
+		icon = generic_prepare_civil_war
+		allowed = { original_tag = FRA }
+		cost = 0
+		fire_only_once = yes
+		days_remove = 15
+		visible = {
+			has_country_flag = AHGSK_nordic_decisions_unlocked
+			country_exists = SWE
+			SWE = {
+				NOT = { is_subject_of = ROOT }
+				OR = {
+					has_government = fascism
+					has_government = communism
+				}
+			}
+		}
+		remove_effect = {
+			declare_war_on = {
+				target = SWE
+				type = annex_everything
+			}
+		}
+	}
+
+	##基辅战役
+	AHGSK_mission_sov_kiev = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 45
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 525
+				any_allied_country = { controls_province = 525 }
+				any_subject_country = { controls_province = 525 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_kiev_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 2 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 2 }
+			activate_mission = AHGSK_mission_sov_blue
+			activate_mission = AHGSK_mission_sov_sevastopol
+			AHGSK_sov_pat_bump = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -3 }
+			activate_mission = AHGSK_mission_sov_blue
+			activate_mission = AHGSK_mission_sov_sevastopol
+			AHGSK_sov_pat_bump = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##明斯克战役
+	AHGSK_mission_sov_minsk = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 45
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 11370
+				any_allied_country = { controls_province = 11370 }
+				any_subject_country = { controls_province = 11370 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_minsk_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 2 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 2 }
+			activate_mission = AHGSK_mission_sov_typhoon
+			AHGSK_sov_pat_bump = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -3 }
+			activate_mission = AHGSK_mission_sov_typhoon
+			AHGSK_sov_pat_bump = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##攻占塞瓦斯托波尔要塞
+	AHGSK_mission_sov_sevastopol = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 45
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 3686
+				any_allied_country = { controls_province = 3686 }
+				any_subject_country = { controls_province = 3686 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_sevastopol_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 2 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 2 }
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -3 }
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##KM星光台风
+	AHGSK_mission_sov_typhoon = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 120
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 6380
+				any_allied_country = { controls_province = 6380 }
+				any_subject_country = { controls_province = 6380 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_typhoon_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 5 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 5 }
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -7 }
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##CR蓝色方案
+	AHGSK_mission_sov_blue = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 120
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 3529
+				any_allied_country = { controls_province = 3529 }
+				any_subject_country = { controls_province = 3529 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_blue_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 5 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 5 }
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -7 }
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##列宁格勒战役
+	AHGSK_mission_sov_leningrad = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 120
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 3151
+				any_allied_country = { controls_province = 3151 }
+				any_subject_country = { controls_province = 3151 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_leningrad_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 5 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 5 }
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -7 }
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##夺取巴库
+	AHGSK_mission_sov_baku = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		days_mission_timeout = 120
+		is_good = yes
+		fire_only_once = yes
+		available = {
+			OR = {
+				controls_province = 7661
+				any_allied_country = { controls_province = 7661 }
+				any_subject_country = { controls_province = 7661 }
+			}
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = SOV }
+			}
+		}
+		modifier = { custom_modifier_tooltip = AHGSK_sov_baku_temp_tt }
+		complete_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = 2 }
+			add_to_variable = { AHGSK_sovwar_def_perm = 2 }
+			set_variable = { AHGSK_baku_fuel_use = -0.10 }
+			set_variable = { AHGSK_baku_fuel_cap = 0.05 }
+			set_variable = { AHGSK_baku_fuel_oil = 0.05 }
+			AHGSK_sov_baku_fuel = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		timeout_effect = {
+			add_to_variable = { AHGSK_sovwar_atk_perm = -4 }
+			set_variable = { AHGSK_baku_fuel_use = 0.05 }
+			set_variable = { AHGSK_baku_fuel_cap = -0.10 }
+			set_variable = { AHGSK_baku_fuel_oil = -0.10 }
+			AHGSK_sov_baku_fuel = yes
+			AHGSK_refresh_sovwar = yes
+		}
+		cancel_effect = { AHGSK_refresh_sovwar = yes }
+		ai_will_do = { base = 0 }
+	}
+
+	##莉莉白行动
+	AHGSK_lily_white = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 40
+		fire_only_once = yes
+		visible = {
+			has_war_with = SOV
+			date < 1943.6.1
+		}
+		available = {
+			command_power > 24
+			OR = {
+				AND = { date > 1940.2.28 date < 1940.6.1 }
+				AND = { date > 1941.2.28 date < 1941.6.1 }
+				AND = { date > 1942.2.28 date < 1942.6.1 }
+				AND = { date > 1943.2.28 date < 1943.6.1 }
+			}
+		}
+		complete_effect = {
+			add_command_power = -20
+			add_timed_idea = { idea = AHGSK_idea_lily_white days = 60 }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##蕾蒂方案
+	AHGSK_letty_plan = {
+		icon = generic_political_discourse
+		allowed = { original_tag = FRA }
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_war_with = SOV
+			date < 1943.12.1
+		}
+		available = {
+			command_power > 29
+			OR = {
+				AND = { date > 1940.9.30 date < 1940.12.1 }
+				AND = { date > 1941.9.30 date < 1941.12.1 }
+				AND = { date > 1942.9.30 date < 1942.12.1 }
+				AND = { date > 1943.9.30 date < 1943.12.1 }
+			}
+		}
+		complete_effect = {
+			add_command_power = -30
+			add_timed_idea = { idea = AHGSK_idea_letty_plan days = 60 }
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##示意索米白军起义
+	AHGSK_fin_whites = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		cost = 100
+		fire_only_once = yes
+		days_remove = 30
+		visible = {
+			OR = {
+				AND = {
+					has_war_with = FIN
+					FIN = { surrender_progress > 0.5 }
+				}
+				AND = {
+					has_war_with = SOV
+					NOT = { SOV = { controls_province = 3151 } }
+				}
+			}
+		}
+		available = {
+			country_exists = SOV
+			country_exists = FIN
+			has_equipment = { infantry_equipment > 9999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -10000
+			}
+		}
+		remove_effect = {
+			if = {
+				limit = { country_exists = FIN }
+				FIN = { AHGSK_bind_fra_puppet = yes }
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##MM命莲行动
+	AHGSK_mission_eng_lotus = {
+		icon = generic_naval
+		allowed = { original_tag = FRA }
+		available = { AHGSK_eng_core_held = yes }
+		activation = { always = no }
+		days_mission_timeout = 240
+		is_good = yes
+		fire_only_once = yes
+		modifier = {
+			custom_modifier_tooltip = AHGSK_eng_lotus_temp_tt
+		}
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = ENG }
+			}
+		}
+		complete_effect = {
+			if = { limit = { has_idea = AHGSK_eng_lotus } remove_ideas = AHGSK_eng_lotus }
+			add_to_variable = { AHGSK_wd_eng_atk_perm = 5 }
+			add_to_variable = { AHGSK_wd_eng_def_perm = 5 }
+			activate_mission = AHGSK_mission_eng_beachhead
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			if = { limit = { has_idea = AHGSK_eng_lotus } remove_ideas = AHGSK_eng_lotus }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			if = { limit = { has_idea = AHGSK_eng_lotus } remove_ideas = AHGSK_eng_lotus }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+	}
+
+	##守住滩头阵地
+	AHGSK_mission_eng_beachhead = {
+		icon = generic_fortify_the_borders
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { has_capitulated = yes }
+				126 = { AHGSK_side_holds_state = yes }
+			}
+		}
+		activation = { always = no }
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		modifier = {
+			custom_modifier_tooltip = AHGSK_eng_beachhead_temp_tt
+		}
+		complete_effect = {
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_eng_death_knell
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+	}
+
+	##敲响丧钟
+	AHGSK_mission_eng_death_knell = {
+		icon = generic_army_attack
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { has_capitulated = yes }
+				126 = { AHGSK_side_holds_state = yes }
+			}
+		}
+		activation = { always = no }
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = ENG }
+			}
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_eng_knell_temp_tt
+		}
+		complete_effect = {
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			activate_mission = AHGSK_mission_eng_scotland
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_eng_scotland
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+	}
+
+	##荡平苏格兰
+	AHGSK_mission_eng_scotland = {
+		icon = generic_army_attack
+		allowed = { original_tag = FRA }
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { has_capitulated = yes }
+				AND = {
+					121 = { AHGSK_side_holds_state = yes }
+					133 = { AHGSK_side_holds_state = yes }
+				}
+			}
+		}
+		activation = { always = no }
+		days_mission_timeout = 60
+		is_good = yes
+		fire_only_once = no
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = ENG }
+			}
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_eng_scotland_temp_tt
+		}
+		complete_effect = {
+			set_variable = { AHGSK_senluo_add = 0.01 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_eng_scotland
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+	}
+
+	##示意爱尔兰民族主义者起义
+	AHGSK_ire_rising = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		cost = 100
+		fire_only_once = yes
+		days_remove = 30
+		visible = {
+			OR = {
+				has_war_with = ENG
+				has_country_flag = AHGSK_eng_lotus_started
+			}
+		}
+		available = {
+			country_exists = ENG
+			NOT = { ENG = { is_subject_of = ROOT } }
+			AHGSK_eng_core_held = yes
+			has_equipment = { infantry_equipment > 9999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -10000
+			}
+		}
+		remove_effect = {
+			AHGSK_raise_ireland = yes
+		}
+	}
+
+	##重夺印度支那
+	AHGSK_retake_indochina = {
+		icon = generic_prepare_civil_war
+		cost = 100
+		fire_only_once = yes
+		days_remove = 15
+		visible = {
+			has_country_flag = AHGSK_sakura_decisions_unlocked
+		}
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { is_subject_of = ROOT }
+			}
+			OR = {
+				country_exists = PAW
+				country_exists = VIN
+			}
+		}
+		remove_effect = {
+			if = {
+				limit = { country_exists = PAW }
+				create_wargoal = {
+					type = annex_everything
+					target = PAW
+				}
+			}
+			if = {
+				limit = { country_exists = VIN }
+				create_wargoal = {
+					type = annex_everything
+					target = VIN
+				}
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##控制圣杯东亚自治领
+	AHGSK_control_ryu = {
+		icon = generic_prepare_civil_war
+		cost = 100
+		fire_only_once = yes
+		days_remove = 30
+		visible = {
+			has_country_flag = AHGSK_sakura_decisions_unlocked
+		}
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { is_subject_of = ROOT }
+			}
+			country_exists = RYU
+			has_equipment = { infantry_equipment > 999 }
+		}
+		complete_effect = {
+			AHGSK_pay_hcp_100 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -1000
+			}
+		}
+		remove_effect = {
+			if = {
+				limit = { country_exists = RYU }
+				RYU = { AHGSK_bind_fra_puppet = yes }
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##向国民党送去支援
+	AHGSK_arm_kmt = {
+		icon = generic_prepare_civil_war
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			has_country_flag = AHGSK_kmt_decisions_unlocked
+		}
+		available = {
+			country_exists = ROC
+			NOT = { has_war_with = ROC }
+			has_equipment = { infantry_equipment > 9999 }
+			has_equipment = { support_equipment > 499 }
+			has_equipment = { artillery_equipment > 99 }
+		}
+		complete_effect = {
+			AHGSK_supply_roc = yes
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##示意国民党发动内战
+	AHGSK_kmt_civil_war = {
+		icon = generic_prepare_civil_war
+		cost = 150
+		fire_only_once = yes
+		days_remove = 105
+		visible = {
+			has_country_flag = AHGSK_kmt_decisions_unlocked
+		}
+		available = {
+			country_exists = ROC
+			NOT = { has_war_with = ROC }
+			has_equipment = { infantry_equipment > 9999 }
+		}
+		cancel_if_not_visible = no
+		complete_effect = {
+			AHGSK_pay_hcp_150 = yes
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -10000
+			}
+			AHGSK_roc_annex_wuh = yes
+		}
+		remove_effect = {
+			AHGSK_roc_start_civil_war = yes
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##进驻世界屋脊
+	AHGSK_occupy_tibet = {
+		icon = generic_prepare_civil_war
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		visible = {
+			OR = {
+				has_completed_focus = AHGSK_crush_shenzhou
+				has_completed_focus = AHGSK_support_kmt
+			}
+		}
+		available = {
+			country_exists = TIB
+			592 = { AHGSK_side_holds_state = yes }
+			613 = { AHGSK_side_holds_state = yes }
+			650 = { AHGSK_side_holds_state = yes }
+			608 = { AHGSK_side_holds_state = yes }
+			716 = { AHGSK_side_holds_state = yes }
+		}
+		remove_effect = {
+			if = {
+				limit = { country_exists = TIB }
+				create_wargoal = {
+					type = annex_everything
+					target = TIB
+				}
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##进驻外蒙古
+	AHGSK_occupy_mongolia = {
+		icon = generic_prepare_civil_war
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		visible = {
+			OR = {
+				has_completed_focus = AHGSK_crush_shenzhou
+				has_completed_focus = AHGSK_support_kmt
+			}
+		}
+		available = {
+			country_exists = MON
+			592 = { AHGSK_side_holds_state = yes }
+			613 = { AHGSK_side_holds_state = yes }
+			650 = { AHGSK_side_holds_state = yes }
+			608 = { AHGSK_side_holds_state = yes }
+			716 = { AHGSK_side_holds_state = yes }
+		}
+		remove_effect = {
+			if = {
+				limit = { country_exists = MON }
+				create_wargoal = {
+					type = annex_everything
+					target = MON
+				}
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##进驻新疆
+	AHGSK_occupy_sinkiang = {
+		icon = generic_prepare_civil_war
+		cost = 50
+		fire_only_once = yes
+		days_remove = 30
+		visible = {
+			OR = {
+				has_completed_focus = AHGSK_crush_shenzhou
+				has_completed_focus = AHGSK_support_kmt
+			}
+		}
+		available = {
+			country_exists = SIK
+			592 = { AHGSK_side_holds_state = yes }
+			613 = { AHGSK_side_holds_state = yes }
+			650 = { AHGSK_side_holds_state = yes }
+			608 = { AHGSK_side_holds_state = yes }
+			716 = { AHGSK_side_holds_state = yes }
+		}
+		remove_effect = {
+			if = {
+				limit = { country_exists = SIK }
+				create_wargoal = {
+					type = annex_everything
+					target = SIK
+				}
+			}
+		}
+		ai_will_do = { base = 10 }
+	}
+
+	##登陆九州
+	AHGSK_mission_jap_kyushu = {
+		icon = generic_naval
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			OR = {
+				AHGSK_jap_core_held = yes
+				NOT = { country_exists = JAP }
+				JAP = { has_capitulated = yes }
+			}
+		}
+		days_mission_timeout = 240
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = JAP }
+			}
+		}
+		activation_effect = {
+			add_ideas = AHGSK_jap_kyushu
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_jap_kyushu_temp_tt
+		}
+		complete_effect = {
+			if = { limit = { has_idea = AHGSK_jap_kyushu } remove_ideas = AHGSK_jap_kyushu }
+			add_to_variable = { AHGSK_wd_jap_atk_perm = 5 }
+			add_to_variable = { AHGSK_wd_jap_def_perm = 5 }
+			activate_mission = AHGSK_mission_jap_kyoto
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			if = { limit = { has_idea = AHGSK_jap_kyushu } remove_ideas = AHGSK_jap_kyushu }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			if = { limit = { has_idea = AHGSK_jap_kyushu } remove_ideas = AHGSK_jap_kyushu }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##京都战役
+	AHGSK_mission_jap_kyoto = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			OR = {
+				AND = {
+					531 = { AHGSK_side_holds_state = yes }
+					1152 = { AHGSK_side_holds_state = yes }
+				}
+				NOT = { country_exists = JAP }
+				JAP = { has_capitulated = yes }
+			}
+		}
+		days_mission_timeout = 45
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = JAP }
+			}
+		}
+		activation_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_jap_kyoto_temp_tt
+		}
+		complete_effect = {
+			add_to_variable = { AHGSK_wd_jap_atk_perm = 8 }
+			add_to_variable = { AHGSK_wd_jap_def_perm = 8 }
+			activate_mission = AHGSK_mission_jap_ms
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_jap_ms
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##MS归乡行动
+	AHGSK_mission_jap_ms = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			OR = {
+				AND = {
+					1154 = { AHGSK_side_holds_state = yes }
+					282 = { AHGSK_side_holds_state = yes }
+					AHGSK_side_holds_province_10015 = yes
+				}
+				NOT = { country_exists = JAP }
+				JAP = { has_capitulated = yes }
+			}
+		}
+		days_mission_timeout = 45
+		fire_only_once = no
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = JAP }
+			}
+		}
+		activation_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_jap_ms_temp_tt
+		}
+		complete_effect = {
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_jap_ms
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##登陆佛罗里达
+	AHGSK_mission_usa_florida = {
+		icon = generic_naval_invasion
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			366 = { AHGSK_side_holds_state = yes }
+		}
+		days_mission_timeout = 240
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = USA }
+			}
+		}
+		activation_effect = {
+			add_ideas = AHGSK_usa_florida
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_usa_florida_temp_tt
+		}
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_usa_landing_resolved } }
+				set_country_flag = AHGSK_usa_landing_resolved
+				if = { limit = { has_idea = AHGSK_usa_florida } remove_ideas = AHGSK_usa_florida }
+				add_to_variable = { AHGSK_wd_usa_atk_perm = 5 }
+				add_to_variable = { AHGSK_wd_usa_def_perm = 5 }
+				if = { limit = { has_active_mission = AHGSK_mission_usa_ratatoskr } remove_mission = AHGSK_mission_usa_ratatoskr }
+				activate_mission = AHGSK_mission_usa_east_coast
+			}
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			if = { limit = { has_idea = AHGSK_usa_florida } remove_ideas = AHGSK_usa_florida }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			if = { limit = { has_idea = AHGSK_usa_florida } remove_ideas = AHGSK_usa_florida }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##拉塔托斯克行动
+	AHGSK_mission_usa_ratatoskr = {
+		icon = generic_naval_invasion
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			OR = {
+				358 = { AHGSK_side_holds_state = yes }
+				360 = { AHGSK_side_holds_state = yes }
+				361 = { AHGSK_side_holds_state = yes }
+			}
+		}
+		days_mission_timeout = 240
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = USA }
+			}
+		}
+		activation_effect = {
+			add_ideas = AHGSK_usa_ratatoskr
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_usa_ratatoskr_temp_tt
+		}
+		complete_effect = {
+			if = {
+				limit = { NOT = { has_country_flag = AHGSK_usa_landing_resolved } }
+				set_country_flag = AHGSK_usa_landing_resolved
+				if = { limit = { has_idea = AHGSK_usa_ratatoskr } remove_ideas = AHGSK_usa_ratatoskr }
+				add_to_variable = { AHGSK_wd_usa_atk_perm = 5 }
+				add_to_variable = { AHGSK_wd_usa_def_perm = 5 }
+				if = { limit = { has_active_mission = AHGSK_mission_usa_florida } remove_mission = AHGSK_mission_usa_florida }
+				activate_mission = AHGSK_mission_usa_east_coast
+			}
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			if = { limit = { has_idea = AHGSK_usa_ratatoskr } remove_ideas = AHGSK_usa_ratatoskr }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			if = { limit = { has_idea = AHGSK_usa_ratatoskr } remove_ideas = AHGSK_usa_ratatoskr }
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##拿下东海岸
+	AHGSK_mission_usa_east_coast = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			358 = { AHGSK_side_holds_state = yes }
+			360 = { AHGSK_side_holds_state = yes }
+			361 = { AHGSK_side_holds_state = yes }
+			362 = { AHGSK_side_holds_state = yes }
+			363 = { AHGSK_side_holds_state = yes }
+			364 = { AHGSK_side_holds_state = yes }
+			365 = { AHGSK_side_holds_state = yes }
+			366 = { AHGSK_side_holds_state = yes }
+		}
+		days_mission_timeout = 120
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = USA }
+			}
+		}
+		activation_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_usa_east_coast_temp_tt
+		}
+		complete_effect = {
+			add_to_variable = { AHGSK_wd_usa_atk_perm = 5 }
+			add_to_variable = { AHGSK_wd_usa_def_perm = 5 }
+			activate_mission = AHGSK_mission_usa_mississippi
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_usa_mississippi
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##饮马密西西比
+	AHGSK_mission_usa_mississippi = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			393 = { AHGSK_side_holds_state = yes }
+			396 = { AHGSK_side_holds_state = yes }
+			369 = { AHGSK_side_holds_state = yes }
+			371 = { AHGSK_side_holds_state = yes }
+			373 = { AHGSK_side_holds_state = yes }
+			395 = { AHGSK_side_holds_state = yes }
+			375 = { AHGSK_side_holds_state = yes }
+		}
+		days_mission_timeout = 150
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				NOT = { has_war_with = USA }
+			}
+		}
+		activation_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_usa_mississippi_temp_tt
+		}
+		complete_effect = {
+			add_to_variable = { AHGSK_wd_usa_atk_perm = 5 }
+			add_to_variable = { AHGSK_wd_usa_def_perm = 5 }
+			activate_mission = AHGSK_mission_usa_rocky
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			activate_mission = AHGSK_mission_usa_rocky
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+
+	##翻越落基山
+	AHGSK_mission_usa_rocky = {
+		icon = generic_nationalism
+		allowed = { original_tag = FRA }
+		activation = { always = no }
+		available = {
+			OR = {
+				NOT = { country_exists = USA }
+				USA = { is_subject_of = ROOT }
+			}
+		}
+		days_mission_timeout = 150
+		fire_only_once = yes
+		is_good = yes
+		cancel_trigger = {
+			OR = {
+				has_capitulated = yes
+				AND = {
+					NOT = { has_war_with = USA }
+					country_exists = USA
+					NOT = { USA = { is_subject_of = ROOT } }
+				}
+			}
+		}
+		activation_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		modifier = {
+			custom_modifier_tooltip = AHGSK_usa_rocky_temp_tt
+		}
+		complete_effect = {
+			set_variable = { AHGSK_senluo_add = 0.04 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		timeout_effect = {
+			set_variable = { AHGSK_senluo_add = 0.02 }
+			AHGSK_senluo_add_army = yes
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		cancel_effect = {
+			AHGSK_refresh_war_dept_spirit = yes
+		}
+		ai_will_do = { base = 0 }
+	}
+}

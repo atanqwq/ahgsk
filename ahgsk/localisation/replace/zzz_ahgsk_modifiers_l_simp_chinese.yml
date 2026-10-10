@@ -1,0 +1,6 @@
+﻿l_simp_chinese:
+
+#修正显示
+#覆盖同目录 ahgsk_modifiers_l_simp_chinese.yml 中的同名修正
+  MODIFIER_ARMY_ORG_REGAIN: "£organization_gain_texticon 陆军组织度恢复速率"
+  MODIFIER_LOCAL_ORG_REGAIN: "£organization_gain_texticon 陆军组织度恢复速率"

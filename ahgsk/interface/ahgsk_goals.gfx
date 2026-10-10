@@ -1,0 +1,580 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_AHGSK_strike_extremists"
+		texturefile = "gfx/interface/goals/AHGSK_strike_extremists.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_strike_extremists_shine"
+		texturefile = "gfx/interface/goals/AHGSK_strike_extremists.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_strike_extremists.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_strike_extremists.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_stabilize_situation"
+		texturefile = "gfx/interface/goals/AHGSK_stabilize_situation.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_stabilize_situation_shine"
+		texturefile = "gfx/interface/goals/AHGSK_stabilize_situation.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_stabilize_situation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_stabilize_situation.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_deceive_those_in_power"
+		texturefile = "gfx/interface/goals/AHGSK_deceive_those_in_power.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_deceive_those_in_power_shine"
+		texturefile = "gfx/interface/goals/AHGSK_deceive_those_in_power.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_deceive_those_in_power.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_deceive_those_in_power.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_redefine_government"
+		texturefile = "gfx/interface/goals/AHGSK_redefine_government.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_redefine_government_shine"
+		texturefile = "gfx/interface/goals/AHGSK_redefine_government.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_redefine_government.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_redefine_government.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_cooperate_with_universities"
+		texturefile = "gfx/interface/goals/AHGSK_cooperate_with_universities.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_cooperate_with_universities_shine"
+		texturefile = "gfx/interface/goals/AHGSK_cooperate_with_universities.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_cooperate_with_universities.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_cooperate_with_universities.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_senluo_and_gensokyo_army"
+		texturefile = "gfx/interface/goals/AHGSK_senluo_and_gensokyo_army.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_senluo_and_gensokyo_army_shine"
+		texturefile = "gfx/interface/goals/AHGSK_senluo_and_gensokyo_army.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_senluo_and_gensokyo_army.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_senluo_and_gensokyo_army.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_senluo_spirit_focus"
+		texturefile = "gfx/interface/goals/AHGSK_senluo_spirit_focus.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_senluo_spirit_focus_shine"
+		texturefile = "gfx/interface/goals/AHGSK_senluo_spirit_focus.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_senluo_spirit_focus.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_senluo_spirit_focus.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_open_wedges"
+		texturefile = "gfx/interface/goals/AHGSK_open_wedges.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_open_wedges_shine"
+		texturefile = "gfx/interface/goals/AHGSK_open_wedges.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_open_wedges.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_open_wedges.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_reconvene_elections"
+		texturefile = "gfx/interface/goals/AHGSK_reconvene_elections.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_reconvene_elections_shine"
+		texturefile = "gfx/interface/goals/AHGSK_reconvene_elections.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_reconvene_elections.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_reconvene_elections.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_chief_instructor_mima"
+		texturefile = "gfx/interface/goals/AHGSK_chief_instructor_mima.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_chief_instructor_mima_shine"
+		texturefile = "gfx/interface/goals/AHGSK_chief_instructor_mima.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_chief_instructor_mima.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_chief_instructor_mima.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_special_section_alice"
+		texturefile = "gfx/interface/goals/AHGSK_special_section_alice.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_special_section_alice_shine"
+		texturefile = "gfx/interface/goals/AHGSK_special_section_alice.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_special_section_alice.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_special_section_alice.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_military_rep_yuuka"
+		texturefile = "gfx/interface/goals/AHGSK_military_rep_yuuka.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_military_rep_yuuka_shine"
+		texturefile = "gfx/interface/goals/AHGSK_military_rep_yuuka.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_military_rep_yuuka.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_military_rep_yuuka.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_divine_general_reimu"
+		texturefile = "gfx/interface/goals/AHGSK_divine_general_reimu.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_divine_general_reimu_shine"
+		texturefile = "gfx/interface/goals/AHGSK_divine_general_reimu.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_divine_general_reimu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_divine_general_reimu.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_stabilize_iberia"
+		texturefile = "gfx/interface/goals/AHGSK_stabilize_iberia.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_stabilize_iberia_shine"
+		texturefile = "gfx/interface/goals/AHGSK_stabilize_iberia.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_stabilize_iberia.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_stabilize_iberia.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_reclaim_east_wall"
+		texturefile = "gfx/interface/goals/AHGSK_reclaim_east_wall.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_reclaim_east_wall_shine"
+		texturefile = "gfx/interface/goals/AHGSK_reclaim_east_wall.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_reclaim_east_wall.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_reclaim_east_wall.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_nordic_twilight"
+		texturefile = "gfx/interface/goals/AHGSK_nordic_twilight.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_nordic_twilight_shine"
+		texturefile = "gfx/interface/goals/AHGSK_nordic_twilight.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_nordic_twilight.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_nordic_twilight.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_decode_dragon_statue"
+		texturefile = "gfx/interface/goals/AHGSK_decode_dragon_statue.dds"
+	}
+	SpriteType = {
+		name = "GFX_AHGSK_decode_dragon_statue_shine"
+		texturefile = "gfx/interface/goals/AHGSK_decode_dragon_statue.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_decode_dragon_statue.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = -90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		animation = {
+			animationmaskfile = "gfx/interface/goals/AHGSK_decode_dragon_statue.dds"
+			animationtexturefile = "gfx/interface/goals/shine_overlay.dds"
+			animationrotation = 90
+			animationlooping = no
+			animationtime = 0.75
+			animationdelay = 0
+			animationblendmode = "add"
+			animationtype = "scrolling"
+			animationrotationoffset = { x = 0 y = 0 }
+			animationtexturescale = { x = 1 y = 1 }
+		}
+		legacy_lazy_load = no
+	}
+}

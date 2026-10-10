@@ -1,0 +1,10 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_FRA_End_Icon_1"
+		textureFile = "gfx//superevent_pictures//end_ahgsk_fra.dds"
+	}
+	spriteType = {
+		name = "GFX_LIB_End_Icon_1"
+		textureFile = "gfx//superevent_pictures//end_ahgsk_lib.dds"
+	}
+}

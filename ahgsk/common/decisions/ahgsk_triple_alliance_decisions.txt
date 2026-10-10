@@ -1,0 +1,130 @@
+#幻想萌心决议组
+
+AHGSK_decisions = {
+	##确保蕾米莉亚赢下雾之湖战争
+	AHGSK_ensure_remilia_wins_misty_lake_war = {
+		icon = generic_civil_support
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			always = yes
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			KNM = {
+				add_ideas = AHGSK_feihongse_de_mingyun
+				transfer_units_fraction = {
+					target = KMK
+					size = 1
+					stockpile_ratio = 1
+					keep_unit_leaders_trigger = {
+						always = yes
+					}
+				}
+			}
+			KMK = {
+				set_country_flag = AHGSK_force_remilia_survive
+			}
+		}
+	}
+	##确保自己赢下幻想乡混战
+	AHGSK_ensure_win_gensokyo_melee = {
+		icon = generic_civil_support
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			is_debug = yes
+		}
+		available = {
+			is_debug = yes
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			add_ideas = AHGSK_zun_zaichao_ni_weixiao
+		}
+	}
+	##爆幻想乡混战
+	AHGSK_fire_gensokyo_melee = {
+		icon = generic_civil_support
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			is_debug = yes
+		}
+		available = {
+			is_debug = yes
+		}
+		fire_only_once = yes
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			AHGSK_debug_fire_gensokyo_melee = yes
+			hidden_effect = {
+				news_event = {
+					id = ahgsk.7
+				}
+			}
+		}
+	}
+	##[DEBUG]作为政府军直接赢五锲
+	AHGSK_debug_fw_win_gov = {
+		icon = generic_nationalism
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			is_debug = yes
+		}
+		available = {
+			is_debug = yes
+		}
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_fw_side_gov
+			clr_country_flag = AHGSK_fw_side_merc
+			AHGSK_fw_end_campaign = yes
+			country_event = { id = ahgsk.81 }
+		}
+	}
+	##[DEBUG]作为自由佣兵直接赢五锲
+	AHGSK_debug_fw_win_merc = {
+		icon = generic_prepare_civil_war
+		allowed = {
+			tag = FRA
+		}
+		visible = {
+			is_debug = yes
+		}
+		available = {
+			is_debug = yes
+		}
+		cost = 0
+		fire_only_once = no
+		ai_will_do = {
+			factor = 0
+		}
+		complete_effect = {
+			set_country_flag = AHGSK_fw_side_merc
+			clr_country_flag = AHGSK_fw_side_gov
+			AHGSK_fw_end_campaign = yes
+			country_event = { id = ahgsk.89 }
+		}
+	}
+}

@@ -1,0 +1,6 @@
+GRF = "countries/ahgsk_GRF.txt"
+ROG = "countries/ahgsk_ROG.txt"
+GTP = "countries/ahgsk_GTP.txt"
+YDG = "countries/ahgsk_YDG.txt"
+FGR = "countries/ahgsk_FGR.txt"
+SAR = "countries/ahgsk_SAR.txt"

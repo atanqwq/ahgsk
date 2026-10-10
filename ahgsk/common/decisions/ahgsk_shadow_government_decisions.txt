@@ -1,0 +1,200 @@
+#幻想乡影子政府决议组
+
+AHGSK_shadow_government = {
+	##宪政压力
+	AHGSK_constitutional_pressure_mission = {
+		icon = generic_civil_support
+		allowed = {
+			tag = FRA
+		}
+		available = {
+			has_completed_focus = AHGSK_reconvene_elections
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		fire_only_once = no
+		days_mission_timeout = 120
+		timeout_effect = {
+			add_political_power = -100
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
+			add_stability = -0.2
+			add_war_support = -0.1
+			activate_mission = AHGSK_constitutional_pressure_mission
+		}
+		complete_effect = {
+			add_political_power = 150
+			if = {
+				limit = {
+					NOT = { has_active_mission = AHGSK_hide_shadow_government_mission }
+				}
+				activate_mission = AHGSK_hide_shadow_government_mission
+			}
+		}
+	}
+	##genesis的要求
+	AHGSK_genesis_demand_mission = {
+		icon = generic_industry
+		allowed = {
+			tag = FRA
+		}
+		available = {
+			has_completed_focus = AHGSK_divide_genesis_functions
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		fire_only_once = no
+		days_mission_timeout = 180
+		timeout_effect = {
+			custom_effect_tooltip = AHGSK_genesis_demand_timeout_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_build = -0.1 }
+				add_to_variable = { AHGSK_genesis_pol_stability = -0.1 }
+				add_to_variable = { AHGSK_genesis_cg_policy = 0.1 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			activate_mission = AHGSK_genesis_demand_mission
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_genesis_demand_complete_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_build = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			if = {
+				limit = {
+					NOT = { has_active_mission = AHGSK_genesis_hq_plan_mission }
+				}
+				activate_mission = AHGSK_genesis_hq_plan_mission
+			}
+		}
+	}
+	##隐藏影子政府
+	AHGSK_hide_shadow_government_mission = {
+		icon = generic_civil_support
+		allowed = {
+			tag = FRA
+		}
+		available = {
+			has_completed_focus = AHGSK_deceive_those_in_power
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		fire_only_once = no
+		days_mission_timeout = 300
+		timeout_effect = {
+			add_political_power = -100
+			add_popularity = {
+				ideology = democratic
+				popularity = 0.1
+			}
+			add_stability = -0.25
+			add_war_support = -0.15
+			activate_mission = AHGSK_hide_shadow_government_mission
+		}
+		complete_effect = {
+			add_political_power = 150
+		}
+	}
+	##开启建设genesis总部计划
+	AHGSK_genesis_hq_plan_mission = {
+		icon = generic_industry
+		allowed = {
+			tag = FRA
+		}
+		available = {
+			has_completed_focus = AHGSK_genesis_and_the_desired_city
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		fire_only_once = no
+		days_mission_timeout = 480
+		timeout_effect = {
+			custom_effect_tooltip = AHGSK_genesis_hq_timeout_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = -10 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_genesis_cg_policy = 0.15 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			activate_mission = AHGSK_genesis_hq_plan_mission
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_genesis_hq_complete_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_build = 0.025 }
+				add_to_variable = { AHGSK_genesis_cg_policy = -0.025 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	##彻底解决大萧条
+	AHGSK_solve_depression_mission = {
+		icon = ger_mefo_bills
+		allowed = {
+			tag = FRA
+		}
+		available = {
+			NOT = {
+				check_variable = {
+					FRA_financial_crisis_var > 0
+				}
+			}
+			NOT = {
+				check_variable = {
+					FRA_credit_crunch_var > 0
+				}
+			}
+			NOT = {
+				check_variable = {
+					FRA_Overcapacity_var > 0
+				}
+			}
+		}
+		activation = {
+			always = no
+		}
+		is_good = no
+		fire_only_once = no
+		days_mission_timeout = 126
+		timeout_effect = {
+			add_stability = -0.1
+			custom_effect_tooltip = exincome_10_modifier_lose
+			add_to_variable = {
+				exincome_modifier = -0.1
+			}
+			custom_effect_tooltip = AHGSK_rep_sup_p5_tt
+			custom_effect_tooltip = AHGSK_rep_inf_p5_tt
+			custom_effect_tooltip = AHGSK_ill_sup_p5_tt
+			custom_effect_tooltip = AHGSK_ill_inf_p5_tt
+			custom_effect_tooltip = AHGSK_shadow_rebalance_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			activate_mission = AHGSK_solve_depression_mission
+		}
+	}
+}

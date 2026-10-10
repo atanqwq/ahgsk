@@ -1,0 +1,1548 @@
+# 锲的开启事件链 / 五锲战役
+
+AHGSK_refresh_rising_public_awareness = {
+	if = {
+		limit = {
+			has_dynamic_modifier = { modifier = AHGSK_rising_public_awareness }
+		}
+		remove_dynamic_modifier = { modifier = AHGSK_rising_public_awareness }
+	}
+	add_dynamic_modifier = { modifier = AHGSK_rising_public_awareness }
+}
+
+AHGSK_open_wedges_retire_characters = {
+	AHGSK_clear_marisa_deputy = yes
+	if = {
+		limit = { has_character = FRA_Alice_Margatroid }
+		retire_character = FRA_Alice_Margatroid
+	}
+	if = {
+		limit = { has_character = FRA_Marisa }
+		retire_character = FRA_Marisa
+	}
+	if = {
+		limit = { has_character = KMK_Remilia }
+		retire_character = KMK_Remilia
+	}
+	if = {
+		limit = { has_character = KMK_Flandre }
+		retire_character = KMK_Flandre
+	}
+	if = {
+		limit = { has_character = KMK_Meirin }
+		retire_character = KMK_Meirin
+	}
+	if = {
+		limit = { has_character = KMK_Sakuya }
+		retire_character = KMK_Sakuya
+	}
+	if = {
+		limit = { has_character = KMK_Patchouli }
+		retire_character = KMK_Patchouli
+	}
+	if = {
+		limit = { has_character = KNM_Cirno }
+		retire_character = KNM_Cirno
+	}
+	if = {
+		limit = { has_character = KNM_Daiyousei }
+		retire_character = KNM_Daiyousei
+	}
+	if = {
+		limit = { has_character = KNM_Kijin_Seija }
+		retire_character = KNM_Kijin_Seija
+	}
+	if = {
+		limit = { has_character = FRA_Houraisan_Kaguya }
+		retire_character = FRA_Houraisan_Kaguya
+	}
+	if = {
+		limit = { has_character = FRA_Huziwara_no_Mokou }
+		retire_character = FRA_Huziwara_no_Mokou
+	}
+	if = {
+		limit = { has_character = FRA_Kamishirasawa_Keine }
+		retire_character = FRA_Kamishirasawa_Keine
+	}
+	if = {
+		limit = { has_character = FRA_Shikieiki_Yamaxanadu }
+		retire_character = FRA_Shikieiki_Yamaxanadu
+	}
+	if = {
+		limit = { has_character = FRA_Sanae }
+		retire_character = FRA_Sanae
+	}
+	if = {
+		limit = { has_character = FRA_Kanako }
+		retire_character = FRA_Kanako
+	}
+	if = {
+		limit = { has_character = FRA_Suwako }
+		retire_character = FRA_Suwako
+	}
+	if = {
+		limit = { has_character = FRA_Saigyouji_Yuyuko }
+		retire_character = FRA_Saigyouji_Yuyuko
+	}
+	if = {
+		limit = { has_character = FRA_Youmu }
+		retire_character = FRA_Youmu
+	}
+	if = {
+		limit = { has_character = FRA_Hinanawi_Tenshi }
+		retire_character = FRA_Hinanawi_Tenshi
+	}
+	if = {
+		limit = { has_character = FRA_Shizuha }
+		retire_character = FRA_Shizuha
+	}
+	if = {
+		limit = { has_character = FRA_Lilywhite }
+		retire_character = FRA_Lilywhite
+	}
+	if = {
+		limit = { has_character = FRA_Aki_Minoriko }
+		retire_character = FRA_Aki_Minoriko
+	}
+}
+
+AHGSK_open_wedges_side_common = {
+	set_country_flag = AHGSK_open_wedges_interrupted
+	if = {
+		limit = { has_idea = AHGSK_senluo_intel_expanded }
+		remove_ideas = AHGSK_senluo_intel_expanded
+	}
+	if = {
+		limit = { has_idea = AHGSK_military_committee_intel_senluo }
+		remove_ideas = AHGSK_military_committee_intel_senluo
+	}
+	if = {
+		limit = { has_idea = AHGSK_senluo_intel_unrest }
+		remove_ideas = AHGSK_senluo_intel_unrest
+	}
+	AHGSK_apply_senluo_collapsed_2 = yes
+	AHGSK_open_wedges_retire_characters = yes
+	complete_national_focus = AHGSK_open_wedges
+	uncomplete_national_focus = {
+		focus = AHGSK_open_wedges
+		uncomplete_children = no
+		refund_political_power = no
+	}
+}
+
+AHGSK_fw_start_campaign = {
+	set_country_flag = AHGSK_fw_active
+	set_variable = { AHGSK_fw_wins = 0 }
+	set_variable = { AHGSK_fw_round = 1 }
+	set_variable = { AHGSK_fw_cycle = 1 }
+	clr_country_flag = AHGSK_fw_player_locked
+	clr_country_flag = AHGSK_fw_player_attack
+	clr_country_flag = AHGSK_fw_phase_intermission
+	set_country_flag = AHGSK_fw_phase_decision
+	clr_country_flag = AHGSK_fw_has_last_result
+	clr_country_flag = AHGSK_fw_home_guard
+	clr_country_flag = AHGSK_fw_home_guard_boost
+	clr_country_flag = AHGSK_fw_conc_full
+	clr_country_flag = AHGSK_fw_conc_weak
+	clr_country_flag = AHGSK_fw_cut_active
+	clr_country_flag = AHGSK_fw_cut_used
+	clr_country_flag = AHGSK_fw_reveal_enemy_units
+	clr_country_flag = AHGSK_fw_reveal_enemy_hq
+	clr_country_flag = AHGSK_fw_reveal_enemy_u1
+	clr_country_flag = AHGSK_fw_reveal_enemy_u2
+	clr_country_flag = AHGSK_fw_round_win
+	clr_country_flag = AHGSK_fw_round_lose
+	if = {
+		limit = { has_active_mission = AHGSK_fw_phase_mission }
+		remove_mission = AHGSK_fw_phase_mission
+	}
+	activate_mission = AHGSK_fw_phase_mission
+}
+
+AHGSK_fw_end_campaign = {
+	if = {
+		limit = { has_active_mission = AHGSK_fw_phase_mission }
+		remove_mission = AHGSK_fw_phase_mission
+	}
+	clr_country_flag = AHGSK_fw_active
+	clr_country_flag = AHGSK_fw_phase_decision
+	clr_country_flag = AHGSK_fw_phase_intermission
+	clr_country_flag = AHGSK_fw_player_locked
+	clr_country_flag = AHGSK_fw_player_attack
+	clr_country_flag = AHGSK_fw_has_last_result
+	clr_country_flag = AHGSK_fw_last_win
+	clr_country_flag = AHGSK_fw_last_lose
+	clr_country_flag = AHGSK_fw_last_draw
+	clr_country_flag = AHGSK_fw_home_guard
+	clr_country_flag = AHGSK_fw_home_guard_boost
+	clr_country_flag = AHGSK_fw_conc_full
+	clr_country_flag = AHGSK_fw_conc_weak
+	clr_country_flag = AHGSK_fw_cut_active
+	clr_country_flag = AHGSK_fw_cut_used
+	clr_country_flag = AHGSK_fw_reveal_enemy_units
+	clr_country_flag = AHGSK_fw_reveal_enemy_hq
+	clr_country_flag = AHGSK_fw_reveal_enemy_u1
+	clr_country_flag = AHGSK_fw_reveal_enemy_u2
+	clr_country_flag = AHGSK_fw_round_win
+	clr_country_flag = AHGSK_fw_round_lose
+}
+
+AHGSK_fw_roll_bit = {
+	random_list = {
+		50 = { set_variable = { AHGSK_fw_roll = 1 } }
+		50 = { set_variable = { AHGSK_fw_roll = 0 } }
+	}
+}
+
+# 按 AHGSK_fw_match_mode: 0=50/50, 25, 60, 75, 80 跟 AHGSK_fw_a_hq
+AHGSK_fw_roll_ally_unit = {
+	if = {
+		limit = { check_variable = { AHGSK_fw_match_mode = 75 } }
+		if = {
+			limit = { check_variable = { AHGSK_fw_a_hq = 1 } }
+			random_list = {
+				75 = { set_variable = { AHGSK_fw_roll = 1 } }
+				25 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+		else = {
+			random_list = {
+				75 = { set_variable = { AHGSK_fw_roll = 0 } }
+				25 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_fw_match_mode = 80 } }
+		if = {
+			limit = { check_variable = { AHGSK_fw_a_hq = 1 } }
+			random_list = {
+				80 = { set_variable = { AHGSK_fw_roll = 1 } }
+				20 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+		else = {
+			random_list = {
+				80 = { set_variable = { AHGSK_fw_roll = 0 } }
+				20 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_fw_match_mode = 60 } }
+		if = {
+			limit = { check_variable = { AHGSK_fw_a_hq = 1 } }
+			random_list = {
+				60 = { set_variable = { AHGSK_fw_roll = 1 } }
+				40 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+		else = {
+			random_list = {
+				60 = { set_variable = { AHGSK_fw_roll = 0 } }
+				40 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_fw_match_mode = 25 } }
+		if = {
+			limit = { check_variable = { AHGSK_fw_a_hq = 1 } }
+			random_list = {
+				25 = { set_variable = { AHGSK_fw_roll = 1 } }
+				75 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+		else = {
+			random_list = {
+				25 = { set_variable = { AHGSK_fw_roll = 0 } }
+				75 = { AHGSK_fw_roll_bit = yes }
+			}
+		}
+	}
+	else = {
+		AHGSK_fw_roll_bit = yes
+	}
+}
+
+# 敌行动部 30% 跟敌总部
+AHGSK_fw_roll_enemy_follow_hq = {
+	if = {
+		limit = { check_variable = { AHGSK_fw_b_hq = 1 } }
+		random_list = {
+			30 = { set_variable = { AHGSK_fw_roll = 1 } }
+			70 = { AHGSK_fw_roll_bit = yes }
+		}
+	}
+	else = {
+		random_list = {
+			30 = { set_variable = { AHGSK_fw_roll = 0 } }
+			70 = { AHGSK_fw_roll_bit = yes }
+		}
+	}
+}
+
+AHGSK_fw_calc_match_mode = {
+	set_variable = { AHGSK_fw_match_mode = 0 }
+	if = {
+		limit = { has_country_flag = AHGSK_fw_conc_full }
+		set_variable = { AHGSK_fw_match_mode = 75 }
+	}
+	else_if = {
+		limit = { has_country_flag = AHGSK_fw_conc_weak }
+		set_variable = { AHGSK_fw_match_mode = 25 }
+	}
+	else_if = {
+		limit = { has_country_flag = AHGSK_fw_home_guard_boost }
+		set_variable = { AHGSK_fw_match_mode = 80 }
+	}
+	else_if = {
+		limit = { has_country_flag = AHGSK_fw_home_guard }
+		set_variable = { AHGSK_fw_match_mode = 60 }
+	}
+}
+
+AHGSK_fw_tick_help_flags = {
+	if = {
+		limit = { has_country_flag = AHGSK_fw_conc_full }
+		clr_country_flag = AHGSK_fw_conc_full
+		set_country_flag = AHGSK_fw_conc_weak
+	}
+	else_if = {
+		limit = { has_country_flag = AHGSK_fw_conc_weak }
+		clr_country_flag = AHGSK_fw_conc_weak
+	}
+	if = {
+		limit = { has_country_flag = AHGSK_fw_cut_active }
+		clr_country_flag = AHGSK_fw_cut_active
+	}
+	clr_country_flag = AHGSK_fw_reveal_enemy_units
+	clr_country_flag = AHGSK_fw_reveal_enemy_hq
+	clr_country_flag = AHGSK_fw_reveal_enemy_u1
+	clr_country_flag = AHGSK_fw_reveal_enemy_u2
+}
+
+AHGSK_fw_resolve_round = {
+	# 1) 玩家总部：已锁 / 默认守
+	if = {
+		limit = { has_country_flag = AHGSK_fw_player_locked }
+		if = {
+			limit = { has_country_flag = AHGSK_fw_player_attack }
+			set_variable = { AHGSK_fw_a_hq = 1 }
+		}
+		else = {
+			set_variable = { AHGSK_fw_a_hq = 0 }
+		}
+	}
+	else = {
+		set_variable = { AHGSK_fw_a_hq = 0 }
+	}
+
+	# 2) 己方行动部（跟势）
+	AHGSK_fw_calc_match_mode = yes
+	AHGSK_fw_roll_ally_unit = yes
+	set_variable = { AHGSK_fw_a_u1 = AHGSK_fw_roll }
+	AHGSK_fw_roll_ally_unit = yes
+	set_variable = { AHGSK_fw_a_u2 = AHGSK_fw_roll }
+
+	# 3) 敌总部
+	if = {
+		limit = { has_country_flag = AHGSK_fw_reveal_enemy_hq }
+		set_variable = { AHGSK_fw_b_hq = AHGSK_fw_rev_b_hq }
+	}
+	else = {
+		AHGSK_fw_roll_bit = yes
+		set_variable = { AHGSK_fw_b_hq = AHGSK_fw_roll }
+	}
+
+	# 4) 敌行动部
+	if = {
+		limit = { has_country_flag = AHGSK_fw_reveal_enemy_units }
+		set_variable = { AHGSK_fw_b_u1 = AHGSK_fw_rev_b_u1 }
+		set_variable = { AHGSK_fw_b_u2 = AHGSK_fw_rev_b_u2 }
+	}
+	else = {
+		if = {
+			limit = { has_country_flag = AHGSK_fw_reveal_enemy_u1 }
+			set_variable = { AHGSK_fw_b_u1 = AHGSK_fw_rev_b_u1 }
+		}
+		else_if = {
+			limit = { has_country_flag = AHGSK_fw_cut_active }
+			AHGSK_fw_roll_enemy_follow_hq = yes
+			set_variable = { AHGSK_fw_b_u1 = AHGSK_fw_roll }
+		}
+		else = {
+			AHGSK_fw_roll_bit = yes
+			set_variable = { AHGSK_fw_b_u1 = AHGSK_fw_roll }
+		}
+		if = {
+			limit = { has_country_flag = AHGSK_fw_reveal_enemy_u2 }
+			set_variable = { AHGSK_fw_b_u2 = AHGSK_fw_rev_b_u2 }
+		}
+		else_if = {
+			limit = { has_country_flag = AHGSK_fw_cut_active }
+			AHGSK_fw_roll_enemy_follow_hq = yes
+			set_variable = { AHGSK_fw_b_u2 = AHGSK_fw_roll }
+		}
+		else = {
+			AHGSK_fw_roll_bit = yes
+			set_variable = { AHGSK_fw_b_u2 = AHGSK_fw_roll }
+		}
+	}
+
+	set_variable = { AHGSK_fw_a_atk = 0 }
+	add_to_variable = { AHGSK_fw_a_atk = AHGSK_fw_a_hq }
+	add_to_variable = { AHGSK_fw_a_atk = AHGSK_fw_a_u1 }
+	add_to_variable = { AHGSK_fw_a_atk = AHGSK_fw_a_u2 }
+	set_variable = { AHGSK_fw_a_def = 3 }
+	subtract_from_variable = { AHGSK_fw_a_def = AHGSK_fw_a_atk }
+
+	set_variable = { AHGSK_fw_b_atk = 0 }
+	add_to_variable = { AHGSK_fw_b_atk = AHGSK_fw_b_hq }
+	add_to_variable = { AHGSK_fw_b_atk = AHGSK_fw_b_u1 }
+	add_to_variable = { AHGSK_fw_b_atk = AHGSK_fw_b_u2 }
+	set_variable = { AHGSK_fw_b_def = 3 }
+	subtract_from_variable = { AHGSK_fw_b_def = AHGSK_fw_b_atk }
+
+	clr_country_flag = AHGSK_fw_round_win
+	clr_country_flag = AHGSK_fw_round_lose
+
+	if = {
+		limit = {
+			check_variable = { AHGSK_fw_a_hq = AHGSK_fw_b_hq }
+		}
+		if = {
+			limit = { check_variable = { AHGSK_fw_a_hq = 1 } }
+			if = {
+				limit = { check_variable = { AHGSK_fw_a_atk > AHGSK_fw_b_atk } }
+				set_country_flag = AHGSK_fw_round_win
+			}
+			else_if = {
+				limit = { check_variable = { AHGSK_fw_a_atk < AHGSK_fw_b_atk } }
+				set_country_flag = AHGSK_fw_round_lose
+			}
+		}
+		else = {
+			if = {
+				limit = { check_variable = { AHGSK_fw_a_def > AHGSK_fw_b_def } }
+				set_country_flag = AHGSK_fw_round_win
+			}
+			else_if = {
+				limit = { check_variable = { AHGSK_fw_a_def < AHGSK_fw_b_def } }
+				set_country_flag = AHGSK_fw_round_lose
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = { check_variable = { AHGSK_fw_a_hq = 1 } }
+			if = {
+				limit = { check_variable = { AHGSK_fw_a_atk > AHGSK_fw_b_def } }
+				set_country_flag = AHGSK_fw_round_win
+			}
+			else_if = {
+				limit = { check_variable = { AHGSK_fw_a_atk < AHGSK_fw_b_def } }
+				set_country_flag = AHGSK_fw_round_lose
+			}
+		}
+		else = {
+			if = {
+				limit = { check_variable = { AHGSK_fw_b_atk > AHGSK_fw_a_def } }
+				set_country_flag = AHGSK_fw_round_lose
+			}
+			else_if = {
+				limit = { check_variable = { AHGSK_fw_b_atk < AHGSK_fw_a_def } }
+				set_country_flag = AHGSK_fw_round_win
+			}
+		}
+	}
+
+	if = {
+		limit = { has_country_flag = AHGSK_fw_round_win }
+		add_to_variable = { AHGSK_fw_wins = 1 }
+	}
+
+	set_variable = { AHGSK_fw_last_a_hq = AHGSK_fw_a_hq }
+	set_variable = { AHGSK_fw_last_a_u1 = AHGSK_fw_a_u1 }
+	set_variable = { AHGSK_fw_last_a_u2 = AHGSK_fw_a_u2 }
+	set_variable = { AHGSK_fw_last_b_hq = AHGSK_fw_b_hq }
+	set_variable = { AHGSK_fw_last_b_u1 = AHGSK_fw_b_u1 }
+	set_variable = { AHGSK_fw_last_b_u2 = AHGSK_fw_b_u2 }
+	set_variable = { AHGSK_fw_last_round = AHGSK_fw_round }
+	clr_country_flag = AHGSK_fw_last_win
+	clr_country_flag = AHGSK_fw_last_lose
+	clr_country_flag = AHGSK_fw_last_draw
+	if = {
+		limit = { has_country_flag = AHGSK_fw_round_win }
+		set_country_flag = AHGSK_fw_last_win
+	}
+	else_if = {
+		limit = { has_country_flag = AHGSK_fw_round_lose }
+		set_country_flag = AHGSK_fw_last_lose
+	}
+	else = {
+		set_country_flag = AHGSK_fw_last_draw
+	}
+	set_country_flag = AHGSK_fw_has_last_result
+
+	AHGSK_fw_tick_help_flags = yes
+}
+
+AHGSK_fw_on_phase_timeout = {
+	if = {
+		limit = { has_country_flag = AHGSK_fw_phase_decision }
+		AHGSK_fw_resolve_round = yes
+		clr_country_flag = AHGSK_fw_phase_decision
+		set_country_flag = AHGSK_fw_phase_intermission
+		clr_country_flag = AHGSK_fw_player_locked
+		clr_country_flag = AHGSK_fw_player_attack
+		add_to_variable = { AHGSK_fw_cycle = 1 }
+		activate_mission = AHGSK_fw_phase_mission
+	}
+	else = {
+		# 战斗间期结束
+		if = {
+			limit = {
+				OR = {
+					has_country_flag = AHGSK_fw_round_win
+					has_country_flag = AHGSK_fw_round_lose
+				}
+			}
+			# 决出胜负：推进或结束
+			if = {
+				limit = { check_variable = { AHGSK_fw_round > 4 } }
+				clr_country_flag = AHGSK_fw_phase_intermission
+				if = {
+					limit = { check_variable = { AHGSK_fw_wins > 2 } }
+					if = {
+						limit = { has_country_flag = AHGSK_fw_side_merc }
+						country_event = { id = ahgsk.89 }
+					}
+					else = {
+						country_event = { id = ahgsk.81 }
+					}
+				}
+				else = {
+					country_event = { id = ahgsk.82 }
+				}
+			}
+			else = {
+				add_to_variable = { AHGSK_fw_round = 1 }
+				clr_country_flag = AHGSK_fw_phase_intermission
+				set_country_flag = AHGSK_fw_phase_decision
+				clr_country_flag = AHGSK_fw_round_win
+				clr_country_flag = AHGSK_fw_round_lose
+				add_to_variable = { AHGSK_fw_cycle = 1 }
+				activate_mission = AHGSK_fw_phase_mission
+			}
+		}
+		else = {
+			# 平局：同战役再战
+			clr_country_flag = AHGSK_fw_phase_intermission
+			set_country_flag = AHGSK_fw_phase_decision
+			add_to_variable = { AHGSK_fw_cycle = 1 }
+			activate_mission = AHGSK_fw_phase_mission
+		}
+	}
+}
+
+AHGSK_fw_reveal_enemy_action_units = {
+	AHGSK_fw_roll_bit = yes
+	set_variable = { AHGSK_fw_rev_b_u1 = AHGSK_fw_roll }
+	AHGSK_fw_roll_bit = yes
+	set_variable = { AHGSK_fw_rev_b_u2 = AHGSK_fw_roll }
+	set_country_flag = AHGSK_fw_reveal_enemy_units
+}
+
+AHGSK_fw_reveal_enemy_hq_action = {
+	AHGSK_fw_roll_bit = yes
+	set_variable = { AHGSK_fw_rev_b_hq = AHGSK_fw_roll }
+	set_country_flag = AHGSK_fw_reveal_enemy_hq
+	clr_country_flag = AHGSK_fw_reveal_enemy_u1
+	clr_country_flag = AHGSK_fw_reveal_enemy_u2
+	random_list = {
+		50 = {
+			AHGSK_fw_roll_bit = yes
+			set_variable = { AHGSK_fw_rev_b_u1 = AHGSK_fw_roll }
+			set_country_flag = AHGSK_fw_reveal_enemy_u1
+		}
+		50 = {
+			AHGSK_fw_roll_bit = yes
+			set_variable = { AHGSK_fw_rev_b_u2 = AHGSK_fw_roll }
+			set_country_flag = AHGSK_fw_reveal_enemy_u2
+		}
+	}
+}
+
+AHGSK_final_judgment_restore_characters = {
+	if = {
+		limit = { NOT = { has_character = FRA_Alice_Margatroid } }
+		recruit_character = FRA_Alice_Margatroid
+	}
+	FRA_Alice_Margatroid = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Marisa } }
+		recruit_character = FRA_Marisa
+	}
+	FRA_Marisa = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KMK_Remilia } }
+		recruit_character = KMK_Remilia
+	}
+	KMK_Remilia = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KMK_Flandre } }
+		recruit_character = KMK_Flandre
+	}
+	KMK_Flandre = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KMK_Meirin } }
+		recruit_character = KMK_Meirin
+	}
+	KMK_Meirin = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KMK_Sakuya } }
+		recruit_character = KMK_Sakuya
+	}
+	KMK_Sakuya = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KMK_Patchouli } }
+		recruit_character = KMK_Patchouli
+	}
+	KMK_Patchouli = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KNM_Cirno } }
+		recruit_character = KNM_Cirno
+	}
+	KNM_Cirno = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KNM_Daiyousei } }
+		recruit_character = KNM_Daiyousei
+	}
+	KNM_Daiyousei = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = KNM_Kijin_Seija } }
+		recruit_character = KNM_Kijin_Seija
+	}
+	KNM_Kijin_Seija = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Houraisan_Kaguya } }
+		recruit_character = FRA_Houraisan_Kaguya
+	}
+	FRA_Houraisan_Kaguya = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Huziwara_no_Mokou } }
+		recruit_character = FRA_Huziwara_no_Mokou
+	}
+	FRA_Huziwara_no_Mokou = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Kamishirasawa_Keine } }
+		recruit_character = FRA_Kamishirasawa_Keine
+	}
+	FRA_Kamishirasawa_Keine = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Shikieiki_Yamaxanadu } }
+		recruit_character = FRA_Shikieiki_Yamaxanadu
+	}
+	FRA_Shikieiki_Yamaxanadu = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Sanae } }
+		recruit_character = FRA_Sanae
+	}
+	FRA_Sanae = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Kanako } }
+		recruit_character = FRA_Kanako
+	}
+	FRA_Kanako = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Suwako } }
+		recruit_character = FRA_Suwako
+	}
+	FRA_Suwako = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Saigyouji_Yuyuko } }
+		recruit_character = FRA_Saigyouji_Yuyuko
+	}
+	FRA_Saigyouji_Yuyuko = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Youmu } }
+		recruit_character = FRA_Youmu
+	}
+	FRA_Youmu = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Hinanawi_Tenshi } }
+		recruit_character = FRA_Hinanawi_Tenshi
+	}
+	FRA_Hinanawi_Tenshi = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Shizuha } }
+		recruit_character = FRA_Shizuha
+	}
+	FRA_Shizuha = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Lilywhite } }
+		recruit_character = FRA_Lilywhite
+	}
+	FRA_Lilywhite = { set_nationality = LIB }
+	if = {
+		limit = { NOT = { has_character = FRA_Aki_Minoriko } }
+		recruit_character = FRA_Aki_Minoriko
+	}
+	FRA_Aki_Minoriko = { set_nationality = LIB }
+}
+
+AHGSK_final_judgment_spawn_lib_army = {
+	division_template = {
+		name = "自由佣兵卫队"
+		is_locked = no
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+			infantry = { x = 2 y = 2 }
+		}
+		support = {
+			artillery = { x = 0 y = 0 }
+		}
+	}
+	division_template = {
+		name = "自由佣兵魔炮师"
+		is_locked = no
+		regiments = {
+			magic_assault = { x = 0 y = 0 }
+			magic_assault = { x = 0 y = 1 }
+			magic_assault = { x = 0 y = 2 }
+			magic_assault = { x = 1 y = 0 }
+			magic_assault = { x = 1 y = 1 }
+			magic_assault = { x = 1 y = 2 }
+			magic_assault = { x = 2 y = 0 }
+			magic_assault = { x = 2 y = 1 }
+			magic_assault = { x = 2 y = 2 }
+			magic_artillery = { x = 3 y = 0 }
+			magic_artillery = { x = 3 y = 1 }
+		}
+	}
+	division_template = {
+		name = "自由佣兵机械化合成旅"
+		is_locked = no
+		regiments = {
+			mechanized = { x = 0 y = 0 }
+			mechanized = { x = 0 y = 1 }
+			mechanized = { x = 0 y = 2 }
+			mechanized = { x = 0 y = 3 }
+			mechanized = { x = 1 y = 0 }
+			mechanized = { x = 1 y = 1 }
+			mechanized = { x = 1 y = 2 }
+			mechanized = { x = 1 y = 3 }
+			light_armor = { x = 2 y = 0 }
+			light_armor = { x = 2 y = 1 }
+			light_armor = { x = 2 y = 2 }
+			light_armor = { x = 3 y = 0 }
+			light_armor = { x = 3 y = 1 }
+			light_armor = { x = 3 y = 2 }
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = infantry_equipment
+		amount = 20000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = artillery_equipment
+		amount = 300
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment
+		amount = 200
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = magic_assault_equipment
+		amount = 2000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = magic_artillery_equipment
+		amount = 500
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = motorized_equipment
+		amount = 500
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = mechanized_equipment
+		amount = 3000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = light_tank_chassis_1
+		amount = 400
+		producer = FRA
+	}
+	add_manpower = 500000
+	capital_scope = {
+		for_loop_effect = {
+			start = 1
+			end = 32
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"自由佣兵卫队\" division_template = \"自由佣兵卫队\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 12
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"自由佣兵魔炮师\" division_template = \"自由佣兵魔炮师\" start_experience_factor = 0.35 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 4
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"自由佣兵机械化合成旅\" division_template = \"自由佣兵机械化合成旅\" start_experience_factor = 0.4 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+}
+
+AHGSK_final_judgment_effects = {
+	if = {
+		limit = { NOT = { country_exists = LIB } }
+		925 = { add_core_of = LIB }
+		release = LIB
+	}
+	if = {
+		limit = {
+			country_exists = LIB
+			LIB = { is_subject = yes }
+		}
+		end_puppet = LIB
+	}
+	LIB = {
+		transfer_state = 925
+		transfer_state = 34
+		transfer_state = 6
+		transfer_state = 979
+		transfer_state = 948
+		transfer_state = 741
+		transfer_state = 8
+		set_capital = { state = 925 }
+	}
+	925 = { set_demilitarized_zone = no }
+	34 = { set_demilitarized_zone = no }
+	6 = { set_demilitarized_zone = no }
+	979 = { set_demilitarized_zone = no }
+	948 = { set_demilitarized_zone = no }
+	741 = { set_demilitarized_zone = no }
+	8 = { set_demilitarized_zone = no }
+	every_state = {
+		limit = { is_core_of = FRA }
+		add_core_of = LIB
+	}
+	if = {
+		limit = { country_exists = SAF }
+		every_state = {
+			limit = { is_core_of = SAF }
+			add_core_of = LIB
+		}
+		LIB = {
+			annex_country = {
+				target = SAF
+				transfer_troops = yes
+			}
+		}
+	}
+	AHGSK_final_judgment_restore_characters = yes
+	LIB = {
+		inherit_technology = FRA
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = AHGSK_free_merc
+		set_stability = 0.5
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.6
+		}
+		if = {
+			limit = { has_character = FRA_Alice_Margatroid }
+			FRA_Alice_Margatroid = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = liberalism
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+		}
+		set_variable = { deputy_country_leader_var = token:KMK_Remilia }
+		AHGSK_final_judgment_spawn_lib_army = yes
+		if = {
+			limit = { NOT = { has_idea = AHGSK_fight_for_gensokyo } }
+			add_ideas = AHGSK_fight_for_gensokyo
+		}
+		declare_war_on = {
+			target = FRA
+			type = annex_everything
+		}
+	}
+	set_province_name = {
+		id = 516
+		name = VICTORY_POINTS_AHGSK_hongmojian
+	}
+	if = {
+		limit = { check_variable = { AHGSK_fw_wins > 4 } }
+		if = {
+			limit = { NOT = { has_idea = AHGSK_fight_for_gensokyo_5 } }
+			add_ideas = AHGSK_fight_for_gensokyo_5
+		}
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_fw_wins = 4 } }
+		if = {
+			limit = { NOT = { has_idea = AHGSK_fight_for_gensokyo } }
+			add_ideas = AHGSK_fight_for_gensokyo
+		}
+	}
+	FRA = {
+		set_country_flag = AHGSK_genesis_ending_armed
+		hidden_effect = {
+			news_event = { id = ahgsk.84 days = 2 }
+		}
+	}
+	LIB = {
+		hidden_effect = {
+			news_event = { id = ahgsk.84 days = 2 }
+		}
+	}
+}
+
+
+# 红魔舰起义（自由佣兵线）
+# 降级说明（相对设计文档）：
+# - 全球练兵 -495：仅对 FRA 及其盟友施加 build_army -495（不做 every_country）
+# - 装备：用 producer=FRA 的通用装备近似，「无法」复制玩家自定义变体
+# - 军队移交 AHM：transfer_units_fraction 近似；AHM 不存在时改为 delete_unit
+# - FRA 前线要兵/减驻军/不帮盟友守边：仅 AI 倾向，不能保证只驻接壤
+
+AHGSK_hongmojian_spawn_lib_army = {
+	division_template = {
+		name = "自由佣兵卫队"
+		is_locked = no
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+			infantry = { x = 2 y = 2 }
+			infantry = { x = 3 y = 0 }
+		}
+		support = {
+			artillery = { x = 0 y = 0 }
+		}
+	}
+	division_template = {
+		name = "自由佣兵灵装兵团"
+		is_locked = no
+		regiments = {
+			magic_assault = { x = 0 y = 0 }
+			magic_assault = { x = 0 y = 1 }
+			magic_assault = { x = 0 y = 2 }
+			magic_assault = { x = 1 y = 0 }
+			magic_assault = { x = 1 y = 1 }
+			magic_assault = { x = 1 y = 2 }
+			magic_assault = { x = 2 y = 0 }
+			magic_assault = { x = 2 y = 1 }
+			magic_assault = { x = 2 y = 2 }
+			magic_assault = { x = 3 y = 0 }
+		}
+	}
+	division_template = {
+		name = "自由佣兵机械化合成旅"
+		is_locked = no
+		regiments = {
+			mechanized = { x = 0 y = 0 }
+			mechanized = { x = 0 y = 1 }
+			mechanized = { x = 0 y = 2 }
+			mechanized = { x = 0 y = 3 }
+			mechanized = { x = 1 y = 0 }
+			mechanized = { x = 1 y = 1 }
+			mechanized = { x = 1 y = 2 }
+			mechanized = { x = 1 y = 3 }
+			light_armor = { x = 2 y = 0 }
+			light_armor = { x = 2 y = 1 }
+			light_armor = { x = 2 y = 2 }
+			light_armor = { x = 3 y = 0 }
+			light_armor = { x = 3 y = 1 }
+			light_armor = { x = 3 y = 2 }
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = infantry_equipment
+		amount = 20000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = artillery_equipment
+		amount = 300
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment
+		amount = 500
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = magic_assault_equipment
+		amount = 3000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = magic_artillery_equipment
+		amount = 900
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = mechanized_equipment
+		amount = 3000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = light_tank_chassis_1
+		amount = 400
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = strike_witches_equipment
+		amount = 1200
+		producer = FRA
+	}
+	add_manpower = 500000
+	capital_scope = {
+		for_loop_effect = {
+			start = 1
+			end = 36
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"自由佣兵卫队\" division_template = \"自由佣兵卫队\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 12
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"自由佣兵灵装兵团\" division_template = \"自由佣兵灵装兵团\" start_experience_factor = 0.35 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 4
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"自由佣兵机械化合成旅\" division_template = \"自由佣兵机械化合成旅\" start_experience_factor = 0.4 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+	if = {
+		limit = { check_variable = { AHGSK_fw_wins > 4 } }
+		add_equipment_to_stockpile = {
+			type = magic_assault_equipment
+			amount = 1000
+			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+			type = magic_artillery_equipment
+			amount = 200
+			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+			type = mechanized_equipment
+			amount = 1000
+			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+			type = light_tank_chassis_1
+			amount = 200
+			producer = FRA
+		}
+		capital_scope = {
+			for_loop_effect = {
+				start = 1
+				end = 4
+				compare = less_than_or_equals
+				add = 1
+				create_unit = {
+					division = "name = \"自由佣兵灵装兵团\" division_template = \"自由佣兵灵装兵团\" start_experience_factor = 0.35 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PREV
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+			for_loop_effect = {
+				start = 1
+				end = 2
+				compare = less_than_or_equals
+				add = 1
+				create_unit = {
+					division = "name = \"自由佣兵机械化合成旅\" division_template = \"自由佣兵机械化合成旅\" start_experience_factor = 0.4 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PREV
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { AHGSK_fw_wins = 4 } }
+		add_equipment_to_stockpile = {
+			type = magic_assault_equipment
+			amount = 1000
+			producer = FRA
+		}
+		add_equipment_to_stockpile = {
+			type = magic_artillery_equipment
+			amount = 200
+			producer = FRA
+		}
+		capital_scope = {
+			for_loop_effect = {
+				start = 1
+				end = 2
+				compare = less_than_or_equals
+				add = 1
+				create_unit = {
+					division = "name = \"自由佣兵灵装兵团\" division_template = \"自由佣兵灵装兵团\" start_experience_factor = 0.35 start_equipment_factor = 1 start_manpower_factor = 1"
+					owner = PREV
+					allow_spawning_on_enemy_provs = yes
+				}
+			}
+		}
+	}
+}
+
+AHGSK_hongmojian_spawn_fra_army = {
+	division_template = {
+		name = "共和国卫队"
+		is_locked = yes
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+		}
+		support = {
+			artillery = { x = 0 y = 0 }
+		}
+	}
+	division_template = {
+		name = "森罗特种魔炮师"
+		is_locked = yes
+		regiments = {
+			magic_assault = { x = 0 y = 0 }
+			magic_assault = { x = 0 y = 1 }
+			magic_assault = { x = 0 y = 2 }
+			magic_assault = { x = 1 y = 0 }
+			magic_assault = { x = 1 y = 1 }
+			magic_assault = { x = 1 y = 2 }
+			magic_assault = { x = 2 y = 0 }
+			magic_assault = { x = 2 y = 1 }
+			magic_assault = { x = 2 y = 2 }
+			magic_artillery = { x = 3 y = 0 }
+			magic_artillery = { x = 3 y = 1 }
+		}
+	}
+	division_template = {
+		name = "森罗机械化合成旅"
+		is_locked = yes
+		regiments = {
+			mechanized = { x = 0 y = 0 }
+			mechanized = { x = 0 y = 1 }
+			mechanized = { x = 0 y = 2 }
+			mechanized = { x = 0 y = 3 }
+			mechanized = { x = 1 y = 0 }
+			mechanized = { x = 1 y = 1 }
+			mechanized = { x = 1 y = 2 }
+			mechanized = { x = 1 y = 3 }
+			light_armor = { x = 2 y = 0 }
+			light_armor = { x = 2 y = 1 }
+			light_armor = { x = 2 y = 2 }
+			light_armor = { x = 3 y = 0 }
+			light_armor = { x = 3 y = 1 }
+			light_armor = { x = 3 y = 2 }
+		}
+	}
+	add_equipment_to_stockpile = {
+		type = infantry_equipment
+		amount = 25000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = artillery_equipment
+		amount = 500
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = support_equipment
+		amount = 500
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = magic_assault_equipment
+		amount = 4000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = magic_artillery_equipment
+		amount = 800
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = mechanized_equipment
+		amount = 4000
+		producer = FRA
+	}
+	add_equipment_to_stockpile = {
+		type = light_tank_chassis_1
+		amount = 600
+		producer = FRA
+	}
+	add_manpower = 600000
+	capital_scope = {
+		for_loop_effect = {
+			start = 1
+			end = 42
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"共和国卫队\" division_template = \"共和国卫队\" start_experience_factor = 0.3 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 16
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"森罗特种魔炮师\" division_template = \"森罗特种魔炮师\" start_experience_factor = 0.35 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+		for_loop_effect = {
+			start = 1
+			end = 8
+			compare = less_than_or_equals
+			add = 1
+			create_unit = {
+				division = "name = \"森罗机械化合成旅\" division_template = \"森罗机械化合成旅\" start_experience_factor = 0.4 start_equipment_factor = 1 start_manpower_factor = 1"
+				owner = PREV
+				allow_spawning_on_enemy_provs = yes
+			}
+		}
+	}
+}
+
+AHGSK_hongmojian_ai_and_transfer = {
+	every_country = {
+		limit = {
+			OR = {
+				tag = FRA
+				is_in_faction_with = FRA
+				is_subject_of = FRA
+			}
+		}
+		add_ai_strategy = {
+			type = build_army
+			id = infantry
+			value = -495
+		}
+		add_ai_strategy = {
+			type = build_army
+			id = magic_assault
+			value = -495
+		}
+		add_ai_strategy = {
+			type = build_army
+			id = mechanized
+			value = -495
+		}
+	}
+	FRA = {
+		add_ai_strategy = {
+			type = front_unit_request
+			id = LIB
+			value = 200
+		}
+		add_ai_strategy = {
+			type = garrison
+			value = -100
+		}
+		add_ai_strategy = {
+			type = dont_defend_ally_borders
+			value = 200
+		}
+	}
+	if = {
+		limit = { country_exists = AHM }
+		every_country = {
+			limit = {
+				OR = {
+					tag = FRA
+					is_in_faction_with = FRA
+					is_subject_of = FRA
+				}
+			}
+			transfer_units_fraction = {
+				target = AHM
+				size = 1
+				stockpile_ratio = 0
+				keep_unit_leaders_trigger = {
+					always = yes
+				}
+			}
+		}
+	}
+	else = {
+		every_country = {
+			limit = {
+				OR = {
+					tag = FRA
+					is_in_faction_with = FRA
+					is_subject_of = FRA
+				}
+			}
+			delete_unit = {
+				disband = yes
+			}
+		}
+	}
+}
+
+AHGSK_hongmojian_uprising_effects = {
+	if = {
+		limit = { NOT = { country_exists = LIB } }
+		925 = { add_core_of = LIB }
+		release = LIB
+	}
+	if = {
+		limit = {
+			country_exists = LIB
+			LIB = { is_subject = yes }
+		}
+		end_puppet = LIB
+	}
+	LIB = {
+		transfer_state = 925
+		transfer_state = 34
+		transfer_state = 6
+		transfer_state = 979
+		transfer_state = 948
+		transfer_state = 741
+		transfer_state = 8
+		set_capital = { state = 925 }
+		set_country_flag = AHGSK_fw_side_merc
+		set_country_flag = AHGSK_fw_merc_minigame_won
+		set_country_flag = AHGSK_statue_resolve_armed
+		set_country_flag = AHGSK_freegsk_ending_armed
+		set_variable = { AHGSK_fw_wins = ROOT.AHGSK_fw_wins }
+	}
+	925 = { set_demilitarized_zone = no }
+	34 = { set_demilitarized_zone = no }
+	6 = { set_demilitarized_zone = no }
+	979 = { set_demilitarized_zone = no }
+	948 = { set_demilitarized_zone = no }
+	741 = { set_demilitarized_zone = no }
+	8 = { set_demilitarized_zone = no }
+	every_state = {
+		limit = { is_core_of = FRA }
+		add_core_of = LIB
+	}
+	if = {
+		limit = { country_exists = SAF }
+		every_state = {
+			limit = { is_core_of = SAF }
+			add_core_of = LIB
+		}
+		LIB = {
+			annex_country = {
+				target = SAF
+				transfer_troops = yes
+			}
+		}
+	}
+	AHGSK_final_judgment_restore_characters = yes
+	LIB = {
+		inherit_technology = FRA
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = AHGSK_free_merc
+		set_stability = 0.5
+		set_politics = {
+			ruling_party = democratic
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.6
+		}
+		if = {
+			limit = { has_character = FRA_Alice_Margatroid }
+			FRA_Alice_Margatroid = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = liberalism
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+		}
+		set_variable = { deputy_country_leader_var = token:KMK_Remilia }
+		AHGSK_hongmojian_spawn_lib_army = yes
+		if = {
+			limit = { NOT = { has_idea = AHGSK_fight_for_gensokyo_merc } }
+			add_ideas = AHGSK_fight_for_gensokyo_merc
+		}
+		declare_war_on = {
+			target = FRA
+			type = annex_everything
+		}
+	}
+	set_province_name = {
+		id = 516
+		name = VICTORY_POINTS_AHGSK_hongmojian
+	}
+	AHGSK_hongmojian_ai_and_transfer = yes
+	FRA = {
+		AHGSK_hongmojian_spawn_fra_army = yes
+	}
+	LIB = {
+		change_tag_from_ROOT = yes
+	}
+	LIB = {
+		set_country_flag = AHGSK_statue_resolve_armed
+		hidden_effect = {
+			news_event = { id = ahgsk.84 days = 2 }
+		}
+	}
+	FRA = {
+		hidden_effect = {
+			news_event = { id = ahgsk.84 days = 2 }
+		}
+	}
+}
+
+AHGSK_dragon_statue_resolve_effects = {
+	FRA = {
+		if = {
+			limit = {
+				has_dynamic_modifier = { modifier = AHGSK_creation_plan_spirit }
+			}
+			remove_dynamic_modifier = { modifier = AHGSK_creation_plan_spirit }
+		}
+		if = {
+			limit = { NOT = { has_idea = AHGSK_end_of_genesis_plan } }
+			add_ideas = AHGSK_end_of_genesis_plan
+		}
+		every_other_country = {
+			limit = {
+				OR = {
+					is_in_faction_with = PREV
+					is_subject_of = PREV
+				}
+			}
+			if = {
+				limit = { is_subject_of = FRA }
+				FRA = { end_puppet = PREV }
+			}
+			if = {
+				limit = { is_in_faction_with = FRA }
+				leave_faction = yes
+			}
+			if = {
+				limit = { has_war_with = LIB }
+				white_peace = LIB
+			}
+		}
+		if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = AHGSK_genesis_remnant
+		if = {
+			limit = { has_character = FRA_Shinki }
+			retire_character = FRA_Shinki
+		}
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = neutrality
+			popularity = 0.5
+		}
+		if = {
+			limit = { has_character = FRA_Mima }
+			promote_character = FRA_Mima
+		}
+		else_if = {
+			limit = { has_character = FRA_Kazami_Yuka }
+			FRA_Kazami_Yuka = {
+				add_country_leader_role = {
+					promote_leader = yes
+					country_leader = {
+						ideology = autocracy_subideology
+						expire = "1965.1.1.1"
+					}
+				}
+			}
+		}
+	}
+	LIB = {
+		drop_cosmetic_tag = yes
+		set_cosmetic_tag = AHGSK_gensokyo_republic
+		set_country_flag = AHGSK_freegsk_ending_armed
+	}
+}

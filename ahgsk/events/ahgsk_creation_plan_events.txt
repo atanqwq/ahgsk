@@ -1,0 +1,265 @@
+add_namespace = ahgsk
+
+#创世计划
+
+##罗马斗兽场一日
+country_event = {
+	id = ahgsk.53
+	title = ahgsk.53.t
+	desc = ahgsk.53.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.53.a
+		country_event = { id = ahgsk.54 days = 7 }
+	}
+}
+
+##永恒之城的传说？
+country_event = {
+	id = ahgsk.54
+	title = ahgsk.54.t
+	desc = ahgsk.54.d
+	picture = GFX_report_event_generic_ruins
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.54.a
+		country_event = { id = ahgsk.55 days = 7 }
+	}
+}
+
+##创世计划
+country_event = {
+	id = ahgsk.55
+	title = ahgsk.55.t
+	desc = ahgsk.55.d
+	picture = GFX_ahgsk_event_creation_plan
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.55.a
+		set_country_flag = AHGSK_creation_plan_branch_unlocked
+		mark_focus_tree_layout_dirty = yes
+		if = {
+			limit = {
+				NOT = { has_completed_focus = AHGSK_creation_plan }
+			}
+			complete_national_focus = AHGSK_creation_plan
+		}
+	}
+}
+
+# 创世计划国策兜底（旧存档仍可能触发）
+country_event = {
+	id = ahgsk.68
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		mark_focus_tree_layout_dirty = yes
+		if = {
+			limit = {
+				NOT = { has_completed_focus = AHGSK_creation_plan }
+			}
+			complete_national_focus = AHGSK_creation_plan
+		}
+	}
+	option = {
+		name = ahgsk.68.a
+	}
+}
+
+##锲的下落
+country_event = {
+	id = ahgsk.56
+	title = ahgsk.56.t
+	desc = ahgsk.56.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.56.a
+		custom_effect_tooltip = AHGSK_creation_plan_spirit_begin_tt
+		hidden_effect = {
+			AHGSK_begin_creation_plan_spirit = yes
+		}
+	}
+}
+
+##阿瓦隆的传说
+country_event = {
+	id = ahgsk.57
+	title = ahgsk.57.t
+	desc = ahgsk.57.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.57.a
+	}
+}
+
+##许珀耳波维亚的传说
+country_event = {
+	id = ahgsk.58
+	title = ahgsk.58.t
+	desc = ahgsk.58.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.58.a
+	}
+}
+
+##蓬莱的传说
+country_event = {
+	id = ahgsk.59
+	title = ahgsk.59.t
+	desc = ahgsk.59.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.59.a
+	}
+}
+
+##雷姆利亚的传说
+country_event = {
+	id = ahgsk.60
+	title = ahgsk.60.t
+	desc = ahgsk.60.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.60.a
+	}
+}
+
+##鞘
+country_event = {
+	id = ahgsk.61
+	title = ahgsk.61.t
+	desc = ahgsk.61.d
+	picture = GFX_ahgsk_event_discover_wedge
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.61.a
+		custom_effect_tooltip = AHGSK_cp_sheath_tt
+		hidden_effect = {
+			AHGSK_cp_add_sheath = yes
+		}
+	}
+}
+
+##古拉格暴动
+country_event = {
+	id = ahgsk.62
+	title = ahgsk.62.t
+	desc = ahgsk.62.d
+	picture = GFX_report_event_generic_riot
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.62.a
+		custom_effect_tooltip = AHGSK_cp_gulag_tt
+		hidden_effect = {
+			AHGSK_cp_gulag_effect = yes
+		}
+	}
+}
+
+##诺里尔斯克监狱之上？
+country_event = {
+	id = ahgsk.63
+	title = ahgsk.63.t
+	desc = ahgsk.63.d
+	picture = GFX_ahgsk_event_discover_wedge
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.63.a
+		custom_effect_tooltip = AHGSK_cp_norilsk_tt
+		hidden_effect = {
+			AHGSK_cp_add_norilsk = yes
+		}
+	}
+}
+
+##蓬莱仙岛的真实面目
+country_event = {
+	id = ahgsk.64
+	title = ahgsk.64.t
+	desc = ahgsk.64.d
+	picture = GFX_ahgsk_event_discover_wedge
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.64.a
+		custom_effect_tooltip = AHGSK_cp_penglai_tt
+		hidden_effect = {
+			AHGSK_cp_add_penglai = yes
+		}
+	}
+}
+
+##枫丹的传说？
+country_event = {
+	id = ahgsk.65
+	title = ahgsk.65.t
+	desc = ahgsk.65.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.65.a
+		set_country_flag = AHGSK_fontaine_legend_heard
+		if = {
+			limit = {
+				country_exists = FOT
+				NOT = { FOT = { is_subject_of = ROOT } }
+			}
+			create_wargoal = {
+				type = annex_everything
+				target = FOT
+			}
+		}
+	}
+}
+
+##枫丹之锲
+country_event = {
+	id = ahgsk.66
+	title = ahgsk.66.t
+	desc = ahgsk.66.d
+	picture = GFX_ahgsk_event_discover_wedge
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.66.a
+		custom_effect_tooltip = AHGSK_cp_fontaine_tt
+		hidden_effect = {
+			AHGSK_cp_add_fontaine = yes
+		}
+	}
+}
+
+##最后一座锲？
+country_event = {
+	id = ahgsk.67
+	title = ahgsk.67.t
+	desc = ahgsk.67.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	hidden = no
+	option = {
+		name = ahgsk.67.a
+		set_country_flag = AHGSK_last_wedge_confirmed
+	}
+}

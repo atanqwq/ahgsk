@@ -1,0 +1,32 @@
+ideas = {
+	country = {
+		AHGSK_ENG_idea_hjhj_buffed = {
+			name = ENG_idea_hjhj
+			picture = NORDIC_navy_monarchist
+			modifier = {
+				navy_max_range_factor = 0.5
+				experience_gain_navy_factor = 0.2
+				experience_gain_navy = 0.3
+				naval_speed_factor = 0.15
+				industrial_capacity_dockyard = 0.2
+				navy_capital_ship_attack_factor = 0.1
+				navy_capital_ship_defence_factor = 0.1
+				navy_screen_attack_factor = 0.05
+				navy_screen_defence_factor = -0.05
+				screening_efficiency = 0.05
+				positioning = 0.1
+				amphibious_invasion_defence = 0.2
+				custom_modifier_tooltip = ENG_tooltip_navy_fee_modifier_j02
+			}
+			research_bonus = {
+				naval_equipment = 0.2
+			}
+			on_add = {
+				add_to_variable = { navy_fee_modifier = 0.2 }
+			}
+			on_remove = {
+				add_to_variable = { navy_fee_modifier = -0.2 }
+			}
+		}
+	}
+}

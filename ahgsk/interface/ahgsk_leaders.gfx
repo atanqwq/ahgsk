@@ -1,0 +1,7 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_FRA_Kazami_Yuka"
+		texturefile = "gfx/leaders/FRA/FRA_Kazami_Yuka_political.dds"
+		transparencecheck = yes
+	}
+}

@@ -1,0 +1,5189 @@
+#!gfx:interface\generic_goals.gfx
+focus_tree = {
+	id = AHGSK_provisional_government
+	country = {
+		base = 0
+	}
+	default = no
+	continuous_focus_position = {
+		x = 50
+		y = 250
+	}
+
+	#genesis临时政府线
+	# 重组临时政府
+	focus = {
+		id = AHGSK_reorganize_provisional_government
+		icon = GFX_goal_generic_political_pressure
+		x = 20
+		y = 2
+		cost = 2
+		cancelable = no
+		ai_will_do = {
+			base = 10
+		}
+		select_effect = {
+			hidden_effect = {
+				country_event = {
+					id = ahgsk.13
+					days = 7
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+				}
+				AHGSK_enable_pc98_characters = yes
+				AHGSK_remove_political_unrest = yes
+				add_ideas = AHGSK_gensokyo_provisional_government
+			}
+		}
+	}
+
+	## 遏制幻想乡混战带来的破坏
+	focus = {
+		id = AHGSK_contain_melee_damage
+		icon = GFX_goal_generic_defence
+		prerequisite = {
+			focus = AHGSK_reorganize_provisional_government
+		}
+		relative_position_id = AHGSK_reorganize_provisional_government
+		x = -2
+		y = 1
+		cost = 3
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+				}
+				AHGSK_pay_hcp_300 = yes
+				add_ideas = AHGSK_protect_gensokyo_from_war
+				AHGSK_reduce_depression_10 = yes
+			}
+		}
+	}
+
+	## 军事重组
+	focus = {
+		id = AHGSK_military_reorganization
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_reorganize_provisional_government
+		}
+		relative_position_id = AHGSK_reorganize_provisional_government
+		x = 2
+		y = 1
+		cost = 3
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			has_character = FRA_Mima
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+				}
+				country_event = {
+					id = ahgsk.17
+				}
+			}
+		}
+	}
+
+	## 平叛战乱
+	focus = {
+		id = AHGSK_suppress_rebellion
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = AHGSK_military_reorganization
+		}
+		relative_position_id = AHGSK_military_reorganization
+		x = 0
+		y = 1
+		cost = 2
+		ai_will_do = {
+			base = 10
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = KMK }
+				KMK = { has_capitulated = yes }
+			}
+			OR = {
+				NOT = { country_exists = ROG }
+				ROG = { has_capitulated = yes }
+			}
+			OR = {
+				NOT = { country_exists = GOG }
+				GOG = { has_capitulated = yes }
+			}
+			OR = {
+				NOT = { country_exists = GRF }
+				GRF = { has_capitulated = yes }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+					NOT = { AHGSK_gensokyo_melee_enemies_gone = yes }
+				}
+				add_ideas = AHGSK_suppress_rebellion_idea
+			}
+		}
+	}
+
+	# 拉拢中立幻想乡势力
+	focus = {
+		id = AHGSK_win_over_neutral_gensokyo
+		icon = GFX_goal_generic_improve_relations
+		x = 28
+		y = 2
+		cost = 3
+		cancelable = no
+		ai_will_do = {
+			base = 10
+		}
+		select_effect = {
+			hidden_effect = {
+				country_event = {
+					id = ahgsk.15
+					days = 5
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+				}
+				country_event = {
+					id = ahgsk.16
+				}
+			}
+		}
+	}
+
+	## 稳定前敌对势力
+	focus = {
+		id = AHGSK_stabilize_former_enemies
+		icon = GFX_goal_generic_national_unity
+		prerequisite = {
+			focus = AHGSK_win_over_neutral_gensokyo
+		}
+		relative_position_id = AHGSK_win_over_neutral_gensokyo
+		x = 0
+		y = 1
+		cost = 3
+		cancelable = no
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			AHGSK_gensokyo_melee_enemies_gone = yes
+		}
+		select_effect = {
+			hidden_effect = {
+				country_event = {
+					id = ahgsk.18
+					days = 7
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+				}
+				AHGSK_stabilize_former_enemies_effect = yes
+			}
+		}
+	}
+
+	## 幻想乡再统一
+	focus = {
+		id = AHGSK_reunify_gensokyo
+		icon = GFX_FRA_Unifying_Gensokyo
+		prerequisite = {
+			focus = AHGSK_contain_melee_damage
+		}
+		prerequisite = {
+			focus = AHGSK_suppress_rebellion
+		}
+		prerequisite = {
+			focus = AHGSK_stabilize_former_enemies
+		}
+		relative_position_id = AHGSK_reorganize_provisional_government
+		x = 4
+		y = 4
+		cost = 6
+		cancelable = no
+		ai_will_do = {
+			base = 10
+		}
+		select_effect = {
+			hidden_effect = {
+				country_event = {
+					id = ahgsk.22
+				}
+				country_event = {
+					id = ahgsk.23
+					days = 7
+				}
+				country_event = {
+					id = ahgsk.24
+					days = 14
+				}
+				country_event = {
+					id = ahgsk.25
+					days = 21
+				}
+				country_event = {
+					id = ahgsk.26
+					days = 28
+				}
+				country_event = {
+					id = ahgsk.27
+					days = 35
+				}
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_debug_silent_focus }
+				}
+				AHGSK_reunify_gensokyo_effect = yes
+			}
+		}
+	}
+
+	#工业生产科研
+	# 划分genesis职能
+	focus = {
+		id = AHGSK_divide_genesis_functions
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 24
+		y = 8
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gen_inf_p15_tt
+			custom_effect_tooltip = AHGSK_divide_genesis_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 15 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_genesis_pol_eff_gain = 0.1 }
+				add_to_variable = { AHGSK_genesis_pol_eff_cap = -0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			country_event = { id = ahgsk.31 }
+		}
+	}
+
+	#大萧条
+	# 企业内工会与劳动工程队
+	focus = {
+		id = AHGSK_enterprise_union_labor_brigade
+		icon = GFX_goal_generic_production
+		x = 36
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_ill_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			add_to_variable = {
+				var = FRA_credit_crunch_var
+				value = -10
+				tooltip = FRA_credit_crunch_var_subtract10_tt
+			}
+			add_to_variable = {
+				var = FRA_Overcapacity_var
+				value = -15
+				tooltip = FRA_Overcapacity_var_subtract15_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_building_construction = {
+					type = infrastructure
+					level = 2
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	## 配给与消费指导
+	focus = {
+		id = AHGSK_rationing_consumption_guidance
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = {
+			focus = AHGSK_enterprise_union_labor_brigade
+		}
+		relative_position_id = AHGSK_enterprise_union_labor_brigade
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gen_sup_p5_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			add_to_variable = {
+				var = FRA_Overcapacity_var
+				value = -15
+				tooltip = FRA_Overcapacity_var_subtract15_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+			custom_effect_tooltip = AHGSK_genesis_cg_minus_10_tt
+			hidden_effect = {
+				add_to_variable = {
+					AHGSK_genesis_cg_policy = -0.1
+				}
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+	# 冻结投机及资本外逃
+	focus = {
+		id = AHGSK_freeze_speculation_capital_flight
+		icon = GFX_goal_generic_forceful_treaty
+		x = 40
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_to_variable = {
+				var = FRA_financial_crisis_var
+				value = -15
+				tooltip = FRA_financial_crisis_var_subtract15_tt
+			}
+			add_to_variable = {
+				var = FRA_credit_crunch_var
+				value = -10
+				tooltip = FRA_credit_crunch_var_subtract10_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+		}
+	}
+
+	## 收购人里银行
+	focus = {
+		id = AHGSK_acquire_human_village_bank
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = {
+			focus = AHGSK_freeze_speculation_capital_flight
+		}
+		relative_position_id = AHGSK_freeze_speculation_capital_flight
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gen_sup_p5_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_pay_hcp_250 = yes
+			add_to_variable = {
+				var = FRA_financial_crisis_var
+				value = -20
+				tooltip = FRA_financial_crisis_var_subtract20_tt
+			}
+			add_to_variable = {
+				var = FRA_credit_crunch_var
+				value = -15
+				tooltip = FRA_credit_crunch_var_subtract15_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+		}
+	}
+
+	# 产业定向信贷
+	focus = {
+		id = AHGSK_directed_industrial_credit
+		icon = GFX_goal_generic_construct_civ_factory
+		x = 44
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			AHGSK_pay_hcp_100 = yes
+			add_to_variable = {
+				var = FRA_financial_crisis_var
+				value = -10
+				tooltip = FRA_financial_crisis_var_subtract10_tt
+			}
+			add_to_variable = {
+				var = FRA_credit_crunch_var
+				value = -20
+				tooltip = FRA_credit_crunch_var_subtract20_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	## 关停与再分配产能
+	focus = {
+		id = AHGSK_shutdown_reallocate_capacity
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = {
+			focus = AHGSK_directed_industrial_credit
+		}
+		relative_position_id = AHGSK_directed_industrial_credit
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_to_variable = {
+				var = FRA_credit_crunch_var
+				value = -5
+				tooltip = FRA_credit_crunch_var_subtract5_tt
+			}
+			add_to_variable = {
+				var = FRA_Overcapacity_var
+				value = -20
+				tooltip = FRA_Overcapacity_var_subtract20_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+	}
+
+	## 国家采购消化库存
+	focus = {
+		id = AHGSK_state_procurement_stockpile
+		icon = GFX_goal_generic_production
+		prerequisite = {
+			focus = AHGSK_rationing_consumption_guidance
+		}
+		relative_position_id = AHGSK_rationing_consumption_guidance
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gen_sup_p5_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_pay_hcp_300 = yes
+			add_to_variable = {
+				var = FRA_Overcapacity_var
+				value = -20
+				tooltip = FRA_Overcapacity_var_subtract20_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+		}
+	}
+
+	## 强制产业卡特尔
+	focus = {
+		id = AHGSK_force_industrial_cartel
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {
+			focus = AHGSK_shutdown_reallocate_capacity
+		}
+		relative_position_id = AHGSK_shutdown_reallocate_capacity
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			AHGSK_pay_hcp_300 = yes
+			add_to_variable = {
+				var = FRA_financial_crisis_var
+				value = -10
+				tooltip = FRA_financial_crisis_var_subtract10_tt
+			}
+			add_to_variable = {
+				var = FRA_Overcapacity_var
+				value = -10
+				tooltip = FRA_Overcapacity_var_subtract10_tt
+			}
+			AHGSK_clamp_depression_vars = yes
+		}
+	}
+
+	## 宣告企业国家
+	focus = {
+		id = AHGSK_declare_corporate_state
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {
+			focus = AHGSK_state_procurement_stockpile
+		}
+		prerequisite = {
+			focus = AHGSK_acquire_human_village_bank
+		}
+		prerequisite = {
+			focus = AHGSK_force_industrial_cartel
+		}
+		relative_position_id = AHGSK_acquire_human_village_bank
+		x = 0
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			AHGSK_pay_hcp_50 = yes
+			custom_effect_tooltip = AHGSK_genesis_cg_minus_10_tt
+			custom_effect_tooltip = exincome_5_modifier_gain
+			hidden_effect = {
+				add_to_variable = {
+					AHGSK_genesis_cg_policy = -0.1
+				}
+				add_to_variable = {
+					exincome_modifier = 0.05
+				}
+				AHGSK_recalc_shadow_government = yes
+			}
+			AHGSK_clear_great_depression = yes
+		}
+	}
+
+	#genesis政治线
+	# 重新召开选举
+	focus = {
+		id = AHGSK_reconvene_elections
+		icon = GFX_AHGSK_reconvene_elections
+		x = 8
+		y = 2
+		cost = 4
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_rep_sup_p10_tt
+			custom_effect_tooltip = AHGSK_rep_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 10 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			if = {
+				limit = {
+					has_cosmetic_tag = AHGSK_FRA_genesis
+				}
+				drop_cosmetic_tag = yes
+				set_cosmetic_tag = AHGSK_FGR_genesis
+			}
+			else = {
+				drop_cosmetic_tag = yes
+				set_cosmetic_tag = AHGSK_FGR
+			}
+			if = {
+				limit = {
+					NOT = { has_character = FRA_Marisa }
+				}
+				recruit_character = FRA_Marisa
+			}
+			if = {
+				limit = { has_idea = FRA_Reimu_idea }
+				remove_ideas = FRA_Reimu_idea
+			}
+			if = {
+				limit = {
+					NOT = { has_idea = FRA_Marisa_idea }
+				}
+				add_ideas = FRA_Marisa_idea
+			}
+			set_variable = { deputy_country_leader_var = token:FRA_Marisa }
+			hidden_effect = {
+				news_event = { id = ahgsk.29 }
+			}
+		}
+	}
+
+	## 司法改革
+	focus = {
+		id = AHGSK_judicial_reform
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = {
+			focus = AHGSK_reconvene_elections
+		}
+		relative_position_id = AHGSK_reconvene_elections
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_stability = 0.1
+			custom_effect_tooltip = AHGSK_ill_sup_m10_tt
+			custom_effect_tooltip = AHGSK_ill_inf_m5_tt
+			custom_effect_tooltip = AHGSK_rep_sup_p5_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = -10 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = -5 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+	## 蒙蔽当权者
+	focus = {
+		id = AHGSK_deceive_those_in_power
+		icon = GFX_AHGSK_deceive_those_in_power
+		prerequisite = {
+			focus = AHGSK_judicial_reform
+		}
+		relative_position_id = AHGSK_judicial_reform
+		x = 0
+		y = 1
+		cost = 5
+		available = {
+			has_tech = magic_weapons2
+		}
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_rep_inf_m20_tt
+			custom_effect_tooltip = AHGSK_gen_sup_m10_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p10_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = -20 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = -10 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 10 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			country_event = { id = ahgsk.35 }
+		}
+	}
+
+	# 授权森罗特科
+	focus = {
+		id = AHGSK_authorize_senluo_special_section
+		icon = GFX_goal_generic_intelligence_exchange
+		x = 12
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p10_tt
+			custom_effect_tooltip = AHGSK_authorize_senluo_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 10 }
+				AHGSK_shift_shadow_influence = yes
+				if = {
+					limit = { NOT = { has_country_flag = AHGSK_intel_expanded_folded } }
+					add_to_variable = { AHGSK_intel_pol_manpower = -100 }
+					add_to_variable = { AHGSK_senluo_pol_garrison_dmg = -0.1 }
+					add_to_variable = { AHGSK_senluo_pol_req_garrison = 0.05 }
+					add_to_variable = { AHGSK_senluo_pol_op_detect = 0.05 }
+					add_to_variable = { AHGSK_senluo_pol_agency_def = 1 }
+					set_country_flag = AHGSK_intel_expanded_folded
+				}
+				AHGSK_fold_static_senluo_intel = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+	## 控制媒体
+	focus = {
+		id = AHGSK_control_media
+		icon = GFX_goal_generic_propaganda
+		prerequisite = {
+			focus = AHGSK_authorize_senluo_special_section
+		}
+		relative_position_id = AHGSK_authorize_senluo_special_section
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_stability = 0.1
+			add_war_support = 0.15
+			custom_effect_tooltip = AHGSK_ill_sup_m5_tt
+			custom_effect_tooltip = AHGSK_ill_inf_m5_tt
+			custom_effect_tooltip = AHGSK_rep_sup_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = -5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 4 }
+				set_variable = { AHGSK_shift_amt = -5 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+	## 向外界释放信号
+	focus = {
+		id = AHGSK_signal_abroad
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = {
+			focus = AHGSK_control_media
+		}
+		relative_position_id = AHGSK_control_media
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_rep_sup_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			custom_effect_tooltip = AHGSK_signal_abroad_opinion_tt
+			custom_effect_tooltip = AHGSK_signal_abroad_trade_tt
+			hidden_effect = {
+				every_other_country = {
+					limit = {
+						OR = {
+							has_government = democratic
+							has_government = communism
+						}
+					}
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = AHGSK_gensokyo_republic_opinion
+					}
+					ROOT = {
+						add_relation_modifier = {
+							target = PREV
+							modifier = AHGSK_gensokyo_republic_trade
+						}
+					}
+				}
+			}
+			custom_effect_tooltip = exincome_5_modifier_gain
+			hidden_effect = {
+				add_to_variable = { exincome_modifier = 0.05 }
+			}
+			country_event = { id = ahgsk.30 }
+		}
+	}
+
+	## 重新定义政府
+	focus = {
+		id = AHGSK_redefine_government
+		icon = GFX_AHGSK_redefine_government
+		prerequisite = {
+			focus = AHGSK_deceive_those_in_power
+		}
+		prerequisite = {
+			focus = AHGSK_signal_abroad
+		}
+		relative_position_id = AHGSK_deceive_those_in_power
+		x = 2
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_completed_focus = AHGSK_reunify_gensokyo
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_rep_sup_p20_tt
+			custom_effect_tooltip = AHGSK_rep_inf_m15_tt
+			custom_effect_tooltip = AHGSK_gen_sup_m20_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p10_tt
+			custom_effect_tooltip = AHGSK_sen_sup_m20_tt
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = 20 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 1 }
+				set_variable = { AHGSK_shift_amt = -15 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = -20 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 10 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -20 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+	## 基础设施建设方案
+	focus = {
+		id = AHGSK_infrastructure_plan
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = -16
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_infrastructure_plan_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_infra = 0.1 }
+				add_to_variable = { AHGSK_genesis_pol_build = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 刺激重工业发展
+	focus = {
+		id = AHGSK_stimulate_heavy_industry
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = AHGSK_infrastructure_plan }
+		relative_position_id = AHGSK_infrastructure_plan
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_stimulate_heavy_industry_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_infra = -0.1 }
+				add_to_variable = { AHGSK_genesis_pol_build = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_civ = 0.15 }
+				add_to_variable = { AHGSK_genesis_cg_policy = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 转向部分动员生产
+	focus = {
+		id = AHGSK_partial_mobilization_production
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = AHGSK_stimulate_heavy_industry }
+		relative_position_id = AHGSK_stimulate_heavy_industry
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_ideas = partial_economic_mobilisation
+			add_stability = -0.05
+			custom_effect_tooltip = AHGSK_partial_mobilization_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_infra = -0.05 }
+				add_to_variable = { AHGSK_genesis_pol_civ = -0.15 }
+				add_to_variable = { AHGSK_genesis_pol_mil = 0.15 }
+				add_to_variable = { AHGSK_genesis_cg_policy = -0.1 }
+				add_to_variable = { AHGSK_genesis_pol_build = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_factory = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_eff_gain = -0.05 }
+				add_to_variable = { AHGSK_genesis_pol_eff_cap = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 公共设施振兴署
+	focus = {
+		id = AHGSK_public_works_administration
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = -12
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_public_works_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_infra = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			30 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			18 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			19 = { add_extra_state_shared_building_slots = 2 }
+			21 = { add_extra_state_shared_building_slots = 2 }
+			20 = { add_extra_state_shared_building_slots = 2 }
+			980 = { add_extra_state_shared_building_slots = 2 }
+		}
+	}
+	## 土地利用
+	focus = {
+		id = AHGSK_land_use
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = AHGSK_public_works_administration }
+		relative_position_id = AHGSK_public_works_administration
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_land_use_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_cg_policy = -0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			33 = {
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				add_extra_state_shared_building_slots = 1
+			}
+			27 = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+			25 = {
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+				add_extra_state_shared_building_slots = 1
+			}
+		}
+	}
+	## 投资边缘地区
+	focus = {
+		id = AHGSK_invest_peripheral_regions
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = -8
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			AHGSK_pay_hcp_200 = yes
+			25 = {
+				add_dynamic_modifier = { modifier = AHGSK_genesis_investment_state }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			33 = {
+				add_dynamic_modifier = { modifier = AHGSK_genesis_investment_state }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			762 = { add_dynamic_modifier = { modifier = AHGSK_genesis_investment_state } }
+			27 = {
+				add_dynamic_modifier = { modifier = AHGSK_genesis_investment_state }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			943 = { add_dynamic_modifier = { modifier = AHGSK_genesis_investment_state } }
+			948 = { add_dynamic_modifier = { modifier = AHGSK_genesis_investment_state } }
+		}
+	}
+	## 扩建城市
+	focus = {
+		id = AHGSK_expand_cities
+		icon = GFX_goal_generic_construction
+		prerequisite = { focus = AHGSK_invest_peripheral_regions }
+		relative_position_id = AHGSK_invest_peripheral_regions
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			AHGSK_pay_hcp_250 = yes
+			16 = {
+				add_dynamic_modifier = { modifier = AHGSK_genesis_city_plan_state }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			20 = { add_dynamic_modifier = { modifier = AHGSK_genesis_city_plan_state } }
+			925 = { add_dynamic_modifier = { modifier = AHGSK_genesis_city_plan_state } }
+			980 = { add_dynamic_modifier = { modifier = AHGSK_genesis_city_plan_state } }
+			23 = { add_dynamic_modifier = { modifier = AHGSK_genesis_city_plan_state } }
+			983 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			19 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			21 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+		}
+	}
+	## 重启工厂
+	focus = {
+		id = AHGSK_restart_factories
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = -4
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			AHGSK_pay_hcp_200 = yes
+			31 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			32 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			785 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			8 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			7 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+		}
+	}
+	## 军工复合体
+	focus = {
+		id = AHGSK_military_industrial_complex
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = AHGSK_restart_factories }
+		relative_position_id = AHGSK_restart_factories
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			AHGSK_pay_hcp_200 = yes
+			custom_effect_tooltip = AHGSK_mic_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_eff_gain = -0.05 }
+				add_to_variable = { AHGSK_genesis_pol_eff_cap = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			16 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			15 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			6 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			add_tech_bonus = { name = AHGSK_industry_bonus bonus = 2 uses = 1 category = industry }
+			mio:FRA_somua_organization = { add_mio_size = 1 add_mio_funds = 200 }
+			mio:FRA_mas_organization = { add_mio_size = 1 add_mio_funds = 200 }
+			mio:FRA_fcm_organization = { add_mio_size = 1 add_mio_funds = 200 }
+			mio:Kappa_Heavy_Industries_navl = { add_mio_size = 1 add_mio_funds = 200 }
+		}
+	}
+	## 整合巨头企业
+	focus = {
+		id = AHGSK_integrate_conglomerates
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_political_power = -25
+			AHGSK_pay_hcp_100 = yes
+			custom_effect_tooltip = AHGSK_gen_inf_p5_tt
+			custom_effect_tooltip = AHGSK_integrate_conglomerates_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			mio:FRA_hotchkiss_organization = { add_mio_size = 1 }
+			mio:FRA_aeb_organization = { add_mio_size = 1 }
+			mio:FRA_levasseur_organization = { add_mio_size = 1 }
+			mio:FRA_SNCAC_organization = { add_mio_size = 1 }
+			AHGSK_transfer_industrial_concerns_15 = yes
+		}
+	}
+	## genesis股东民主
+	focus = {
+		id = AHGSK_genesis_shareholder_democracy
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = AHGSK_integrate_conglomerates }
+		relative_position_id = AHGSK_integrate_conglomerates
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_political_power = -50
+			AHGSK_pay_hcp_300 = yes
+			custom_effect_tooltip = AHGSK_gen_sup_m5_tt
+			custom_effect_tooltip = AHGSK_gen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = -5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 2 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			mio:KMK_arsenal_organization = { add_mio_funds = 400 add_mio_funds_gain_factor = 0.2 }
+			mio:Kappa_Heavy_Industries_tank = { add_mio_funds = 400 add_mio_funds_gain_factor = 0.2 }
+			mio:Wings_of_Tengu = { add_mio_funds = 400 add_mio_funds_gain_factor = 0.2 }
+			mio:KMK_messerschmitt_organization = { add_mio_funds = 400 add_mio_funds_gain_factor = 0.2 }
+		}
+	}
+	## 国际合作
+	focus = {
+		id = AHGSK_international_cooperation
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		mutually_exclusive = { focus = AHGSK_domestic_circulation }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = 4
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_ideas = free_trade
+			custom_effect_tooltip = exincome_5_modifier_gain
+			hidden_effect = { add_to_variable = { exincome_modifier = 0.05 } }
+		}
+	}
+	## 促进国内循环
+	focus = {
+		id = AHGSK_domestic_circulation
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		mutually_exclusive = { focus = AHGSK_international_cooperation }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = 8
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			add_ideas = limited_exports
+			custom_effect_tooltip = AHGSK_domestic_circulation_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_cg_policy = -0.02 }
+				add_to_variable = { AHGSK_genesis_pol_resources = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 扩建幻想乡矿场
+	focus = {
+		id = AHGSK_expand_gensokyo_mines
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = AHGSK_international_cooperation focus = AHGSK_domestic_circulation }
+		relative_position_id = AHGSK_international_cooperation
+		x = 2
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_expand_mines_tt
+			add_tech_bonus = { name = AHGSK_excavation_bonus bonus = 1 uses = 2 category = excavation_tech }
+		}
+	}
+	## 旧地狱炼油厂
+	focus = {
+		id = AHGSK_former_hell_refinery
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = AHGSK_expand_gensokyo_mines }
+		relative_position_id = AHGSK_expand_gensokyo_mines
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_hell_refinery_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_rubber = 8 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			add_tech_bonus = { name = AHGSK_synth_bonus bonus = 2 uses = 1 category = synth_resources }
+			30 = { add_resource = { type = oil amount = 10 } }
+		}
+	}
+	## 与大学合作
+	focus = {
+		id = AHGSK_cooperate_with_universities
+		icon = GFX_AHGSK_cooperate_with_universities
+		prerequisite = { focus = AHGSK_divide_genesis_functions }
+		relative_position_id = AHGSK_divide_genesis_functions
+		x = 12
+		y = 1
+		cost = 5
+		available = { has_tech = magic_weapons2 }
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			AHGSK_pay_hcp_300 = yes
+			add_research_slot = 1
+			add_tech_bonus = { name = AHGSK_electronics_bonus bonus = 1 uses = 1 category = electronics }
+		}
+	}
+	## emu与机械工程部联合科研项目
+	focus = {
+		id = AHGSK_emu_engineering_joint_research
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = AHGSK_cooperate_with_universities }
+		relative_position_id = AHGSK_cooperate_with_universities
+		x = 0
+		y = 1
+		cost = 5
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			AHGSK_pay_hcp_300 = yes
+			add_research_slot = 1
+			country_event = { id = ahgsk.32 }
+		}
+	}
+	## 奇迹工程
+	focus = {
+		id = AHGSK_miracle_engineering
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = AHGSK_emu_engineering_joint_research }
+		relative_position_id = AHGSK_emu_engineering_joint_research
+		x = 0
+		y = 1
+		cost = 6
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_miracle_engineering_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_facility = 0.1 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			add_tech_bonus = { name = AHGSK_nuclear_bonus bonus = 1 uses = 1 category = nuclear }
+			add_tech_bonus = { name = AHGSK_rocketry_bonus bonus = 1 uses = 1 category = rocketry }
+		}
+	}
+	## genesis与世界渴望之城
+	focus = {
+		id = AHGSK_genesis_and_the_desired_city
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = { focus = AHGSK_land_use }
+		prerequisite = { focus = AHGSK_expand_cities }
+		prerequisite = { focus = AHGSK_military_industrial_complex }
+		prerequisite = { focus = AHGSK_genesis_shareholder_democracy }
+		relative_position_id = AHGSK_military_industrial_complex
+		x = -2
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_desired_city_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_genesis_pol_build = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 幻想乡奇迹
+	focus = {
+		id = AHGSK_gensokyo_miracle
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = AHGSK_partial_mobilization_production }
+		prerequisite = { focus = AHGSK_genesis_and_the_desired_city }
+		prerequisite = { focus = AHGSK_former_hell_refinery }
+		prerequisite = { focus = AHGSK_miracle_engineering }
+		relative_position_id = AHGSK_genesis_and_the_desired_city
+		x = 4
+		y = 1
+		cost = 4
+		allow_branch = { has_completed_focus = AHGSK_reunify_gensokyo }
+		ai_will_do = { base = 10 }
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gensokyo_miracle_tt
+			hidden_effect = {
+				add_to_variable = { exincome_modifier = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_build = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_factory = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_eff_gain = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_eff_cap = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_retention = 0.05 }
+				add_to_variable = { AHGSK_genesis_pol_research = 0.02 }
+				add_to_variable = { AHGSK_genesis_pol_resources = 0.1 }
+				add_to_variable = { AHGSK_genesis_pol_slots = 0.05 }
+				add_to_variable = { AHGSK_genesis_pol_dockyard = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+
+	#森罗军事线
+	# 森罗与幻想乡军队
+	focus = {
+		id = AHGSK_senluo_and_gensokyo_army
+		icon = GFX_AHGSK_senluo_and_gensokyo_army
+		x = 24
+		y = 16
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			has_completed_focus = AHGSK_deceive_those_in_power
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_senluo_army_root_tt
+			army_experience = 50
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_doctrine_cost = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_mastery = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+			country_event = { id = ahgsk.38 }
+		}
+	}
+	## 总教官魅魔
+	focus = {
+		id = AHGSK_chief_instructor_mima
+		icon = GFX_AHGSK_chief_instructor_mima
+		prerequisite = {
+			focus = AHGSK_senluo_and_gensokyo_army
+		}
+		relative_position_id = AHGSK_senluo_and_gensokyo_army
+		x = -22
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p2_tt
+			custom_effect_tooltip = AHGSK_chief_instructor_mima_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 2 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_conscription = -0.005 }
+				add_to_variable = { AHGSK_senluo_pol_manpower = -2 }
+				add_to_variable = { AHGSK_senluo_pol_org = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_training = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 选择性训练法案
+	focus = {
+		id = AHGSK_improve_training_plan
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_chief_instructor_mima
+		}
+		mutually_exclusive = {
+			focus = AHGSK_expand_training_population
+		}
+		relative_position_id = AHGSK_chief_instructor_mima
+		x = -1
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_ideas = limited_conscription
+			custom_effect_tooltip = AHGSK_sen_inf_p3_tt
+			custom_effect_tooltip = AHGSK_sen_sup_m3_tt
+			custom_effect_tooltip = AHGSK_improve_training_plan_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 3 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -3 }
+				AHGSK_shift_shadow_support = yes
+				add_to_variable = { AHGSK_senluo_conscription = -0.005 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = -0.02 }
+				add_to_variable = { AHGSK_senluo_pol_training = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+				AHGSK_pay_hcp_50 = yes
+			}
+		}
+	}
+	## 扩大训练人群
+	focus = {
+		id = AHGSK_expand_training_population
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = {
+			focus = AHGSK_chief_instructor_mima
+		}
+		mutually_exclusive = {
+			focus = AHGSK_improve_training_plan
+		}
+		relative_position_id = AHGSK_chief_instructor_mima
+		x = 1
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_ideas = limited_conscription
+			custom_effect_tooltip = AHGSK_sen_inf_m3_tt
+			custom_effect_tooltip = AHGSK_sen_sup_p3_tt
+			custom_effect_tooltip = AHGSK_expand_training_population_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -3 }
+				AHGSK_shift_shadow_influence = yes
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 3 }
+				AHGSK_shift_shadow_support = yes
+				add_to_variable = { AHGSK_senluo_conscription = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_training = -0.1 }
+				add_to_variable = { AHGSK_senluo_pol_army_atk = -0.02 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = -0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 严苛训练方案
+	focus = {
+		id = AHGSK_harsh_training_plan
+		icon = GFX_goal_generic_small_arms
+		prerequisite = {
+			focus = AHGSK_improve_training_plan
+			focus = AHGSK_expand_training_population
+		}
+		mutually_exclusive = {
+			focus = AHGSK_update_training_outline
+		}
+		relative_position_id = AHGSK_improve_training_plan
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_harsh_training_plan_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_training = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_manpower = -2 }
+				add_to_variable = { AHGSK_senluo_pol_org = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = -0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 更新训练大纲
+	focus = {
+		id = AHGSK_update_training_outline
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_improve_training_plan
+			focus = AHGSK_expand_training_population
+		}
+		mutually_exclusive = {
+			focus = AHGSK_harsh_training_plan
+		}
+		relative_position_id = AHGSK_expand_training_population
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_update_training_outline_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_training = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_org = -0.02 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 针对性气候作战训练方案
+	focus = {
+		id = AHGSK_climate_combat_training
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {
+			focus = AHGSK_harsh_training_plan
+			focus = AHGSK_update_training_outline
+		}
+		relative_position_id = AHGSK_harsh_training_plan
+		x = -2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_climate_combat_training_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_cold_acclim = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_hot_acclim = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 单兵作战方案
+	focus = {
+		id = AHGSK_single_combat_training
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {
+			focus = AHGSK_harsh_training_plan
+			focus = AHGSK_update_training_outline
+		}
+		relative_position_id = AHGSK_harsh_training_plan
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_single_combat_training_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_training = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_org = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_exp_loss = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_inf_attack = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_inf_defence = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_army_speed = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+				add_equipment_bonus = {
+				name = AHGSK_infantry_reliability_bonus
+				bonus = {
+				infantry_equipment = {
+				reliability = 0.1
+				}
+				}
+				}
+			}
+		}
+	}
+	## 小队协同训练内容
+	focus = {
+		id = AHGSK_squad_coordination_training
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = AHGSK_harsh_training_plan
+			focus = AHGSK_update_training_outline
+		}
+		relative_position_id = AHGSK_harsh_training_plan
+		x = 2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_squad_coordination_training_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_combat_width = -0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 森罗精神
+	focus = {
+		id = AHGSK_senluo_spirit_focus
+		icon = GFX_AHGSK_senluo_spirit_focus
+		prerequisite = {
+			focus = AHGSK_climate_combat_training
+		}
+		prerequisite = {
+			focus = AHGSK_single_combat_training
+		}
+		prerequisite = {
+			focus = AHGSK_squad_coordination_training
+		}
+		relative_position_id = AHGSK_single_combat_training
+		x = 0
+		y = 1
+		cost = 6
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = second_weltkrieg_has_started
+				has_global_flag = second_weltkrieg_has_started
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_sup_p5_tt
+			custom_effect_tooltip = AHGSK_senluo_spirit_focus_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_support = yes
+				add_to_variable = { AHGSK_senluo_pol_org = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 特科负责人爱丽丝
+	focus = {
+		id = AHGSK_special_section_alice
+		icon = GFX_AHGSK_special_section_alice
+		prerequisite = {
+			focus = AHGSK_senluo_and_gensokyo_army
+		}
+		relative_position_id = AHGSK_senluo_and_gensokyo_army
+		x = -14
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_sup_m5_tt
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -5 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			create_intelligence_agency = {
+				name = "森罗特别行动科"
+			}
+			upgrade_intelligence_agency = upgrade_passive_defense
+			upgrade_intelligence_agency = upgrade_form_department
+		}
+	}
+	## 扩大情报部门
+	focus = {
+		id = AHGSK_expand_intelligence
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = {
+			focus = AHGSK_special_section_alice
+		}
+		relative_position_id = AHGSK_special_section_alice
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			custom_effect_tooltip = AHGSK_expand_intelligence_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_operative_slot = 2 }
+				add_to_variable = { AHGSK_senluo_pol_agency_time = -0.1 }
+				AHGSK_recalc_shadow_government = yes
+				upgrade_intelligence_agency = upgrade_training_centers
+			}
+		}
+	}
+	## 专注加密
+	focus = {
+		id = AHGSK_focus_cryptography
+		icon = GFX_goal_generic_radar
+		prerequisite = {
+			focus = AHGSK_expand_intelligence
+		}
+		relative_position_id = AHGSK_expand_intelligence
+		x = -1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			custom_effect_tooltip = AHGSK_focus_cryptography_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_crypto = 1 }
+				add_to_variable = { AHGSK_senluo_pol_civ_intel = -0.1 }
+				add_to_variable = { AHGSK_senluo_pol_army_intel = -0.15 }
+				add_to_variable = { AHGSK_senluo_pol_navy_intel = -0.15 }
+				add_to_variable = { AHGSK_senluo_pol_air_intel = -0.15 }
+				AHGSK_recalc_shadow_government = yes
+				upgrade_intelligence_agency = upgrade_crypto_strength
+			}
+		}
+	}
+	## 专注解密
+	focus = {
+		id = AHGSK_focus_counter_espionage
+		icon = GFX_goal_generic_defence
+		prerequisite = {
+			focus = AHGSK_expand_intelligence
+		}
+		relative_position_id = AHGSK_expand_intelligence
+		x = 1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			custom_effect_tooltip = AHGSK_focus_counter_espionage_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_decrypt = 0.1 }
+				AHGSK_recalc_shadow_government = yes
+				upgrade_intelligence_agency = upgrade_decryption_boost
+			}
+		}
+	}
+	## 特工训练方案
+	focus = {
+		id = AHGSK_agent_training_plan
+		icon = GFX_goal_generic_position_armies
+		prerequisite = {
+			focus = AHGSK_focus_cryptography
+		}
+		prerequisite = {
+			focus = AHGSK_focus_counter_espionage
+		}
+		relative_position_id = AHGSK_focus_cryptography
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			upgrade_intelligence_agency = upgrade_psycho_warfare
+			upgrade_intelligence_agency = upgrade_invisible_ink
+			upgrade_intelligence_agency = upgrade_suicide_pills
+			upgrade_intelligence_agency = upgrade_diplo_training
+		}
+	}
+	## 反谍战系统
+	focus = {
+		id = AHGSK_counter_espionage_system
+		icon = GFX_goal_generic_defence
+		prerequisite = {
+			focus = AHGSK_focus_cryptography
+		}
+		prerequisite = {
+			focus = AHGSK_focus_counter_espionage
+		}
+		relative_position_id = AHGSK_focus_counter_espionage
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			upgrade_intelligence_agency = upgrade_interrogation_techniques
+			upgrade_intelligence_agency = upgrade_anti_partisan
+		}
+	}
+	## \"大姐头\"
+	focus = {
+		id = AHGSK_great_net_unfolds
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = {
+			focus = AHGSK_agent_training_plan
+		}
+		prerequisite = {
+			focus = AHGSK_counter_espionage_system
+		}
+		relative_position_id = AHGSK_agent_training_plan
+		x = 1
+		y = 1
+		cost = 5
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = second_weltkrieg_has_started
+				has_global_flag = second_weltkrieg_has_started
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			custom_effect_tooltip = AHGSK_great_net_unfolds_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_intel_net = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_enemy_intel_net = -0.1 }
+				add_to_variable = { AHGSK_senluo_pol_garrison_dmg = -0.05 }
+				add_to_variable = { AHGSK_intel_pol_manpower = -5 }
+				add_to_variable = { AHGSK_senluo_pol_subversive = -0.2 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 军方代表幽香
+	focus = {
+		id = AHGSK_military_rep_yuuka
+		icon = GFX_AHGSK_military_rep_yuuka
+		prerequisite = {
+			focus = AHGSK_senluo_and_gensokyo_army
+		}
+		relative_position_id = AHGSK_senluo_and_gensokyo_army
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p2_tt
+			custom_effect_tooltip = AHGSK_military_rep_yuuka_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 2 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_army_xp = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_mastery = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_doctrine_cost = -0.1 }
+				AHGSK_recalc_shadow_government = yes
+				add_doctrine_cost_reduction = {
+				name = AHGSK_military_rep_yuuka
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+				}
+				country_event = { id = ahgsk.97 }
+			}
+		}
+	}
+	## 改革军事理论体系
+	focus = {
+		id = AHGSK_reform_military_theory
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_military_rep_yuuka
+		}
+		relative_position_id = AHGSK_military_rep_yuuka
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		select_effect = {
+			hidden_effect = {
+				country_event = {
+					id = ahgsk.33
+					days = 7
+				}
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_reform_military_theory_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_xp = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_mastery = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 里香方案
+	focus = {
+		id = AHGSK_field_maneuver_path_1
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = AHGSK_reform_military_theory
+		}
+		relative_position_id = AHGSK_reform_military_theory
+		x = -6
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rika
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = AHGSK_armor_bonus
+				bonus = 2
+				uses = 1
+				category = armor
+			}
+			custom_effect_tooltip = AHGSK_sen_inf_p2_tt
+			custom_effect_tooltip = AHGSK_field_maneuver_path_1_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 2 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_armor_atk = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_armor_def = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+				add_equipment_bonus = {
+				name = AHGSK_armor_cost_bonus
+				bonus = {
+				armor = {
+				build_cost_ic = -0.1
+				}
+				}
+				}
+			}
+		}
+	}
+	## 强调机动作战
+	focus = {
+		id = AHGSK_field_maneuver_path_2
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = AHGSK_field_maneuver_path_1
+		}
+		relative_position_id = AHGSK_field_maneuver_path_1
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rika
+			}
+			has_tech = mechanised_infantry
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_field_maneuver_path_2_tt
+			add_equipment_bonus = {
+				name = AHGSK_mech_cost_bonus
+				bonus = {
+					mechanized_equipment = {
+						build_cost_ic = -0.1
+					}
+				}
+			}
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_mech_atk = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_mech_def = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_mot_atk = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_mot_def = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 突破与分割
+	focus = {
+		id = AHGSK_field_maneuver_path_3
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = AHGSK_field_maneuver_path_2
+		}
+		relative_position_id = AHGSK_field_maneuver_path_2
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rika
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_field_maneuver_path_3_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_army_speed = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 衍生装甲车的作用
+	focus = {
+		id = AHGSK_field_maneuver_path_4
+		icon = GFX_goal_generic_cavalry
+		prerequisite = {
+			focus = AHGSK_field_maneuver_path_3
+		}
+		relative_position_id = AHGSK_field_maneuver_path_3
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rika
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_equipment_bonus = {
+				name = AHGSK_spg_bonus
+				bonus = {
+					self_propelled_artillery_equipment = {
+						build_cost_ic = -0.05
+						soft_attack = 0.05
+						reliability = 0.1
+						fuel_consumption = -0.05
+					}
+					self_propelled_anti_tank_equipment = {
+						build_cost_ic = -0.05
+						hard_attack = 0.05
+						reliability = 0.1
+					}
+					self_propelled_aa_equipment = {
+						build_cost_ic = -0.05
+						air_attack = 0.1
+						reliability = 0.1
+					}
+				}
+			}
+		}
+	}
+	## 魔梨沙方案
+	focus = {
+		id = AHGSK_firepower_path_1
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = AHGSK_reform_military_theory
+		}
+		relative_position_id = AHGSK_reform_military_theory
+		x = -2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_marisa
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_firepower_path_1_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_arty_atk = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_arty_def = 0.08 }
+				AHGSK_recalc_shadow_government = yes
+				add_tech_bonus = {
+				name = AHGSK_artillery_bonus
+				bonus = 1
+				uses = 2
+				category = artillery
+				}
+				add_tech_bonus = {
+				name = AHGSK_magic_arty_bonus
+				bonus = 1
+				uses = 1
+				category = artillery
+				}
+			}
+		}
+	}
+	## 奉行弹幕最重要的是火力
+	focus = {
+		id = AHGSK_firepower_path_2
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = AHGSK_firepower_path_1
+		}
+		relative_position_id = AHGSK_firepower_path_1
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_marisa
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_firepower_path_2_tt
+			add_tech_bonus = {
+				name = AHGSK_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = artillery
+			}
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_breakthrough = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+				add_equipment_bonus = {
+				name = AHGSK_arty_barrage_bonus
+				bonus = {
+				artillery_equipment = {
+				soft_attack = 0.1
+				}
+				rocket_artillery_equipment = {
+				soft_attack = 0.1
+				}
+				}
+				}
+			}
+		}
+	}
+	## 直接火力支援
+	focus = {
+		id = AHGSK_firepower_path_3
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = AHGSK_firepower_path_2
+		}
+		relative_position_id = AHGSK_firepower_path_2
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_marisa
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = AHGSK_artillery_bonus
+				bonus = 1
+				uses = 1
+				category = artillery
+			}
+			add_equipment_bonus = {
+				name = AHGSK_spg_fire_support
+				bonus = {
+					self_propelled_artillery_equipment = {
+						soft_attack = 0.1
+						fuel_consumption = -0.05
+					}
+				}
+			}
+		}
+	}
+	## 爱丽丝方案
+	focus = {
+		id = AHGSK_firepower_path_4
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = {
+			focus = AHGSK_firepower_path_3
+		}
+		relative_position_id = AHGSK_firepower_path_3
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_marisa
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			custom_effect_tooltip = AHGSK_firepower_path_4_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_armor_atk = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_armor_def = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_army_speed = -0.05 }
+				AHGSK_recalc_shadow_government = yes
+				add_equipment_bonus = {
+				name = AHGSK_armor_soft_bonus
+				bonus = {
+				armor = {
+				soft_attack = 0.05
+				}
+				}
+				}
+			}
+		}
+	}
+	## 红美铃方案
+	focus = {
+		id = AHGSK_gensokyo_doctrine_path_1
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_reform_military_theory
+		}
+		relative_position_id = AHGSK_reform_military_theory
+		x = 2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_meiling
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_m3_tt
+			custom_effect_tooltip = AHGSK_gensokyo_doctrine_path_1_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -3 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_dig_in = 1 }
+				add_to_variable = { AHGSK_senluo_pol_planning = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 「化劲」
+	focus = {
+		id = AHGSK_gensokyo_doctrine_path_2
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_gensokyo_doctrine_path_1
+		}
+		relative_position_id = AHGSK_gensokyo_doctrine_path_1
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_meiling
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gensokyo_doctrine_path_2_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_def = -0.03 }
+				add_to_variable = { AHGSK_senluo_pol_army_atk = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 改进后勤与通信系统
+	focus = {
+		id = AHGSK_gensokyo_doctrine_path_3
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_gensokyo_doctrine_path_2
+		}
+		relative_position_id = AHGSK_gensokyo_doctrine_path_2
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_meiling
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_gensokyo_doctrine_path_3_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_supply = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_coord = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_reinforce = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 总参谋部革新
+	focus = {
+		id = AHGSK_gensokyo_doctrine_path_4
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_gensokyo_doctrine_path_3
+		}
+		relative_position_id = AHGSK_gensokyo_doctrine_path_3
+		x = 0
+		y = 1
+		cost = 6
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_meiling
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			every_army_leader = {
+				add_logistics = 1
+				add_planning = 1
+			}
+			custom_effect_tooltip = AHGSK_gensokyo_doctrine_path_4_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_cmd = 50 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## \"露米娅方案\"
+	focus = {
+		id = AHGSK_joint_logistics_path_1
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = AHGSK_reform_military_theory
+		}
+		relative_position_id = AHGSK_reform_military_theory
+		x = 6
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rumia
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_m5_tt
+			custom_effect_tooltip = AHGSK_joint_logistics_path_1_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -5 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_inf_attack = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_inf_defence = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+				add_tech_bonus = {
+				name = AHGSK_infantry_eq_bonus
+				bonus = 1
+				uses = 2
+				category = infantry_weapons
+				}
+			}
+		}
+	}
+	## 战场上的皇后
+	focus = {
+		id = AHGSK_joint_logistics_path_2
+		icon = GFX_goal_generic_production
+		prerequisite = {
+			focus = AHGSK_joint_logistics_path_1
+		}
+		relative_position_id = AHGSK_joint_logistics_path_1
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rumia
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_joint_logistics_path_2_tt
+			add_tech_bonus = {
+				name = AHGSK_infantry_eq_bonus
+				bonus = 1
+				uses = 1
+				category = infantry_weapons
+			}
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_inf_attack = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_inf_defence = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 辅助作战
+	focus = {
+		id = AHGSK_joint_logistics_path_3
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = AHGSK_joint_logistics_path_2
+		}
+		relative_position_id = AHGSK_joint_logistics_path_2
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rumia
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_joint_logistics_path_3_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_armor_atk = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_armor_def = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 团结的幻想乡军队
+	focus = {
+		id = AHGSK_joint_logistics_path_4
+		icon = GFX_goal_generic_production
+		prerequisite = {
+			focus = AHGSK_joint_logistics_path_3
+		}
+		relative_position_id = AHGSK_joint_logistics_path_3
+		x = 0
+		y = 1
+		cost = 5
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_country_flag = AHGSK_yuuka_full_reform
+				has_country_flag = AHGSK_yuuka_path_rumia
+			}
+			custom_trigger_tooltip = {
+				tooltip = second_weltkrieg_has_started
+				has_global_flag = second_weltkrieg_has_started
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_joint_logistics_path_4_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_inf_defence = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_core_atk = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_core_def = 0.08 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 为了幻想乡的明天
+	focus = {
+		id = AHGSK_new_tactics_new_atmosphere
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = {
+			focus = AHGSK_field_maneuver_path_4
+			focus = AHGSK_firepower_path_4
+			focus = AHGSK_gensokyo_doctrine_path_4
+			focus = AHGSK_joint_logistics_path_4
+		}
+		relative_position_id = AHGSK_reform_military_theory
+		x = 0
+		y = 5
+		cost = 5
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_sup_p3_tt
+			custom_effect_tooltip = AHGSK_sen_inf_p5_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 3 }
+				AHGSK_shift_shadow_support = yes
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 5 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			add_mastery_bonus = {
+				bonus = 0.1
+				days = 720
+				name = AHGSK_new_tactics_new_atmosphere
+				folder = land
+			}
+			every_army_leader = {
+				add_attack = 1
+				add_defense = 1
+			}
+		}
+	}
+	## 神将靈梦
+	focus = {
+		id = AHGSK_divine_general_reimu
+		icon = GFX_AHGSK_divine_general_reimu
+		prerequisite = {
+			focus = AHGSK_senluo_and_gensokyo_army
+		}
+		relative_position_id = AHGSK_senluo_and_gensokyo_army
+		x = 16
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p2_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 2 }
+				AHGSK_shift_shadow_influence = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+			add_doctrine_cost_reduction = {
+				name = AHGSK_divine_general_reimu
+				cost_reduction = 0.5
+				uses = 1
+				category = air_doctrine
+			}
+			add_doctrine_cost_reduction = {
+				name = AHGSK_divine_general_reimu_sf
+				cost_reduction = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+	## 飞翔于天空的不可思议的巫女
+	focus = {
+		id = AHGSK_seek_sky_shrine_maiden
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = AHGSK_divine_general_reimu
+		}
+		relative_position_id = AHGSK_divine_general_reimu
+		x = -4
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_seek_sky_shrine_maiden_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_acc = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_ground_support = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_air_superiority = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_fighter_atk = -0.05 }
+				add_to_variable = { AHGSK_senluo_pol_fighter_def = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 设立天狗航校
+	focus = {
+		id = AHGSK_establish_tengu_research
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = {
+			focus = AHGSK_seek_sky_shrine_maiden
+		}
+		relative_position_id = AHGSK_seek_sky_shrine_maiden
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_establish_tengu_research_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_acc = -0.03 }
+				add_to_variable = { AHGSK_senluo_pol_air_weather = -0.03 }
+				add_to_variable = { AHGSK_senluo_pol_ace = 0.02 }
+				add_to_variable = { AHGSK_senluo_pol_fighter_agility = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 幻想乡空军
+	focus = {
+		id = AHGSK_gensokyo_air
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = {
+			focus = AHGSK_establish_tengu_research
+		}
+		relative_position_id = AHGSK_establish_tengu_research
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			air_experience = 50
+			custom_effect_tooltip = AHGSK_gensokyo_air_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_xp = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_air_mission = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_air_weather = -0.2 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 吸纳天狗作战经验
+	focus = {
+		id = AHGSK_absorb_tengu_combat_experience
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = {
+			focus = AHGSK_gensokyo_air
+		}
+		relative_position_id = AHGSK_gensokyo_air
+		x = 1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.8
+				uses = 2
+				category = air_doctrine
+			}
+			custom_effect_tooltip = AHGSK_absorb_tengu_combat_experience_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_superiority = 0.15 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 投资航空俱乐部
+	focus = {
+		id = AHGSK_invest_in_aero_club
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = {
+			focus = AHGSK_gensokyo_air
+		}
+		relative_position_id = AHGSK_gensokyo_air
+		x = -1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_invest_in_aero_club_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_xp = 0.2 }
+				add_to_variable = { AHGSK_senluo_pol_ace = 0.3 }
+				add_to_variable = { AHGSK_senluo_pol_air_mission = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_air_night = -0.2 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 投资空军研究
+	focus = {
+		id = AHGSK_invest_in_air_force_research
+		icon = GFX_focus_research
+		prerequisite = {
+			focus = AHGSK_absorb_tengu_combat_experience
+		}
+		prerequisite = {
+			focus = AHGSK_invest_in_aero_club
+		}
+		relative_position_id = AHGSK_gensokyo_air
+		x = 0
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_invest_in_air_force_research_tt
+			add_tech_bonus = {
+				name = air_equipment
+				bonus = 1.0
+				uses = 2
+				category = air_equipment
+			}
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_mission = 0.05 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 制空权夺取
+	focus = {
+		id = AHGSK_air_supremacy_seized
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = AHGSK_invest_in_air_force_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_aerial_competition
+			focus = AHGSK_industrial_strike_capabilities
+		}
+		relative_position_id = AHGSK_invest_in_air_force_research
+		x = -2
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.4
+				uses = 3
+				category = air_doctrine
+			}
+		}
+	}
+	## 辅助地面作战
+	focus = {
+		id = AHGSK_auxiliary_ground_operations
+		icon = GFX_goal_generic_CAS
+		prerequisite = {
+			focus = AHGSK_air_supremacy_seized
+		}
+		relative_position_id = AHGSK_air_supremacy_seized
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_auxiliary_ground_operations_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_air_sup = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_cas_eff = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_cas_org = 0.1 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 立体作战
+	focus = {
+		id = AHGSK_three_dimensional_combat
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = {
+			focus = AHGSK_auxiliary_ground_operations
+		}
+		relative_position_id = AHGSK_auxiliary_ground_operations
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_three_dimensional_combat_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_army_air_sup = 0.15 }
+				add_to_variable = { AHGSK_senluo_pol_cas_present = 0.15 }
+				add_to_variable = { AHGSK_senluo_pol_cas_org = 0.1 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 空中角逐
+	focus = {
+		id = AHGSK_aerial_competition
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = AHGSK_invest_in_air_force_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_air_supremacy_seized
+			focus = AHGSK_industrial_strike_capabilities
+		}
+		relative_position_id = AHGSK_invest_in_air_force_research
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.4
+				uses = 3
+				category = air_doctrine
+			}
+		}
+	}
+	## 保卫领空
+	focus = {
+		id = AHGSK_defend_airspace
+		icon = GFX_goal_generic_defence
+		prerequisite = {
+			focus = AHGSK_aerial_competition
+		}
+		relative_position_id = AHGSK_aerial_competition
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_defend_airspace_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_fighter_atk = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_fighter_def = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_home_air = 0.1 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 消灭有生力量
+	focus = {
+		id = AHGSK_destroy_living_forces
+		icon = GFX_goal_generic_CAS
+		prerequisite = {
+			focus = AHGSK_defend_airspace
+		}
+		relative_position_id = AHGSK_defend_airspace
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_destroy_living_forces_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_fighter_atk = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_fighter_def = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_air_range = 0.2 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 工业打击能力
+	focus = {
+		id = AHGSK_industrial_strike_capabilities
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = {
+			focus = AHGSK_invest_in_air_force_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_air_supremacy_seized
+			focus = AHGSK_aerial_competition
+		}
+		relative_position_id = AHGSK_invest_in_air_force_research
+		x = 2
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.4
+				uses = 3
+				category = air_doctrine
+			}
+		}
+	}
+	## 大规模轰炸
+	focus = {
+		id = AHGSK_massive_bombing
+		icon = GFX_goal_generic_air_naval_bomber
+		prerequisite = {
+			focus = AHGSK_industrial_strike_capabilities
+		}
+		relative_position_id = AHGSK_industrial_strike_capabilities
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_massive_bombing_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_port_strike = 0.2 }
+				add_to_variable = { AHGSK_senluo_pol_strat_bomb = 0.2 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 后勤破坏
+	focus = {
+		id = AHGSK_logistical_sabotage
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		prerequisite = {
+			focus = AHGSK_massive_bombing
+		}
+		relative_position_id = AHGSK_massive_bombing
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_logistical_sabotage_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_strat_bomb = 0.3 }
+				AHGSK_strip_fra_gensokyo_air_ideas = yes
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 幻想乡的天空
+	focus = {
+		id = AHGSK_gensokyo_sky
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = {
+			focus = AHGSK_three_dimensional_combat
+			focus = AHGSK_destroy_living_forces
+			focus = AHGSK_logistical_sabotage
+		}
+		relative_position_id = AHGSK_invest_in_air_force_research
+		x = 0
+		y = 4
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = second_weltkrieg_has_started
+				has_global_flag = second_weltkrieg_has_started
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p3_tt
+			custom_effect_tooltip = AHGSK_gensokyo_sky_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 3 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_home_air = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_air_superiority = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 靈梦方案
+	focus = {
+		id = AHGSK_reimu_plan
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {
+			focus = AHGSK_divine_general_reimu
+		}
+		relative_position_id = AHGSK_divine_general_reimu
+		x = 4
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_p3_tt
+			custom_effect_tooltip = AHGSK_reimu_plan_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = 3 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_sf = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 扩大特种作战
+	focus = {
+		id = AHGSK_expand_air_ops
+		icon = GFX_goal_generic_build_airforce
+		prerequisite = {
+			focus = AHGSK_reimu_plan
+		}
+		mutually_exclusive = {
+			focus = AHGSK_precision_ops
+		}
+		relative_position_id = AHGSK_reimu_plan
+		x = -1
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_expand_air_ops_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_sf_cap = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_org = -0.07 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 精英化特种部队
+	focus = {
+		id = AHGSK_precision_ops
+		icon = GFX_goal_generic_CAS
+		prerequisite = {
+			focus = AHGSK_reimu_plan
+		}
+		mutually_exclusive = {
+			focus = AHGSK_expand_air_ops
+		}
+		relative_position_id = AHGSK_reimu_plan
+		x = 1
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_precision_ops_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_sf_cap = -0.15 }
+				add_to_variable = { AHGSK_senluo_pol_sf = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 空降部队
+	focus = {
+		id = AHGSK_maneuver_formation
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = AHGSK_expand_air_ops
+			focus = AHGSK_precision_ops
+		}
+		mutually_exclusive = {
+			focus = AHGSK_new_aircraft
+		}
+		relative_position_id = AHGSK_expand_air_ops
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_tech_bonus = {
+				name = AHGSK_paratrooper_bonus
+				bonus = 1
+				uses = 1
+				category = para_tech
+			}
+		}
+	}
+	## 登陆作战
+	focus = {
+		id = AHGSK_new_aircraft
+		icon = GFX_goal_generic_air_fighter
+		prerequisite = {
+			focus = AHGSK_expand_air_ops
+			focus = AHGSK_precision_ops
+		}
+		mutually_exclusive = {
+			focus = AHGSK_maneuver_formation
+		}
+		relative_position_id = AHGSK_precision_ops
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_new_aircraft_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_invasion_prep = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+				add_tech_bonus = {
+				name = AHGSK_marine_bonus
+				bonus = 1
+				uses = 1
+				category = marine_tech
+				}
+			}
+		}
+	}
+	## 妖怪先锋部队
+	focus = {
+		id = AHGSK_offensive_formation
+		icon = GFX_goal_generic_air_doctrine
+		prerequisite = {
+			focus = AHGSK_maneuver_formation
+			focus = AHGSK_new_aircraft
+		}
+		relative_position_id = AHGSK_maneuver_formation
+		x = -1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_offensive_formation_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_night = 0.15 }
+				add_to_variable = { AHGSK_senluo_pol_sf = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 天狗协同作战
+	focus = {
+		id = AHGSK_local_coordination
+		icon = GFX_goal_generic_position_armies
+		prerequisite = {
+			focus = AHGSK_maneuver_formation
+			focus = AHGSK_new_aircraft
+		}
+		relative_position_id = AHGSK_maneuver_formation
+		x = 1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_local_coordination_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_air_superiority = 0.15 }
+				add_to_variable = { AHGSK_senluo_pol_reinforce = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_ground_support = 0.2 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 幻想乡特色军事体系
+	focus = {
+		id = AHGSK_gensokyo_special_combat
+		icon = GFX_goal_generic_special_forces
+		prerequisite = {
+			focus = AHGSK_offensive_formation
+		}
+		prerequisite = {
+			focus = AHGSK_local_coordination
+		}
+		relative_position_id = AHGSK_offensive_formation
+		x = 1
+		y = 1
+		cost = 5
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_sen_inf_m2_tt
+			custom_effect_tooltip = AHGSK_gensokyo_special_combat_tt
+			hidden_effect = {
+				set_variable = { AHGSK_shift_who = 3 }
+				set_variable = { AHGSK_shift_amt = -2 }
+				AHGSK_shift_shadow_influence = yes
+				add_to_variable = { AHGSK_senluo_pol_org = 0.03 }
+				add_to_variable = { AHGSK_senluo_pol_org_regain = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 机械工程部海军研究中心
+	focus = {
+		id = AHGSK_me_naval_research_center
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = {
+			focus = AHGSK_senluo_and_gensokyo_army
+		}
+		relative_position_id = AHGSK_senluo_and_gensokyo_army
+		x = 30
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_me_naval_research_center_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_dockyard_speed = 0.05 }
+				add_to_variable = { AHGSK_senluo_pol_dockyard_out = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 圣杯假想敌
+	focus = {
+		id = AHGSK_federal_hypothetical_enemy
+		icon = GFX_goal_generic_navy
+		prerequisite = {
+			focus = AHGSK_me_naval_research_center
+		}
+		mutually_exclusive = {
+			focus = AHGSK_italian_hypothetical_enemy
+		}
+		relative_position_id = AHGSK_me_naval_research_center
+		x = -1
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_federal_hypothetical_enemy_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_cap_atk = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_cap_def = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_positioning = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 意大利假想敌
+	focus = {
+		id = AHGSK_italian_hypothetical_enemy
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = {
+			focus = AHGSK_me_naval_research_center
+		}
+		mutually_exclusive = {
+			focus = AHGSK_federal_hypothetical_enemy
+		}
+		relative_position_id = AHGSK_me_naval_research_center
+		x = 1
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_italian_hypothetical_enemy_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_scr_atk = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_scr_def = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_naval_speed = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 横跨大西洋
+	focus = {
+		id = AHGSK_across_atlantic
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = {
+			focus = AHGSK_federal_hypothetical_enemy
+		}
+		relative_position_id = AHGSK_federal_hypothetical_enemy
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_across_atlantic_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_naval_range = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_naval_speed = 0.02 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 夺取地中海
+	focus = {
+		id = AHGSK_to_mediterranean
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = {
+			focus = AHGSK_italian_hypothetical_enemy
+		}
+		relative_position_id = AHGSK_italian_hypothetical_enemy
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_to_mediterranean_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_naval_dmg = 0.08 }
+				add_to_variable = { AHGSK_senluo_pol_naval_speed = 0.03 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 海军军官学院
+	focus = {
+		id = AHGSK_naval_academy
+		icon = GFX_goal_generic_navy_doctrines_tactics
+		prerequisite = {
+			focus = AHGSK_across_atlantic
+			focus = AHGSK_to_mediterranean
+		}
+		relative_position_id = AHGSK_across_atlantic
+		x = 1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_naval_academy_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_invasion_penalty = -0.1 }
+				add_to_variable = { AHGSK_senluo_pol_invasion_def = 0.2 }
+				AHGSK_recalc_shadow_government = yes
+				add_doctrine_cost_reduction = {
+				name = AHGSK_naval_academy
+				cost_reduction = 0.5
+				uses = 2
+				category = naval_doctrine
+				}
+			}
+		}
+	}
+	## 新式战术研究
+	focus = {
+		id = AHGSK_new_tactics_research
+		icon = GFX_goal_generic_navy
+		prerequisite = {
+			focus = AHGSK_naval_academy
+		}
+		relative_position_id = AHGSK_naval_academy
+		x = 0
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.8
+				uses = 2
+				category = naval_doctrine
+			}
+		}
+	}
+	## 海军航空兵
+	focus = {
+		id = AHGSK_naval_aviation
+		icon = GFX_goal_generic_navy_carrier
+		prerequisite = {
+			focus = AHGSK_new_tactics_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_take_advantage_of_maneuverability
+			focus = AHGSK_submarine_clusters
+			focus = AHGSK_heavy_firepower_superiority
+		}
+		relative_position_id = AHGSK_new_tactics_research
+		x = -3
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_naval_aviation_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_carrier_air_atk = 0.2 }
+				add_to_variable = { AHGSK_senluo_pol_carrier_air_agi = 0.1 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 发挥机动优势
+	focus = {
+		id = AHGSK_take_advantage_of_maneuverability
+		icon = GFX_goal_generic_navy_cruiser
+		prerequisite = {
+			focus = AHGSK_new_tactics_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_naval_aviation
+			focus = AHGSK_submarine_clusters
+			focus = AHGSK_heavy_firepower_superiority
+		}
+		relative_position_id = AHGSK_new_tactics_research
+		x = -1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_take_advantage_of_maneuverability_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_naval_speed = 0.2 }
+				add_to_variable = { AHGSK_senluo_pol_light_gun = 0.1 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 潜艇集群
+	focus = {
+		id = AHGSK_submarine_clusters
+		icon = GFX_goal_generic_navy_submarine
+		prerequisite = {
+			focus = AHGSK_new_tactics_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_naval_aviation
+			focus = AHGSK_take_advantage_of_maneuverability
+			focus = AHGSK_heavy_firepower_superiority
+		}
+		relative_position_id = AHGSK_new_tactics_research
+		x = 1
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_submarine_clusters_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_sub_atk = 0.2 }
+				add_to_variable = { AHGSK_senluo_pol_sub_retreat = 0.2 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 重型火力优势
+	focus = {
+		id = AHGSK_heavy_firepower_superiority
+		icon = GFX_goal_generic_navy_battleship
+		prerequisite = {
+			focus = AHGSK_new_tactics_research
+		}
+		mutually_exclusive = {
+			focus = AHGSK_naval_aviation
+			focus = AHGSK_take_advantage_of_maneuverability
+			focus = AHGSK_submarine_clusters
+		}
+		relative_position_id = AHGSK_new_tactics_research
+		x = 3
+		y = 1
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_heavy_firepower_superiority_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_senluo_pol_heavy_gun = 0.2 }
+				add_to_variable = { AHGSK_senluo_pol_cap_atk = 0.1 }
+				add_to_variable = { AHGSK_senluo_pol_cap_def = 0.1 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+	## 突破海军封锁
+	focus = {
+		id = AHGSK_break_naval_blockade
+		icon = GFX_goal_generic_wolf_pack
+		prerequisite = {
+			focus = AHGSK_naval_aviation
+			focus = AHGSK_take_advantage_of_maneuverability
+			focus = AHGSK_submarine_clusters
+			focus = AHGSK_heavy_firepower_superiority
+		}
+		relative_position_id = AHGSK_new_tactics_research
+		x = 0
+		y = 2
+		cost = 3
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				has_war_with = ENG
+				has_war_with = ITA
+				has_war_with = ALS
+				has_war_with = ELF
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_break_naval_blockade_tt
+			set_country_flag = AHGSK_naval_decisive_unlocked
+		}
+	}
+
+	#创世计划
+	## 创世计划
+	focus = {
+		id = AHGSK_creation_plan
+		icon = GFX_goal_generic_secret_weapon
+		relative_position_id = AHGSK_heed_satori
+		x = 6
+		y = 8
+		cost = 0
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+			has_country_flag = AHGSK_creation_plan_branch_unlocked
+		}
+		available = {
+			always = no
+		}
+		ai_will_do = {
+			base = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_creation_plan_tt
+		}
+	}
+	## 解读龙神像讯息
+	focus = {
+		id = AHGSK_decode_dragon_statue
+		icon = GFX_AHGSK_decode_dragon_statue
+		prerequisite = {
+			focus = AHGSK_creation_plan
+		}
+		relative_position_id = AHGSK_creation_plan
+		x = 0
+		y = 1
+		cost = 6
+		cancelable = no
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+			has_country_flag = AHGSK_creation_plan_branch_unlocked
+		}
+		available = {
+			has_country_flag = AHGSK_hq_stage_1_done
+			has_country_flag = AHGSK_hq_stage_2_done
+			has_country_flag = AHGSK_hq_stage_3_done
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		select_effect = {
+			country_event = { id = ahgsk.56 }
+			hidden_effect = {
+				country_event = { id = ahgsk.57 days = 7 }
+				country_event = { id = ahgsk.58 days = 14 }
+				country_event = { id = ahgsk.59 days = 21 }
+				country_event = { id = ahgsk.60 days = 28 }
+			}
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_decode_dragon_statue_tt
+			set_country_flag = AHGSK_creation_plan_decisions_unlocked
+		}
+	}
+	## 锲的开启
+	focus = {
+		id = AHGSK_open_wedges
+		icon = GFX_AHGSK_open_wedges
+		prerequisite = {
+			focus = AHGSK_decode_dragon_statue
+		}
+		relative_position_id = AHGSK_decode_dragon_statue
+		x = 0
+		y = 1
+		cost = 15
+		cancelable = no
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+			has_country_flag = AHGSK_creation_plan_branch_unlocked
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_last_wedge_confirmed_tt
+				has_country_flag = AHGSK_last_wedge_confirmed
+			}
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_open_wedges_not_interrupted_tt
+				NOT = { has_country_flag = AHGSK_open_wedges_interrupted }
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		select_effect = {
+			hidden_effect = {
+				country_event = { id = ahgsk.73 days = 5 }
+				country_event = { id = ahgsk.74 days = 10 }
+				news_event = { id = ahgsk_news.10 days = 15 }
+				country_event = { id = ahgsk.76 days = 20 }
+				country_event = { id = ahgsk.77 days = 25 }
+				country_event = { id = ahgsk.78 days = 30 }
+			}
+		}
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = { has_country_flag = AHGSK_open_wedges_interrupted }
+				}
+				custom_effect_tooltip = AHGSK_open_wedges_tt
+			}
+		}
+	}
+
+	## 对自由佣兵的最后一击
+	focus = {
+		id = AHGSK_final_blow_merc
+		icon = GFX_goal_generic_occupy_start_war
+		relative_position_id = AHGSK_open_wedges
+		x = 2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_fw_gov_minigame_won
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_fw_gov_minigame_won_tt
+				has_country_flag = AHGSK_fw_gov_minigame_won
+			}
+		}
+		ai_will_do = {
+			base = 20
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_final_blow_merc_tt
+			country_event = { id = ahgsk.83 }
+		}
+	}
+
+	## 对genesis的最后一击
+	focus = {
+		id = AHGSK_final_blow_genesis
+		icon = GFX_goal_generic_major_war
+		relative_position_id = AHGSK_open_wedges
+		x = -2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_fw_merc_minigame_won
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_fw_merc_minigame_won_tt
+				has_country_flag = AHGSK_fw_merc_minigame_won
+			}
+		}
+		ai_will_do = {
+			base = 20
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_final_blow_genesis_tt
+			country_event = { id = ahgsk.90 }
+		}
+	}
+
+	#外交
+	# 听从古明地觉
+	focus = {
+		id = AHGSK_heed_satori
+		icon = GFX_goal_generic_improve_relations
+		x = 60
+		y = 2
+		cost = 0
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			always = no
+		}
+		ai_will_do = {
+			base = 0
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_heed_satori_tt
+			hidden_effect = {
+				AHGSK_wd_add_dvl_def_5 = yes
+				send_embargo = DVL
+				add_to_variable = { AHGSK_genesis_pol_justify = 22.14 }
+				AHGSK_recalc_shadow_government = yes
+				ENG = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = AHGSK_human_united_front
+					}
+				}
+				GER = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = AHGSK_human_united_front
+					}
+				}
+				SOV = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = AHGSK_human_united_front
+					}
+				}
+			}
+		}
+	}
+	## 森罗对外战争部门
+	focus = {
+		id = AHGSK_senluo_war_dept
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = {
+			focus = AHGSK_heed_satori
+		}
+		relative_position_id = AHGSK_heed_satori
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_senluo_war_dept_tt
+			set_country_flag = AHGSK_senluo_war_dept_unlocked
+		}
+	}
+	## 直面魔导国
+	focus = {
+		id = AHGSK_confront_dvl
+		icon = GFX_goal_attack_DVL
+		prerequisite = {
+			focus = AHGSK_senluo_war_dept
+		}
+		relative_position_id = AHGSK_heed_satori
+		x = 0
+		y = 2
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			date > 1939.9.1
+		}
+		ai_will_do = {
+			base = 20
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_confront_dvl_tt
+			custom_effect_tooltip = AHGSK_wd_perm_dvl_5_tt
+			hidden_effect = {
+				AHGSK_wd_add_dvl_5 = yes
+				# 先置旗截断 WAR_on_actions → generic.1999（原魔导国WW2超事件），再由幻想乡宣战并触发 ahgsk.37/SE9002
+				set_global_flag = second_weltkrieg_has_started
+				if = {
+					limit = { has_tech = thermonuclear_bombs }
+					set_country_flag = AHGSK_confront_had_thermonuclear
+					set_technology = { thermonuclear_bombs = 0 popup = no }
+				}
+				launch_nuke = { province = 9575 use_nuke = no }
+				launch_nuke = { province = 11531 use_nuke = no }
+				launch_nuke = { province = 563 use_nuke = no }
+				launch_nuke = { province = 3558 use_nuke = no }
+				launch_nuke = { province = 3530 use_nuke = no }
+				launch_nuke = { province = 6542 use_nuke = no }
+				launch_nuke = { province = 6712 use_nuke = no }
+				launch_nuke = { province = 11640 use_nuke = no }
+				if = {
+					limit = { has_country_flag = AHGSK_confront_had_thermonuclear }
+					clr_country_flag = AHGSK_confront_had_thermonuclear
+					set_technology = { thermonuclear_bombs = 1 popup = no }
+				}
+				declare_war_on = {
+					target = DVL
+					type = annex_everything
+				}
+				news_event = { id = ahgsk.37 }
+			}
+		}
+	}
+	## 追击纳粹
+	focus = {
+		id = AHGSK_hunt_nazis
+		icon = GFX_goal_attack_GER
+		prerequisite = {
+			focus = AHGSK_confront_dvl
+		}
+		relative_position_id = AHGSK_confront_dvl
+		x = -2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				NOT = { country_exists = DVL }
+				DVL = { has_capitulated = yes }
+			}
+		}
+		bypass = {
+			has_war_with = GER
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = GER
+			}
+		}
+	}
+	## 稳定伊比利亚
+	focus = {
+		id = AHGSK_stabilize_iberia
+		icon = GFX_AHGSK_stabilize_iberia
+		prerequisite = {
+			focus = AHGSK_confront_dvl
+		}
+		relative_position_id = AHGSK_confront_dvl
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		bypass = {
+			OR = {
+				has_war_with = NPT
+				has_war_with = ARF
+				has_war_with = BLA
+				has_war_with = MOR
+				AND = {
+					NOT = { country_exists = NPT }
+					NOT = { country_exists = ARF }
+					NOT = { country_exists = BLA }
+					NOT = { country_exists = MOR }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_stabilize_iberia_tt
+			set_country_flag = AHGSK_iberia_decisions_unlocked
+		}
+	}
+	## 重建东墙
+	focus = {
+		id = AHGSK_reclaim_east_wall
+		icon = GFX_AHGSK_reclaim_east_wall
+		prerequisite = {
+			focus = AHGSK_confront_dvl
+		}
+		relative_position_id = AHGSK_confront_dvl
+		x = 2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		bypass = {
+			AND = {
+				OR = {
+					has_war_with = POL
+					NOT = { country_exists = POL }
+				}
+				OR = {
+					has_war_with = BAL
+					NOT = { country_exists = BAL }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_reclaim_east_wall_tt
+			set_country_flag = AHGSK_east_wall_decisions_unlocked
+		}
+	}
+
+	## 北境黄昏
+	focus = {
+		id = AHGSK_nordic_twilight
+		icon = GFX_AHGSK_nordic_twilight
+		prerequisite = {
+			focus = AHGSK_reclaim_east_wall
+		}
+		relative_position_id = AHGSK_reclaim_east_wall
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		bypass = {
+			AND = {
+				OR = {
+					has_war_with = SWE
+					NOT = { country_exists = SWE }
+				}
+				OR = {
+					has_war_with = NOR
+					NOT = { country_exists = NOR }
+				}
+				OR = {
+					has_war_with = DEN
+					NOT = { country_exists = DEN }
+				}
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_nordic_twilight_tt
+			set_country_flag = AHGSK_nordic_decisions_unlocked
+		}
+	}
+
+	## 再无红十月
+	focus = {
+		id = AHGSK_no_red_october
+		icon = GFX_goal_generic_anti_communism
+		prerequisite = {
+			focus = AHGSK_reclaim_east_wall
+		}
+		relative_position_id = AHGSK_reclaim_east_wall
+		x = 2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		bypass = {
+			OR = {
+				has_war_with = SOV
+				NOT = { country_exists = SOV }
+			}
+		}
+		will_lead_to_war_with = SOV
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = SOV
+			}
+			AHGSK_sovwar_begin = yes
+		}
+	}
+
+	## 别了，不列颠尼亚
+	focus = {
+		id = AHGSK_farewell_britannia
+		icon = GFX_goal_attack_ENG
+		prerequisite = {
+			focus = AHGSK_hunt_nazis
+		}
+		relative_position_id = AHGSK_hunt_nazis
+		x = -2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			has_country_flag = AHGSK_tepest_collapsed
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ENG }
+				has_war_with = ENG
+				ENG = { is_subject_of = ROOT }
+			}
+		}
+		will_lead_to_war_with = ENG
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = ENG
+			}
+		}
+	}
+
+	## 越过大西洋
+	focus = {
+		id = AHGSK_cross_atlantic
+		icon = GFX_goal_attack_USA
+		prerequisite = {
+			focus = AHGSK_farewell_britannia
+		}
+		relative_position_id = AHGSK_farewell_britannia
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				NOT = { country_exists = ENG }
+				ENG = { is_subject_of = ROOT }
+			}
+			OR = {
+				NOT = { country_exists = SOV }
+				SOV = { is_subject_of = ROOT }
+			}
+		}
+		bypass = {
+			AND = {
+				OR = {
+					NOT = { country_exists = NFA }
+					NFA = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = FRG }
+					FRG = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = NGD }
+					NGD = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = USA }
+					USA = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = PAJ }
+					PAJ = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = GUA }
+					GUA = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = PAN }
+					PAN = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = PAY }
+					PAY = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = CUB }
+					CUB = { is_subject_of = ROOT }
+				}
+				OR = {
+					NOT = { country_exists = PAS }
+					PAS = { is_subject_of = ROOT }
+				}
+			}
+		}
+		will_lead_to_war_with = USA
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = USA
+					NOT = { USA = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = USA
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAJ
+					NOT = { PAJ = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAJ
+				}
+			}
+			if = {
+				limit = {
+					country_exists = GUA
+					NOT = { GUA = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = GUA
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAN
+					NOT = { PAN = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAN
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAY
+					NOT = { PAY = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAY
+				}
+			}
+			if = {
+				limit = {
+					country_exists = CUB
+					NOT = { CUB = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = CUB
+				}
+			}
+			if = {
+				limit = {
+					country_exists = PAS
+					NOT = { PAS = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = PAS
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NFA
+					NOT = { NFA = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NFA
+				}
+			}
+			if = {
+				limit = {
+					country_exists = FRG
+					NOT = { FRG = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = FRG
+				}
+			}
+			if = {
+				limit = {
+					country_exists = NGD
+					NOT = { NGD = { is_subject_of = ROOT } }
+				}
+				create_wargoal = {
+					type = annex_everything
+					target = NGD
+				}
+			}
+		}
+	}
+
+	## 粉碎樱花帝国
+	focus = {
+		id = AHGSK_crush_sakura
+		icon = GFX_goal_attack_JAP
+		prerequisite = {
+			focus = AHGSK_hunt_nazis
+		}
+		relative_position_id = AHGSK_hunt_nazis
+		x = 2
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		bypass = {
+			OR = {
+				has_war_with = JAP
+				NOT = { country_exists = JAP }
+				JAP = { has_capitulated = yes }
+			}
+		}
+		will_lead_to_war_with = JAP
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			create_wargoal = {
+				type = annex_everything
+				target = JAP
+			}
+			set_country_flag = AHGSK_sakura_decisions_unlocked
+		}
+	}
+
+	## 支持国民党
+	focus = {
+		id = AHGSK_support_kmt
+		icon = GFX_befriend_ROC
+		prerequisite = {
+			focus = AHGSK_crush_sakura
+		}
+		relative_position_id = AHGSK_crush_sakura
+		x = -2
+		y = 1
+		cost = 4
+		mutually_exclusive = {
+			focus = AHGSK_crush_shenzhou
+		}
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			OR = {
+				NOT = { country_exists = ROC }
+				ROC = { has_capitulated = yes }
+			}
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_support_kmt_tt
+			set_country_flag = AHGSK_kmt_decisions_unlocked
+		}
+	}
+
+	## 击溃神州
+	focus = {
+		id = AHGSK_crush_shenzhou
+		icon = GFX_goal_attack_CHI
+		prerequisite = {
+			focus = AHGSK_crush_sakura
+		}
+		relative_position_id = AHGSK_crush_sakura
+		x = 2
+		y = 1
+		cost = 4
+		mutually_exclusive = {
+			focus = AHGSK_support_kmt
+		}
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		bypass = {
+			has_war_with = PRC
+			has_war_with = CHI
+		}
+		will_lead_to_war_with = PRC
+		ai_will_do = {
+			base = 10
+		}
+		available_if_capitulated = no
+		completion_reward = {
+			if = {
+				limit = { country_exists = PRC }
+				create_wargoal = {
+					type = annex_everything
+					target = PRC
+				}
+			}
+			if = {
+				limit = { country_exists = ROC }
+				create_wargoal = {
+					type = annex_everything
+					target = ROC
+				}
+			}
+			if = {
+				limit = { country_exists = CHI }
+				create_wargoal = {
+					type = annex_everything
+					target = CHI
+				}
+			}
+		}
+	}
+
+	## 特恩佩斯特会议
+	focus = {
+		id = AHGSK_tepest_conference
+		icon = GFX_FRA_Delineate_spheres_of_influence
+		prerequisite = {
+			focus = AHGSK_hunt_nazis
+		}
+		relative_position_id = AHGSK_hunt_nazis
+		x = 0
+		y = 1
+		cost = 6
+		cancelable = no
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			NOT = { has_country_flag = AHGSK_tepest_collapsed }
+			OR = {
+				NOT = { country_exists = DVL }
+				DVL = { is_subject_of = ROOT }
+			}
+			OR = {
+				NOT = { country_exists = GER }
+				GER = { is_subject_of = ROOT }
+			}
+		}
+		bypass = {
+			OR = {
+				NOT = { country_exists = ENG }
+				has_war_with = ENG
+				ENG = { is_subject_of = ROOT }
+			}
+		}
+		cancel_if_invalid = yes
+		ai_will_do = {
+			base = 10
+		}
+		select_effect = {
+			set_variable = { AHGSK_grail_discontent = 5 }
+			set_variable = { AHGSK_tepest_a1 = 0 }
+			set_variable = { AHGSK_tepest_a2 = 0 }
+			set_variable = { AHGSK_tepest_a3 = 0 }
+			set_variable = { AHGSK_tepest_a4 = 0 }
+			clr_country_flag = AHGSK_tepest_collapsed
+			clr_country_flag = AHGSK_tepest_resolved
+			country_event = { id = ahgsk.40 }
+			hidden_effect = {
+				country_event = { id = ahgsk.41 days = 7 }
+				country_event = { id = ahgsk.42 days = 14 }
+				country_event = { id = ahgsk.43 days = 21 }
+				country_event = { id = ahgsk.44 days = 28 }
+				country_event = { id = ahgsk.45 days = 35 }
+			}
+		}
+	}
+
+	## 欧洲人的欧洲
+	focus = {
+		id = AHGSK_Europe_for_Europeans
+		icon = GFX_FRA_Europe_for_Europeans
+		relative_position_id = AHGSK_heed_satori
+		x = -6
+		y = 8
+		cost = 5
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_tepest_resolved
+				has_country_flag = AHGSK_tepest_resolved
+				NOT = { has_country_flag = AHGSK_tepest_collapsed }
+			}
+			not = {
+				has_country_leader = {
+					ruling_only = yes
+					character = FRA_Sanae
+				}
+			}
+			is_subject = no
+			is_major = yes
+			if = {
+				limit = {
+					has_country_leader = {
+						ruling_only = yes
+						character = FRA_Kasen
+					}
+				}
+				not = { has_completed_focus = FRA_Join_Third_International }
+			}
+		}
+		available_if_capitulated = no
+		cancel_if_invalid = no
+		completion_reward = {
+			if = {
+				limit = { is_faction_leader = yes }
+				set_faction_name = European_Community_faction
+				set_faction_manifest = faction_manifest_european_dominance
+			}
+			else_if = {
+				limit = { is_in_faction = yes }
+				faction_leader = {
+					add_opinion_modifier = {
+						target = ROOT
+						modifier = FRA_Betrayal_of_Covenant
+					}
+				}
+				leave_faction = yes
+				create_faction_from_template = faction_template_European_Community_faction
+				add_to_faction = ROOT
+			}
+			else = {
+				create_faction_from_template = faction_template_European_Community_faction
+				add_to_faction = ROOT
+			}
+			custom_effect_tooltip = send_invite_to_all_subject_eu_country_excpt_fascism
+			every_other_country = {
+				limit = {
+					capital_scope = { is_on_continent = europe }
+					is_subject = no
+					not = { has_government = fascism }
+					is_faction_leader = no
+					not = { tag = ENG }
+					not = { tag = SOV }
+				}
+				country_event = { id = FRA_Gensokyo.029 }
+			}
+			AHGSK_eu_add_self = yes
+		}
+	}
+
+	## 欧洲煤钢共同体
+	focus = {
+		id = AHGSK_European_Coal_and_Steel_Community
+		icon = GFX_goal_generic_all_resource
+		prerequisite = {
+			focus = AHGSK_Europe_for_Europeans
+		}
+		relative_position_id = AHGSK_Europe_for_Europeans
+		x = -2
+		y = 1
+		cost = 5
+		allow_branch = {
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			is_subject = no
+			is_major = yes
+		}
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			unlock_decision_tooltip = Build_European_Coal_and_Steel_Community
+			set_country_flag = Build_European_Coal_and_Steel_Community_available
+			set_country_flag = FRA_European_Coal_and_Steel_Community
+		}
+	}
+
+	## 欧洲经济共同体
+	focus = {
+		id = AHGSK_European_Economic_Community
+		icon = GFX_goal_free_trade
+		prerequisite = {
+			focus = AHGSK_Europe_for_Europeans
+		}
+		relative_position_id = AHGSK_Europe_for_Europeans
+		x = 0
+		y = 1
+		cost = 5
+		allow_branch = {
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			has_completed_focus = AHGSK_European_Coal_and_Steel_Community
+			custom_trigger_tooltip = {
+				has_country_flag = {
+					flag = FRA_European_Coal_and_Steel_Community
+					days > 100
+				}
+				tooltip = FRA_European_Coal_and_Steel_Community_pass_100_days
+			}
+			is_subject = no
+			is_major = yes
+		}
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			unlock_decision_tooltip = Build_European_Economic_Community
+			set_country_flag = Build_European_Economic_Community_available
+			set_country_flag = FRA_European_Economic_Community
+		}
+	}
+
+	## 欧洲原子能共同体
+	focus = {
+		id = AHGSK_EURATOM
+		icon = GFX_FRA_EURATOM
+		prerequisite = {
+			focus = AHGSK_Europe_for_Europeans
+		}
+		relative_position_id = AHGSK_Europe_for_Europeans
+		x = 2
+		y = 1
+		cost = 5
+		allow_branch = {
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			has_completed_focus = AHGSK_European_Economic_Community
+			custom_trigger_tooltip = {
+				has_country_flag = {
+					flag = FRA_European_Economic_Community
+					days > 100
+				}
+				tooltip = FRA_European_Economic_Community_pass_100_days
+			}
+			is_subject = no
+			is_major = yes
+		}
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			unlock_decision_tooltip = Build_EURATOM
+			set_country_flag = Build_EURATOM_available
+			set_country_flag = FRA_EURATOM
+		}
+	}
+
+	## 人间之里会谈
+	focus = {
+		id = AHGSK_Paris_talks
+		icon = GFX_goal_generic_parliament
+		prerequisite = {
+			focus = AHGSK_European_Coal_and_Steel_Community
+		}
+		prerequisite = {
+			focus = AHGSK_European_Economic_Community
+		}
+		prerequisite = {
+			focus = AHGSK_EURATOM
+		}
+		relative_position_id = AHGSK_European_Economic_Community
+		x = 0
+		y = 1
+		cost = 5
+		allow_branch = {
+		}
+		ai_will_do = {
+			base = 10
+		}
+		available = {
+			has_idea = FRA_European_Coal_and_Steel_Community_idea
+			has_idea = FRA_European_Economic_Community_idea
+			has_idea = FRA_EURATOM_idea
+			custom_trigger_tooltip = {
+				has_country_flag = {
+					flag = FRA_EURATOM
+					days > 100
+				}
+				tooltip = FRA_EURATOM_pass_100_days
+			}
+			is_subject = no
+			is_major = yes
+		}
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			custom_effect_tooltip = FRA_Paris_talks_TT
+			add_to_variable = {
+				var = global.GER_EU_PIE_VAR
+				value = 25
+				tooltip = GER_European_Union_Integration_progress_add_25
+			}
+			set_country_flag = FRA_Paris_talks_pass
+		}
+	}
+
+	## 开启一体化进程
+	focus = {
+		id = AHGSK_Start_integration_process
+		icon = GFX_FRA_Start_integration_process
+		prerequisite = {
+			focus = AHGSK_Paris_talks
+		}
+		relative_position_id = AHGSK_Paris_talks
+		x = 0
+		y = 1
+		cost = 5
+		allow_branch = {
+		}
+		ai_will_do = {
+			base = 10
+			modifier = {
+				KNM = {
+					not = {
+						has_completed_focus = KNM_djyqh
+					}
+				}
+				add = -100
+			}
+		}
+		available = {
+			has_country_flag = FRA_Paris_talks_pass
+			is_subject = no
+			is_major = yes
+			custom_trigger_tooltip = {
+				tooltip = GER_European_Union_Integration_progress_attain_to_100
+				not = {
+					check_variable = { global.GER_EU_PIE_VAR < 100 }
+				}
+			}
+		}
+		available_if_capitulated = no
+		cancel_if_invalid = yes
+		completion_reward = {
+			build_European_Union_effect = yes
+			FRA_end_window_effect = yes
+		}
+	}
+
+	## 起来，战士们！
+	focus = {
+		id = AHGSK_arise_warriors
+		icon = GFX_FRA_Arise_warriors
+		relative_position_id = AHGSK_heed_satori
+		x = 0
+		y = 8
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_human_village_memory_unlocked
+				has_country_flag = AHGSK_human_village_memory_unlocked
+			}
+		}
+		cancel_if_invalid = no
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_ideas = extensive_conscription
+			custom_effect_tooltip = AHGSK_arise_warriors_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_hvm_ws = 0.05 }
+				add_to_variable = { AHGSK_hvm_conscription = 0.005 }
+			}
+		}
+	}
+	## 幻想乡永不投降
+	focus = {
+		id = AHGSK_fantasy_township_never_surrenders
+		icon = GFX_goal_assymetric_doctrine
+		prerequisite = {
+			focus = AHGSK_arise_warriors
+		}
+		relative_position_id = AHGSK_arise_warriors
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_human_village_memory_unlocked
+				has_country_flag = AHGSK_human_village_memory_unlocked
+			}
+		}
+		cancel_if_invalid = no
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_fantasy_township_never_surrenders_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_hvm_ws = 0.05 }
+				add_to_variable = { AHGSK_hvm_surrender = 0.05 }
+				add_to_variable = { AHGSK_hvm_def = 0.05 }
+			}
+		}
+	}
+	## 用敌人肮脏的血液来浇灌我们的沃野！
+	focus = {
+		id = AHGSK_water_fertile_fields
+		icon = GFX_FRA_Water_fertile_fields_with_enemy_filthy_blood
+		prerequisite = {
+			focus = AHGSK_fantasy_township_never_surrenders
+		}
+		relative_position_id = AHGSK_fantasy_township_never_surrenders
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_human_village_memory_unlocked
+				has_country_flag = AHGSK_human_village_memory_unlocked
+			}
+		}
+		cancel_if_invalid = no
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			custom_effect_tooltip = AHGSK_water_fertile_fields_tt
+			hidden_effect = {
+				add_to_variable = { AHGSK_hvm_ws = 0.05 }
+				add_to_variable = { AHGSK_hvm_atk = 0.05 }
+			}
+		}
+	}
+	## 全民团结才能走向胜利！
+	focus = {
+		id = AHGSK_whole_people_united
+		icon = GFX_goal_generic_peasant_army
+		prerequisite = {
+			focus = AHGSK_water_fertile_fields
+		}
+		relative_position_id = AHGSK_water_fertile_fields
+		x = 0
+		y = 1
+		cost = 4
+		allow_branch = {
+			has_country_flag = AHGSK_gensokyo_reunified
+		}
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = AHGSK_human_village_memory_unlocked
+				has_country_flag = AHGSK_human_village_memory_unlocked
+			}
+		}
+		cancel_if_invalid = no
+		ai_will_do = {
+			base = 10
+		}
+		completion_reward = {
+			add_war_support = 0.1
+			custom_effect_tooltip = AHGSK_whole_people_united_tt
+			if = {
+				limit = {
+					country_exists = DVL
+					NOT = { DVL = { has_capitulated = yes } }
+				}
+				add_ideas = AHGSK_they_shall_not_pass
+			}
+			hidden_effect = {
+				remove_dynamic_modifier = {
+					modifier = AHGSK_human_village_memory
+				}
+				add_to_variable = { AHGSK_senluo_pol_army_def = 0.05 }
+				AHGSK_recalc_shadow_government = yes
+			}
+		}
+	}
+
+}

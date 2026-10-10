@@ -1,0 +1,545 @@
+#森罗治下的和平(也是废稿)
+
+AHGSK_senluo_pax = {
+
+	AHGSK_sen_build_iberia = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVN }
+			DVN = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 41
+				any_subject_country = { controls_state = 41 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 41
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVN_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVN = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_east_balkans = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DOM }
+			DOM = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 46
+				any_subject_country = { controls_state = 46 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 46
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DOM_tt
+			hidden_effect = {
+				AHGSK_pax_found_DOM = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_nordic = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVR }
+			DVR = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 141
+				any_subject_country = { controls_state = 141 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 141
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVR_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVR = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_britannia = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 150
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVE }
+			DVE = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 126
+				any_subject_country = { controls_state = 126 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 126
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVE_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVE = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_east_wall = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVD }
+			DVD = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 10
+				any_subject_country = { controls_state = 10 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 10
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVD_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVD = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_caucasus = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVG }
+			DVG = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 229
+				any_subject_country = { controls_state = 229 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 229
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVG_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVG = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_west_russia = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 150
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVM }
+			DVM = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 219
+				any_subject_country = { controls_state = 219 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 219
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVM_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVM = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_central_africa = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DMF }
+			DMF = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 271
+				any_subject_country = { controls_state = 271 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 271
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DMF_tt
+			hidden_effect = {
+				AHGSK_pax_found_DMF = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_subcontinent = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DIN }
+			DIN = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 439
+				any_subject_country = { controls_state = 439 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 439
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DIN_tt
+			hidden_effect = {
+				AHGSK_pax_found_DIN = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_east_asia = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 150
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DEA }
+			DEA = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 613
+				any_subject_country = { controls_state = 613 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 613
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DEA_tt
+			hidden_effect = {
+				AHGSK_pax_found_DEA = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_nanyang = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DSE }
+			DSE = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 336
+				any_subject_country = { controls_state = 336 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 336
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DSE_tt
+			hidden_effect = {
+				AHGSK_pax_found_DSE = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_north_america = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 150
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DBM }
+			DBM = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 361
+				any_subject_country = { controls_state = 361 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 361
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DBM_tt
+			hidden_effect = {
+				AHGSK_pax_found_DBM = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_south_america = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DNM }
+			DNM = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 500
+				any_subject_country = { controls_state = 500 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 500
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DNM_tt
+			hidden_effect = {
+				AHGSK_pax_found_DNM = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_italy_balkans = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVI }
+			DVI = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 2
+				any_subject_country = { controls_state = 2 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 2
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVI_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVI = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_near_east = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVC }
+			DVC = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 49
+				any_subject_country = { controls_state = 49 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 49
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVC_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVC = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_north_africa = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DSH }
+			DSH = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 446
+				any_subject_country = { controls_state = 446 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 446
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DSH_tt
+			hidden_effect = {
+				AHGSK_pax_found_DSH = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_persia = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DMA }
+			DMA = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 419
+				any_subject_country = { controls_state = 419 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 419
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DMA_tt
+			hidden_effect = {
+				AHGSK_pax_found_DMA = yes
+			}
+		}
+	}
+
+	AHGSK_sen_build_germanic = {
+		icon = ger_reichskommissariats
+		fire_only_once = yes
+		cost = 100
+		ai_will_do = { base = 10 }
+		visible = {
+			has_country_flag = AHGSK_senluo_pax_unlocked
+			NOT = { has_country_flag = AHGSK_pax_founded_DVB }
+			DVB = { exists = no }
+		}
+		available = {
+			is_subject = no
+			OR = {
+				controls_state = 64
+				any_subject_country = { controls_state = 64 }
+			}
+		}
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 64
+			}
+		}
+		complete_effect = {
+			custom_effect_tooltip = AHGSK_pax_found_DVB_tt
+			hidden_effect = {
+				AHGSK_pax_found_DVB = yes
+			}
+		}
+	}
+
+}

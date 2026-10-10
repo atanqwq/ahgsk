@@ -1,0 +1,69 @@
+add_namespace = ahgsk
+
+#开局
+
+##幻想萌心开局说明
+country_event = {
+	id = ahgsk.69
+	title = ahgsk.69.t
+	desc = ahgsk.69.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = ahgsk.69.a
+	}
+	option = {
+		name = ahgsk.69.b
+		country_event = { id = ahgsk.70 }
+	}
+}
+
+##幻想萌心线路查看
+country_event = {
+	id = ahgsk.70
+	title = ahgsk.70.t
+	desc = ahgsk.70.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = ahgsk.70.a
+		country_event = { id = ahgsk.71 }
+	}
+}
+
+##幻想萌心线路-旧作派重建共和
+country_event = {
+	id = ahgsk.71
+	title = ahgsk.71.t
+	desc = ahgsk.71.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = ahgsk.71.a
+	}
+	option = {
+		name = ahgsk.71.b
+		country_event = { id = ahgsk.72 }
+	}
+	option = {
+		name = ahgsk.71.c
+		country_event = { id = ahgsk.70 }
+	}
+}
+
+##旧作派战后线
+country_event = {
+	id = ahgsk.72
+	title = ahgsk.72.t
+	desc = ahgsk.72.d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = ahgsk.72.a
+	}
+	option = {
+		name = ahgsk.72.b
+		country_event = { id = ahgsk.70 }
+	}
+}

@@ -1,0 +1,13 @@
+leader_traits = {
+	AHGSK_mima_wounded = {
+		type = all
+		trait_type = status
+		gain_xp = {
+			always = no
+		}
+		modifier = {
+			army_attack_factor = -0.05
+			army_defence_factor = -0.05
+		}
+	}
+}

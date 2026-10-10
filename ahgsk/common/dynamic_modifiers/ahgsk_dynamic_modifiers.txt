@@ -1,0 +1,275 @@
+AHGSK_huanxiang_lvren_modifier = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_research_bonus
+	political_power_factor = AHGSK_hxlr_bonus
+	production_factory_max_efficiency_factor = AHGSK_hxlr_bonus
+	research_speed_factor = AHGSK_hxlr_bonus
+	consumer_goods_factor = AHGSK_hxlr_cg
+	army_attack_factor = AHGSK_hxlr_bonus
+	army_defence_factor = AHGSK_hxlr_bonus
+	breakthrough_factor = AHGSK_hxlr_bonus
+	navy_screen_attack_factor = AHGSK_hxlr_bonus
+	navy_screen_defence_factor = AHGSK_hxlr_bonus
+	air_superiority_efficiency = AHGSK_hxlr_bonus
+}
+
+AHGSK_shadow_government_spirit = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_pp_unity_bonus
+	political_power_factor = AHGSK_shadow_pp
+	stability_factor = AHGSK_shadow_st
+	war_support_factor = AHGSK_shadow_ws
+	communism_drift = -0.02
+	democratic_drift = -0.02
+	fascism_drift = -0.02
+	neutrality_drift = 0.06
+}
+
+AHGSK_genesis_spirit = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_production_bonus
+	political_power_factor = AHGSK_genesis_pp_mod
+	consumer_goods_factor = AHGSK_genesis_cg
+	research_speed_factor = AHGSK_genesis_research
+	production_speed_buildings_factor = AHGSK_genesis_build_speed
+	production_speed_infrastructure_factor = AHGSK_genesis_pol_infra
+	production_speed_industrial_complex_factor = AHGSK_genesis_pol_civ
+	production_speed_arms_factory_factor = AHGSK_genesis_pol_mil
+	industrial_capacity_factory = AHGSK_genesis_factory_out
+	production_factory_max_efficiency_factor = AHGSK_genesis_eff_cap
+	production_factory_efficiency_gain_factor = AHGSK_genesis_eff_gain
+	line_change_production_efficiency_factor = AHGSK_genesis_pol_retention
+	local_resources_factor = AHGSK_genesis_resources
+	factory_energy_consumption = AHGSK_genesis_econ
+	stability_factor = AHGSK_genesis_pol_stability
+	industrial_capacity_dockyard = AHGSK_genesis_pol_dockyard
+	global_building_slots_factor = AHGSK_genesis_pol_slots
+	production_speed_facility_factor = AHGSK_genesis_pol_facility
+	country_resource_rubber = AHGSK_genesis_pol_rubber
+	political_advisor_cost_factor = AHGSK_genesis_pol_advisor
+	army_chief_cost_factor = AHGSK_genesis_pol_chief
+	navy_chief_cost_factor = AHGSK_genesis_pol_chief
+	air_chief_cost_factor = AHGSK_genesis_pol_chief
+	high_command_cost_factor = AHGSK_genesis_pol_chief
+	theorist_cost_factor = AHGSK_genesis_pol_theorist
+	justify_war_goal_time = AHGSK_genesis_pol_justify
+	army_fuel_consumption_factor = AHGSK_genesis_army_fuel
+	max_fuel_factor = AHGSK_genesis_fuel_cap
+	fuel_gain_factor_from_states = AHGSK_genesis_fuel_oil
+	production_speed_supply_node_factor = AHGSK_genesis_pol_supply_node
+}
+
+AHGSK_senluo_spirit = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_war_preparation
+	army_org_factor = AHGSK_senluo_org
+	army_org_regain = AHGSK_senluo_org_regain
+	army_attack_factor = AHGSK_senluo_army_atk
+	army_defence_factor = AHGSK_senluo_army_def
+	breakthrough_factor = AHGSK_senluo_breakthrough
+	special_forces_attack_factor = AHGSK_senluo_sf
+	special_forces_defence_factor = AHGSK_senluo_sf
+	air_accidents_factor = AHGSK_senluo_air_acc
+	naval_damage_factor = AHGSK_senluo_naval_dmg
+	land_mastery_gain_factor = AHGSK_senluo_mastery
+	conscription = AHGSK_senluo_conscription
+	land_doctrine_cost_factor = AHGSK_senluo_doctrine_cost
+	experience_gain_army = AHGSK_senluo_pol_army_xp_daily
+	experience_loss_factor = AHGSK_senluo_pol_exp_loss
+	casualty_trickleback = AHGSK_senluo_pol_trickleback
+	army_infantry_attack_factor = AHGSK_senluo_pol_inf_attack
+	army_infantry_defence_factor = AHGSK_senluo_pol_inf_defence
+	weekly_manpower = AHGSK_senluo_pol_manpower
+	training_time_factor = AHGSK_senluo_pol_training
+	acclimatization_cold_climate_gain_factor = AHGSK_senluo_pol_cold_acclim
+	acclimatization_hot_climate_gain_factor = AHGSK_senluo_pol_hot_acclim
+	combat_width_factor = AHGSK_senluo_pol_combat_width
+	army_speed_factor = AHGSK_senluo_pol_army_speed
+	experience_gain_army_factor = AHGSK_senluo_pol_army_xp
+	army_armor_attack_factor = AHGSK_senluo_pol_armor_atk
+	army_armor_defence_factor = AHGSK_senluo_pol_armor_def
+	mechanized_attack_factor = AHGSK_senluo_pol_mech_atk
+	mechanized_defence_factor = AHGSK_senluo_pol_mech_def
+	motorized_attack_factor = AHGSK_senluo_pol_mot_atk
+	motorized_defence_factor = AHGSK_senluo_pol_mot_def
+	army_artillery_attack_factor = AHGSK_senluo_pol_arty_atk
+	army_artillery_defence_factor = AHGSK_senluo_pol_arty_def
+	max_dig_in = AHGSK_senluo_pol_dig_in
+	max_planning_factor = AHGSK_senluo_pol_planning
+	supply_consumption_factor = AHGSK_senluo_pol_supply
+	coordination_bonus = AHGSK_senluo_pol_coord
+	land_reinforce_rate = AHGSK_senluo_pol_reinforce
+	max_command_power = AHGSK_senluo_pol_cmd
+	army_core_attack_factor = AHGSK_senluo_pol_core_atk
+	army_core_defence_factor = AHGSK_senluo_pol_core_def
+	special_forces_cap = AHGSK_senluo_pol_sf_cap
+	land_night_attack = AHGSK_senluo_pol_night
+	air_superiority_efficiency = AHGSK_senluo_pol_air_superiority
+	air_close_air_support_attack_factor = AHGSK_senluo_pol_ground_support
+	air_weather_penalty = AHGSK_senluo_pol_air_weather
+	air_ace_generation_chance_factor = AHGSK_senluo_pol_ace
+	air_agility_factor = AHGSK_senluo_pol_fighter_agility
+	air_attack_factor = AHGSK_senluo_pol_fighter_atk
+	air_defence_factor = AHGSK_senluo_pol_fighter_def
+	air_home_defence_factor = AHGSK_senluo_pol_home_air
+	navy_capital_ship_attack_factor = AHGSK_senluo_pol_cap_atk
+	navy_capital_ship_defence_factor = AHGSK_senluo_pol_cap_def
+	navy_screen_attack_factor = AHGSK_senluo_pol_scr_atk
+	navy_screen_defence_factor = AHGSK_senluo_pol_scr_def
+	positioning = AHGSK_senluo_pol_positioning
+	naval_speed_factor = AHGSK_senluo_pol_naval_speed
+	navy_max_range_factor = AHGSK_senluo_pol_naval_range
+	navy_torpedo_hit_chance_factor = AHGSK_senluo_pol_torpedo
+	production_speed_dockyard_factor = AHGSK_senluo_pol_dockyard_speed
+	industrial_capacity_dockyard = AHGSK_senluo_pol_dockyard_out
+	naval_invasion_prep_speed = AHGSK_senluo_pol_invasion_prep
+	amphibious_invasion_defence = AHGSK_senluo_pol_invasion_def
+	naval_invasion_penalty = AHGSK_senluo_pol_invasion_penalty
+	shore_bombardment_bonus = AHGSK_senluo_pol_shore
+	experience_gain_air = AHGSK_senluo_pol_air_xp
+	air_mission_efficiency = AHGSK_senluo_pol_air_mission
+	air_night_penalty = AHGSK_senluo_pol_air_night
+	army_bonus_air_superiority_factor = AHGSK_senluo_pol_army_air_sup
+	air_cas_efficiency = AHGSK_senluo_pol_cas_eff
+	air_close_air_support_org_damage_factor = AHGSK_senluo_pol_cas_org
+	air_cas_present_factor = AHGSK_senluo_pol_cas_present
+	air_range_factor = AHGSK_senluo_pol_air_range
+	port_strike = AHGSK_senluo_pol_port_strike
+	air_strategic_bomber_bombing_factor = AHGSK_senluo_pol_strat_bomb
+	navy_carrier_air_attack_factor = AHGSK_senluo_pol_carrier_air_atk
+	navy_carrier_air_agility_factor = AHGSK_senluo_pol_carrier_air_agi
+	naval_light_gun_hit_chance_factor = AHGSK_senluo_pol_light_gun
+	navy_submarine_attack_factor = AHGSK_senluo_pol_sub_atk
+	sub_retreat_speed = AHGSK_senluo_pol_sub_retreat
+	naval_heavy_gun_hit_chance_factor = AHGSK_senluo_pol_heavy_gun
+}
+
+AHGSK_senluo_intel_spirit = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_secret_police
+	crypto_strength = AHGSK_senluo_pol_crypto
+	decryption_power_factor = AHGSK_senluo_pol_decrypt
+	civilian_intel_to_others = AHGSK_senluo_pol_civ_intel
+	army_intel_to_others = AHGSK_senluo_pol_army_intel
+	navy_intel_to_others = AHGSK_senluo_pol_navy_intel
+	airforce_intel_to_others = AHGSK_senluo_pol_air_intel
+	intel_network_gain_factor = AHGSK_senluo_pol_intel_net
+	enemy_intel_network_gain_factor = AHGSK_senluo_pol_enemy_intel_net
+	resistance_damage_to_garrison = AHGSK_senluo_pol_garrison_dmg
+	foreign_subversive_activites = AHGSK_senluo_pol_subversive
+	agency_upgrade_time = AHGSK_senluo_pol_agency_time
+	operative_slot = AHGSK_senluo_pol_operative_slot
+	weekly_manpower = AHGSK_intel_pol_manpower
+	required_garrison_factor = AHGSK_senluo_pol_req_garrison
+	enemy_operative_detection_chance_factor = AHGSK_senluo_pol_op_detect
+	intelligence_agency_defense = AHGSK_senluo_pol_agency_def
+}
+
+AHGSK_senluo_collapsed_2 = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_disjointed_gov
+	weekly_manpower = -600
+	army_org_factor = -0.1
+	army_org_regain = -0.1
+	training_time_factor = 0.1
+	breakthrough_factor = 0.03
+	combat_width_factor = -0.1
+	coordination_bonus = -0.05
+	land_reinforce_rate = -0.05
+	army_core_attack_factor = 0.1
+	army_core_defence_factor = 0.1
+	conscription_factor = -0.01
+	naval_invasion_prep_speed = -0.2
+	air_accidents_factor = 30.36
+	air_mission_efficiency = -99.61
+	army_attack_factor = AHGSK_senluo_collapse_atk
+	army_defence_factor = AHGSK_senluo_collapse_def
+}
+
+AHGSK_genesis_investment_state = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_construction
+	local_building_slots_factor = 0.2
+	state_production_speed_buildings_factor = 0.1
+}
+
+AHGSK_genesis_city_plan_state = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_construction
+	local_building_slots_factor = 0.1
+	state_production_speed_buildings_factor = 0.1
+	local_resources_factor = 0.1
+}
+
+AHGSK_defend_gensokyo_state = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_fortify_the_borders
+	army_core_defence_factor = 0.25
+}
+
+AHGSK_unplanned_offensive = {
+	enable = {
+		always = yes
+	}
+	remove_trigger = {
+		has_global_flag = AHGSK_gensokyo_civil_war_fired
+		NOT = {
+			country_exists = GOG
+		}
+	}
+	icon = GFX_modifiers_SOV_unplanned_offensive
+	army_attack_factor = -0.9
+	army_defence_factor = -0.9
+	army_speed_factor = -0.9
+}
+
+AHGSK_creation_plan_spirit = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_research_bonus
+	research_speed_factor = AHGSK_cp_research
+	army_defence_factor = AHGSK_cp_army_def
+	army_attack_factor = AHGSK_cp_army_atk
+	casualty_trickleback = AHGSK_cp_trickleback
+	supply_consumption_factor = AHGSK_cp_supply
+	naval_damage_factor = AHGSK_cp_naval_dmg
+}
+
+AHGSK_rising_public_awareness = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_pp_unity_bonus
+	stability_weekly = AHGSK_rpa_weekly_st
+	war_support_weekly = AHGSK_rpa_weekly_ws
+	democratic_drift = AHGSK_rpa_dem
+	communism_drift = AHGSK_rpa_com
+	fascism_drift = AHGSK_rpa_fas
+	political_power_factor = AHGSK_rpa_pp
+}
+
+AHGSK_human_village_memory = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_generic_war_preparation
+	war_support_factor = AHGSK_hvm_ws
+	surrender_limit = AHGSK_hvm_surrender
+	conscription = AHGSK_hvm_conscription
+	army_attack_factor = AHGSK_hvm_atk
+	army_defence_factor = AHGSK_hvm_def
+	army_org_factor = AHGSK_hvm_org
+}
